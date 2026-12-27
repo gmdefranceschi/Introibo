@@ -2,7 +2,7 @@
 // To add a text, edit or add a JSON file in data/ (see README) and list it in FILES.
 import { plain } from "./phonetics.js";
 
-const FILES = ["ordinary", "prefaces", "prayers", "vocabulary", "phrases", "pronunciation"];
+const FILES = ["ordinary", "prefaces", "prayers", "vocabulary", "phrases", "pronunciation", "notes"];
 export const db = {};
 
 export async function load() {

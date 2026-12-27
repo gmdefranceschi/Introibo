@@ -34,6 +34,9 @@ test("pronunciation follows the Roman rules", () => {
     ecce: "EHT-cheh", "Dómine": "DAW-mee-neh", "sánguinem": "SAHN-gwee-nehm", Deus: "DEH-oos", Angelus: "AHN-jeh-loos", "hóstiam": "AWS-tee-ahm", "laudámus": "lahw-DAH-moos", "bene✠díctam": "beh-neh-DEEK-tahm" };
   for (const [w, s] of Object.entries(cases)) assert.equal(respell(w), s, w);
 });
+test("every note belongs to a prayer and names a source", () => {
+  for (const n of read("notes").items) { assert.ok(D.prayers.items.some((p) => p.id === n.prayer), n.prayer); assert.ok(n.text && n.sources.length && n.sources.every((s) => s.label && s.url.startsWith("https://"))); }
+});
 test("Italian spelling keeps the Roman sounds", () => {
   const cases = { "cælum": "cèlum", "Agnus": "àgnus", "grátias": "gràzias", "mihi": "mìchi", "ecce": "ècce", "descéndit": "descèndit", "jube": "iùbe", "qui": "qui", "Regína": "regìna", "peccáta": "peccàta", "laudámus": "laudàmus" };
   for (const [w, s] of Object.entries(cases)) assert.equal(italian(w), s, w);

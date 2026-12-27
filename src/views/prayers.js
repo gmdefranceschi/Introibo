@@ -12,6 +12,13 @@ export function prayers() {
       h("li", {}, h("a", { href: `#prayer-${p.id}` }, la(p.title), h("span", { class: "en" }, p.en), state.byHeart[p.id] && h("span", { class: "heart" }, "by heart")))))))));
 }
 
+/** A short note on the prayer with its sources, closed until it is opened. */
+function about(id) {
+  const n = db.notes.items.find((x) => x.prayer === id);
+  return n && h("details", { class: "keywords about" }, h("summary", {}, "About this prayer"), h("p", {}, n.text),
+    h("p", { class: "gram" }, n.sources.length > 1 ? "Sources: " : "Source: ", n.sources.map((s, i) => [i > 0 && "; ", h("a", { href: s.url, target: "_blank", rel: "noopener" }, s.label)])));
+}
+
 export function prayer(id, redraw) {
   const p = db.prayers.items.find((x) => x.id === id);
   if (!p) return prayers();
@@ -22,5 +29,5 @@ export function prayer(id, redraw) {
   }, "btn", { "aria-pressed": String(known) });
   return h("article", {}, h("a", { href: "#prayers", class: "back" }, "All prayers"),
     h("header", {}, la(p.title, "h1"), h("p", { class: "sub" }, p.en)), p.note && h("p", { class: "note" }, p.note),
-    toolbar(redraw, false), verses(p.lines, redraw), keyWords(p.lines), h("p", { class: "after" }, mark));
+    toolbar(redraw, false), verses(p.lines, redraw), keyWords(p.lines), about(p.id), h("p", { class: "after" }, mark));
 }

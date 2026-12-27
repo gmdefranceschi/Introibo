@@ -19,6 +19,7 @@ it once, and add it to the Home Screen. The service worker stores every file, fo
     data/prayers.json        the prayer library
     data/vocabulary.json     glossary: dictionary form, grammar, meaning, forms found in the texts
     data/phrases.json        responses and phrases for the cards
+    data/notes.json          "About this prayer" notes, by prayer id, with links to their sources
     data/pronunciation.json  the rules shown on the Sounds page
     src/data.js              loads data/ and builds indexes, cards and quiz exchanges
     src/phonetics.js         respells any accented Latin word by rule
