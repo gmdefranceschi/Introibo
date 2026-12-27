@@ -1,0 +1,216 @@
+{
+ "schema": 1,
+ "source": "Rules follow the Roman pronunciation given in the Liber Usualis, as summarised by EWTN.",
+ "groups": [
+  {
+   "title": "Vowels",
+   "rules": [
+    {
+     "sign": "a",
+     "sound": "as in father",
+     "examples": [
+      "Pater",
+      "Maria"
+     ]
+    },
+    {
+     "sign": "e, æ, œ",
+     "sound": "as in red, never as in ray",
+     "examples": [
+      "Deus",
+      "cælum"
+     ]
+    },
+    {
+     "sign": "i, y",
+     "sound": "ee, as in feet",
+     "examples": [
+      "Filius",
+      "Kyrie"
+     ]
+    },
+    {
+     "sign": "o",
+     "sound": "as in for, never as in go",
+     "examples": [
+      "Dominus"
+     ]
+    },
+    {
+     "sign": "u",
+     "sound": "oo, as in moon",
+     "examples": [
+      "culpa"
+     ]
+    },
+    {
+     "sign": "au",
+     "sound": "one syllable, with both vowels heard: ah-oo",
+     "examples": [
+      "laudamus"
+     ]
+    },
+    {
+     "sign": "eu",
+     "sound": "in Deus, meus and the like, two separate syllables",
+     "examples": [
+      "Deus"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Consonants that change",
+   "rules": [
+    {
+     "sign": "c before e, i, y, æ, œ",
+     "sound": "ch, as in church",
+     "examples": [
+      "cæli",
+      "pacem"
+     ]
+    },
+    {
+     "sign": "cc before the same vowels",
+     "sound": "t-ch",
+     "examples": [
+      "ecce"
+     ]
+    },
+    {
+     "sign": "sc before the same vowels",
+     "sound": "sh, as in shed",
+     "examples": [
+      "descendit"
+     ]
+    },
+    {
+     "sign": "c elsewhere, and ch always",
+     "sound": "k",
+     "examples": [
+      "culpa",
+      "Christe"
+     ]
+    },
+    {
+     "sign": "g before e, i, y, æ, œ",
+     "sound": "soft, as in gentle",
+     "examples": [
+      "regina",
+      "genitum"
+     ]
+    },
+    {
+     "sign": "g elsewhere",
+     "sound": "hard, as in get",
+     "examples": [
+      "gloria"
+     ]
+    },
+    {
+     "sign": "gn",
+     "sound": "ny, as in canyon",
+     "examples": [
+      "Agnus",
+      "magnam"
+     ]
+    },
+    {
+     "sign": "ti before a vowel",
+     "sound": "tsee, except after s, t or x",
+     "examples": [
+      "gratia"
+     ]
+    },
+    {
+     "sign": "xc before e, i, y, æ, œ",
+     "sound": "k-sh",
+     "examples": [
+      "excelsis"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The rest",
+   "rules": [
+    {
+     "sign": "j",
+     "sound": "y, as in yes",
+     "examples": [
+      "Jesus",
+      "majestatis"
+     ]
+    },
+    {
+     "sign": "h",
+     "sound": "silent, except in mihi and nihil, where it is k",
+     "examples": [
+      "mihi",
+      "homo"
+     ]
+    },
+    {
+     "sign": "qu, ngu before a vowel",
+     "sound": "kw, ngw",
+     "examples": [
+      "qui",
+      "sanguis"
+     ]
+    },
+    {
+     "sign": "th, ph",
+     "sound": "t, f",
+     "examples": [
+      "Matthæi",
+      "Philippi"
+     ]
+    },
+    {
+     "sign": "r",
+     "sound": "lightly rolled, never dropped",
+     "examples": [
+      "Kyrie",
+      "terra"
+     ]
+    },
+    {
+     "sign": "x",
+     "sound": "ks",
+     "examples": [
+      "pax"
+     ]
+    },
+    {
+     "sign": "z",
+     "sound": "dz",
+     "examples": []
+    }
+   ]
+  },
+  {
+   "title": "Stress",
+   "rules": [
+    {
+     "sign": "Two syllables",
+     "sound": "stress the first",
+     "examples": [
+      "Pater"
+     ]
+    },
+    {
+     "sign": "Three or more",
+     "sound": "the acute accent printed in the text marks the stressed syllable",
+     "examples": [
+      "Dominus"
+     ]
+    },
+    {
+     "sign": "Capital letters",
+     "sound": "missals often leave the accent off an initial capital, so an unmarked Angelus is stressed on the A",
+     "examples": []
+    }
+   ]
+  }
+ ]
+}

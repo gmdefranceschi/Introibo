@@ -1,0 +1,2144 @@
+{
+ "schema": 1,
+ "id": "ordinary-1962",
+ "title": "Ordo Missæ",
+ "en": "Ordinary of the Mass, 1962 Missal",
+ "parts": [
+  {
+   "id": "foot",
+   "title": "Oratiónes ad pedem altáris",
+   "en": "Prayers at the foot of the altar",
+   "lines": [
+    {
+     "id": "foot-1",
+     "kind": "rubric",
+     "en": "The priest, bowing down at the foot of the altar, makes the Sign of the Cross, from his forehead to his breast, and says:"
+    },
+    {
+     "id": "foot-2",
+     "kind": "text",
+     "who": "P",
+     "la": "In nómine Patris, ✠ et Fílii, et Spíritus Sancti. Amen.",
+     "en": "In the Name of the Father, and of the Son, ✠ and of the Holy Ghost. Amen."
+    },
+    {
+     "id": "foot-3",
+     "kind": "rubric",
+     "en": "Then joining his hands before his breast, he begins the Anthem:"
+    },
+    {
+     "id": "foot-4",
+     "kind": "text",
+     "who": "P",
+     "la": "Introíbo ad altáre Dei.",
+     "en": "I will go in to the altar of God."
+    },
+    {
+     "id": "foot-5",
+     "kind": "text",
+     "who": "R",
+     "la": "Ad Deum, qui lætíficat juventútem meam.",
+     "en": "To God who giveth joy to my youth."
+    },
+    {
+     "id": "foot-6",
+     "kind": "rubric",
+     "en": "In Masses for the Dead and from Passion Sunday till Holy Saturday exclusively, this psalm is omitted."
+    },
+    {
+     "id": "foot-7",
+     "kind": "text",
+     "who": "P",
+     "la": "Júdica me, Deus, et discérne causam meam de gente non sancta: ab hómine iníquo et dolóso érue me.",
+     "en": "Judge me, O God, and distinguish my cause from the nation which is not holy: deliver me from the unjust and deceitful man."
+    },
+    {
+     "id": "foot-8",
+     "kind": "text",
+     "who": "R",
+     "la": "Quia tu es, Deus, fortitúdo mea: quare me repulísti, et quare tristis incédo, dum afflígit me inimícus?",
+     "en": "For Thou, O God, art my strength: why hast Thou cast me off? and why go I sorrowful whilst the enemy afflicteth me?"
+    },
+    {
+     "id": "foot-9",
+     "kind": "text",
+     "who": "P",
+     "la": "Emítte lucem tuam et veritátem tuam: ipsa me deduxérunt, et adduxérunt in montem sanctum tuum et in tabernácula tua.",
+     "en": "Send forth Thy light and Thy truth: they have conducted me and brought me unto Thy holy mount, and into Thy tabernacles."
+    },
+    {
+     "id": "foot-10",
+     "kind": "text",
+     "who": "R",
+     "la": "Et introíbo ad altáre Dei: ad Deum, qui lætíficat juventútem meam.",
+     "en": "And I will go in to the altar of God: to God who giveth joy to my youth."
+    },
+    {
+     "id": "foot-11",
+     "kind": "text",
+     "who": "P",
+     "la": "Confitébor tibi in cíthara, Deus, Deus meus: quare tristis es, ánima mea, et quare contúrbas me?",
+     "en": "To Thee, O God, my God, I will give praise upon the harp; why art thou sad, O my soul, and why dost thou disquiet me?"
+    },
+    {
+     "id": "foot-12",
+     "kind": "text",
+     "who": "R",
+     "la": "Spera in Deo, quóniam adhuc confitébor illi: salutáre vultus mei, et Deus meus.",
+     "en": "Hope in God, for I will still give praise to Him: the salvation of my countenance and my God."
+    },
+    {
+     "id": "foot-13",
+     "kind": "text",
+     "who": "P",
+     "la": "Glória Patri, et Fílio, et Spirítui Sancto.",
+     "en": "Glory be to the Father, and to the Son, and to the Holy Ghost."
+    },
+    {
+     "id": "foot-14",
+     "kind": "text",
+     "who": "R",
+     "la": "Sicut erat in princípio, et nunc, et semper: et in sǽcula sæculórum. Amen.",
+     "en": "As it was in the beginning, is now, and ever shall be, world without end. Amen."
+    },
+    {
+     "id": "foot-15",
+     "kind": "rubric",
+     "en": "The priest repeats the Anthem:"
+    },
+    {
+     "id": "foot-16",
+     "kind": "text",
+     "who": "P",
+     "la": "Introíbo ad altáre Dei.",
+     "en": "I will go in to the altar of God."
+    },
+    {
+     "id": "foot-17",
+     "kind": "text",
+     "who": "R",
+     "la": "Ad Deum, qui lætíficat juventútem meam.",
+     "en": "To God who giveth joy to my youth."
+    },
+    {
+     "id": "foot-18",
+     "kind": "rubric",
+     "en": "The priest, signing himself with the Sign of the Cross, says:"
+    },
+    {
+     "id": "foot-19",
+     "kind": "text",
+     "who": "P",
+     "la": "Adjutórium nostrum ✠ in nómine Dómini.",
+     "en": "Our help ✠ is in the Name of the Lord."
+    },
+    {
+     "id": "foot-20",
+     "kind": "text",
+     "who": "R",
+     "la": "Qui fecit cælum et terram.",
+     "en": "Who made heaven and earth."
+    },
+    {
+     "id": "foot-21",
+     "kind": "rubric",
+     "en": "Then, joining his hands, and humbly bowing down, he says the Confiteor:"
+    },
+    {
+     "id": "foot-22",
+     "kind": "text",
+     "who": "P",
+     "la": "Confíteor Deo omnipoténti, beátæ Maríæ semper Vírgini, beáto Michaéli Archángelo, beáto Joánni Baptístæ, sanctis Apóstolis Petro et Paulo, ómnibus Sanctis, et vobis, fratres:",
+     "en": "I confess to almighty God, to the blessed Mary ever Virgin, blessed Michael the Archangel, blessed John the Baptist, the holy Apostles Peter and Paul, to all the Saints, and to you, brothers,"
+    },
+    {
+     "id": "foot-23",
+     "kind": "text",
+     "who": "P",
+     "la": "quia peccávi nimis cogitatióne, verbo et ópere: (Percutit sibi pectus ter, dicens:)",
+     "en": "that I have sinned exceedingly in thought, word, and deed, (Here he strikes his breast thrice.)",
+     "cont": true
+    },
+    {
+     "id": "foot-24",
+     "kind": "text",
+     "who": "P",
+     "la": "mea culpa, mea culpa, mea máxima culpa.",
+     "en": "through my fault, through my fault, through my most grievous fault.",
+     "cont": true
+    },
+    {
+     "id": "foot-25",
+     "kind": "text",
+     "who": "P",
+     "la": "Ideo precor beátam Maríam semper Vírginem, beátum Michaélem Archángelum, beátum Joánnem Baptístam, sanctos Apóstolos Petrum et Paulum, omnes Sanctos, et vos, fratres, oráre pro me ad Dóminum, Deum nostrum.",
+     "en": "Therefore I beseech the blessed Mary, ever Virgin, blessed Michael the Archangel, blessed John the Baptist, the holy Apostles Peter and Paul, all the Saints, and you, brothers, to pray to the Lord our God for me.",
+     "cont": true
+    },
+    {
+     "id": "foot-26",
+     "kind": "text",
+     "who": "R",
+     "la": "Misereátur tui omnípotens Deus, et, dimíssis peccátis tuis, perdúcat te ad vitam ætérnam.",
+     "en": "May almighty God be merciful to thee, and forgiving thy sins, bring thee to everlasting life."
+    },
+    {
+     "id": "foot-27",
+     "kind": "text",
+     "who": "P",
+     "la": "Amen.",
+     "en": "Amen."
+    },
+    {
+     "id": "foot-28",
+     "kind": "rubric",
+     "en": "The server says the Confiteor."
+    },
+    {
+     "id": "foot-29",
+     "kind": "text",
+     "who": "R",
+     "la": "Confíteor Deo omnipoténti, beátæ Maríæ semper Vírgini, beáto Michaéli Archángelo, beáto Joánni Baptístæ, sanctis Apóstolis Petro et Paulo, ómnibus Sanctis, et tibi, pater:",
+     "en": "I confess to almighty God, to the blessed Mary ever Virgin, blessed Michael the Archangel, blessed John the Baptist, the holy Apostles Peter and Paul, to all the Saints, and to you, Father,"
+    },
+    {
+     "id": "foot-30",
+     "kind": "text",
+     "who": "R",
+     "la": "quia peccávi nimis cogitatióne, verbo et ópere:",
+     "en": "that I have sinned exceedingly in thought, word, and deed,",
+     "cont": true
+    },
+    {
+     "id": "foot-31",
+     "kind": "text",
+     "who": "R",
+     "la": "mea culpa, mea culpa, mea máxima culpa.",
+     "en": "through my fault, through my fault, through my most grievous fault.",
+     "cont": true
+    },
+    {
+     "id": "foot-32",
+     "kind": "text",
+     "who": "R",
+     "la": "Ideo precor beátam Maríam semper Vírginem, beátum Michaélem Archángelum, beátum Joánnem Baptístam, sanctos Apóstolos Petrum et Paulum, omnes Sanctos, et te, pater, oráre pro me ad Dóminum, Deum nostrum.",
+     "en": "Therefore I beseech the blessed Mary, ever Virgin, blessed Michael the Archangel, blessed John the Baptist, the holy Apostles Peter and Paul, all the Saints, and you, Father, to pray to the Lord our God for me.",
+     "cont": true
+    },
+    {
+     "id": "foot-33",
+     "kind": "rubric",
+     "en": "Then the priest, with his hands joined, says:"
+    },
+    {
+     "id": "foot-34",
+     "kind": "text",
+     "who": "P",
+     "la": "Misereátur vestri omnípotens Deus, et, dimíssis peccátis vestris, perdúcat vos ad vitam ætérnam.",
+     "en": "May almighty God be merciful to thee, and forgiving thy sins, bring thee to everlasting life."
+    },
+    {
+     "id": "foot-35",
+     "kind": "text",
+     "who": "R",
+     "la": "Amen.",
+     "en": "Amen."
+    },
+    {
+     "id": "foot-36",
+     "kind": "rubric",
+     "en": "Signing himself with the Sign of the Cross, the priest says:"
+    },
+    {
+     "id": "foot-37",
+     "kind": "text",
+     "who": "P",
+     "la": "Indulgéntiam, ✠ absolutiónem et remissiónem peccatórum nostrórum tríbuat nobis omnípotens et miséricors Dóminus.",
+     "en": "May the ✠ almighty and merciful Lord grant us pardon, absolution, and remission of our sins."
+    },
+    {
+     "id": "foot-38",
+     "kind": "text",
+     "who": "R",
+     "la": "Amen.",
+     "en": "Amen."
+    },
+    {
+     "id": "foot-39",
+     "kind": "rubric",
+     "en": "Bowing down, he proceeds:"
+    },
+    {
+     "id": "foot-40",
+     "kind": "text",
+     "who": "P",
+     "la": "Deus, tu convérsus vivificábis nos.",
+     "en": "O God, Thou wilt turn again and quicken us."
+    },
+    {
+     "id": "foot-41",
+     "kind": "text",
+     "who": "R",
+     "la": "Et plebs tua lætábitur in te.",
+     "en": "And thy people shall rejoice in Thee."
+    },
+    {
+     "id": "foot-42",
+     "kind": "text",
+     "who": "P",
+     "la": "Osténde nobis, Dómine, misericórdiam tuam.",
+     "en": "Show us, O Lord, Thy mercy."
+    },
+    {
+     "id": "foot-43",
+     "kind": "text",
+     "who": "R",
+     "la": "Et salutáre tuum da nobis.",
+     "en": "And grant us Thy salvation."
+    },
+    {
+     "id": "foot-44",
+     "kind": "text",
+     "who": "P",
+     "la": "Dómine, exáudi oratiónem meam.",
+     "en": "O Lord, hear my prayer."
+    },
+    {
+     "id": "foot-45",
+     "kind": "text",
+     "who": "R",
+     "la": "Et clamor meus ad te véniat.",
+     "en": "And let my cry come before Thee."
+    },
+    {
+     "id": "foot-46",
+     "kind": "text",
+     "who": "P",
+     "la": "Dóminus vobíscum.",
+     "en": "The Lord be with you."
+    },
+    {
+     "id": "foot-47",
+     "kind": "text",
+     "who": "R",
+     "la": "Et cum spíritu tuo.",
+     "en": "And with thy spirit."
+    },
+    {
+     "id": "foot-48",
+     "kind": "rubric",
+     "en": "First extending, then joining his hands, the priest says audibly: \"Let us pray\". Then ascending to the altar, he says secretly:"
+    },
+    {
+     "id": "foot-49",
+     "kind": "text",
+     "who": "P",
+     "la": "Orémus.",
+     "en": "Let us pray."
+    },
+    {
+     "id": "foot-50",
+     "kind": "text",
+     "who": "P",
+     "la": "Aufer a nobis, quǽsumus, Dómine, iniquitátes nostras: ut ad Sancta sanctórum puris mereámur méntibus introíre. Per Christum, Dóminum nostrum. Amen.",
+     "en": "Take away from us our iniquities, we beseech Thee, O Lord, that we may be worthy to enter with pure minds into the Holy of Holies, through Christ our Lord. Amen."
+    },
+    {
+     "id": "foot-51",
+     "kind": "rubric",
+     "en": "His hands joined, and bowing down over the altar, the priest says:"
+    },
+    {
+     "id": "foot-52",
+     "kind": "text",
+     "who": "P",
+     "la": "Orámus te, Dómine, per mérita Sanctórum tuórum, (Osculatur Altare in medio) quorum relíquiæ hic sunt, et ómnium Sanctórum: ut indulgére dignéris ómnia peccáta mea. Amen.",
+     "en": "We beseech Thee, O Lord, by the merits of Thy Saints, (He kisses the sacred stone) whose relics are here, and of all the Saints, that Thou wouldst vouchsafe to forgive me all my sins. Amen."
+    }
+   ]
+  },
+  {
+   "id": "introit",
+   "title": "Intróitus",
+   "en": "Introit",
+   "lines": [
+    {
+     "id": "introit-1",
+     "kind": "proper",
+     "slot": "introit",
+     "la": "Intróitus",
+     "en": "The Introit changes with each Mass."
+    }
+   ]
+  },
+  {
+   "id": "kyrie",
+   "title": "Kýrie",
+   "en": "Kyrie",
+   "lines": [
+    {
+     "id": "kyrie-1",
+     "kind": "text",
+     "who": "P",
+     "la": "Kýrie, eléison.",
+     "en": "Lord, have mercy."
+    },
+    {
+     "id": "kyrie-2",
+     "kind": "text",
+     "who": "R",
+     "la": "Kýrie, eléison.",
+     "en": "Lord, have mercy."
+    },
+    {
+     "id": "kyrie-3",
+     "kind": "text",
+     "who": "P",
+     "la": "Kýrie, eléison.",
+     "en": "Lord, have mercy."
+    },
+    {
+     "id": "kyrie-4",
+     "kind": "text",
+     "who": "R",
+     "la": "Christe, eléison.",
+     "en": "Christ, have mercy."
+    },
+    {
+     "id": "kyrie-5",
+     "kind": "text",
+     "who": "P",
+     "la": "Christe, eléison.",
+     "en": "Christ, have mercy."
+    },
+    {
+     "id": "kyrie-6",
+     "kind": "text",
+     "who": "R",
+     "la": "Christe, eléison.",
+     "en": "Christ, have mercy."
+    },
+    {
+     "id": "kyrie-7",
+     "kind": "text",
+     "who": "P",
+     "la": "Kýrie, eléison.",
+     "en": "Lord, have mercy."
+    },
+    {
+     "id": "kyrie-8",
+     "kind": "text",
+     "who": "R",
+     "la": "Kýrie, eléison.",
+     "en": "Lord, have mercy."
+    },
+    {
+     "id": "kyrie-9",
+     "kind": "text",
+     "who": "P",
+     "la": "Kýrie, eléison.",
+     "en": "Lord, have mercy."
+    }
+   ]
+  },
+  {
+   "id": "gloria",
+   "title": "Glória in excélsis",
+   "en": "Gloria",
+   "lines": [
+    {
+     "id": "gloria-1",
+     "kind": "rubric",
+     "en": "Afterwards, standing at the middle of the altar, extending and then joining his hands, and bowing slightly, the priest says — except during Lent, Advent and in Masses for the Dead — the Gloria. When he says the words: We adore Thee, We give Thee thanks; Jesus Christ; and Receive our prayer, he bows, and at the end he signs himself with the Sign of the Cross from forehead to breast:"
+    },
+    {
+     "id": "gloria-2",
+     "kind": "text",
+     "who": "P",
+     "la": "Glória in excélsis Deo.",
+     "en": "Glory be to God on high,"
+    },
+    {
+     "id": "gloria-3",
+     "kind": "text",
+     "who": "P",
+     "la": "Et in terra pax homínibus bonæ voluntátis.",
+     "en": "and on earth peace to men of good will.",
+     "cont": true
+    },
+    {
+     "id": "gloria-4",
+     "kind": "text",
+     "who": "P",
+     "la": "Laudámus te.",
+     "en": "We praise Thee.",
+     "cont": true
+    },
+    {
+     "id": "gloria-5",
+     "kind": "text",
+     "who": "P",
+     "la": "Benedícimus te.",
+     "en": "We bless Thee.",
+     "cont": true
+    },
+    {
+     "id": "gloria-6",
+     "kind": "text",
+     "who": "P",
+     "la": "Adorámus te.",
+     "en": "We adore Thee.",
+     "cont": true
+    },
+    {
+     "id": "gloria-7",
+     "kind": "text",
+     "who": "P",
+     "la": "Glorificámus te.",
+     "en": "We glorify Thee.",
+     "cont": true
+    },
+    {
+     "id": "gloria-8",
+     "kind": "text",
+     "who": "P",
+     "la": "Grátias ágimus tibi propter magnam glóriam tuam.",
+     "en": "We give Thee thanks for Thy great glory.",
+     "cont": true
+    },
+    {
+     "id": "gloria-9",
+     "kind": "text",
+     "who": "P",
+     "la": "Dómine Deus, Rex cæléstis, Deus Pater omnípotens.",
+     "en": "O Lord God, heavenly King, God the Father almighty.",
+     "cont": true
+    },
+    {
+     "id": "gloria-10",
+     "kind": "text",
+     "who": "P",
+     "la": "Dómine Fili unigénite, Jesu Christe.",
+     "en": "O Lord Jesus Christ, the only begotten Son.",
+     "cont": true
+    },
+    {
+     "id": "gloria-11",
+     "kind": "text",
+     "who": "P",
+     "la": "Dómine Deus, Agnus Dei, Fílius Patris.",
+     "en": "O Lord God, Lamb of God, Son of the Father.",
+     "cont": true
+    },
+    {
+     "id": "gloria-12",
+     "kind": "text",
+     "who": "P",
+     "la": "Qui tollis peccáta mundi, miserére nobis.",
+     "en": "Who takest away the sins of the world, have mercy on us.",
+     "cont": true
+    },
+    {
+     "id": "gloria-13",
+     "kind": "text",
+     "who": "P",
+     "la": "Qui tollis peccáta mundi, súscipe deprecatiónem nostram.",
+     "en": "Who takest away the sins of the world, receive our prayer.",
+     "cont": true
+    },
+    {
+     "id": "gloria-14",
+     "kind": "text",
+     "who": "P",
+     "la": "Qui sedes ad déxteram Patris, miserére nobis.",
+     "en": "Who sittest at the right hand of the Father, have mercy on us.",
+     "cont": true
+    },
+    {
+     "id": "gloria-15",
+     "kind": "text",
+     "who": "P",
+     "la": "Quóniam tu solus Sanctus.",
+     "en": "For Thou only art holy.",
+     "cont": true
+    },
+    {
+     "id": "gloria-16",
+     "kind": "text",
+     "who": "P",
+     "la": "Tu solus Dóminus.",
+     "en": "Thou only art the Lord.",
+     "cont": true
+    },
+    {
+     "id": "gloria-17",
+     "kind": "text",
+     "who": "P",
+     "la": "Tu solus Altíssimus, Jesu Christe.",
+     "en": "Thou only art most high, O Jesus Christ.",
+     "cont": true
+    },
+    {
+     "id": "gloria-18",
+     "kind": "text",
+     "who": "P",
+     "la": "Cum Sancto Spíritu ✠ in glória Dei Patris. Amen.",
+     "en": "Together with the Holy Ghost ✠ in the glory of God the Father. Amen.",
+     "cont": true
+    }
+   ]
+  },
+  {
+   "id": "collect",
+   "title": "Orátio",
+   "en": "Collect",
+   "lines": [
+    {
+     "id": "collect-1",
+     "kind": "rubric",
+     "en": "Then the priest kisses the altar, and turning to the people says:"
+    },
+    {
+     "id": "collect-2",
+     "kind": "text",
+     "who": "P",
+     "la": "Dóminus vobíscum.",
+     "en": "The Lord be with you."
+    },
+    {
+     "id": "collect-3",
+     "kind": "text",
+     "who": "R",
+     "la": "Et cum spíritu tuo.",
+     "en": "And with thy spirit."
+    },
+    {
+     "id": "collect-4",
+     "kind": "text",
+     "who": "P",
+     "la": "Orémus.",
+     "en": "Let us pray."
+    },
+    {
+     "id": "collect-5",
+     "kind": "proper",
+     "slot": "collect",
+     "la": "Orátio",
+     "en": "The Collect changes with each Mass. It ends “Per ómnia sǽcula sæculórum,” and we answer Amen."
+    }
+   ]
+  },
+  {
+   "id": "epistle",
+   "title": "Léctio et Graduále",
+   "en": "Epistle and Gradual",
+   "lines": [
+    {
+     "id": "epistle-1",
+     "kind": "proper",
+     "slot": "epistle",
+     "la": "Léctio",
+     "en": "The Epistle or Lesson of the day."
+    },
+    {
+     "id": "epistle-2",
+     "kind": "rubric",
+     "en": "At the end of the Epistle the server answers:"
+    },
+    {
+     "id": "epistle-3",
+     "kind": "text",
+     "who": "R",
+     "la": "Deo grátias.",
+     "en": "Thanks be to God."
+    },
+    {
+     "id": "epistle-4",
+     "kind": "proper",
+     "slot": "gradual",
+     "la": "Graduále, Allelúja, Tractus",
+     "en": "The chants between the readings."
+    }
+   ]
+  },
+  {
+   "id": "gospel",
+   "title": "Evangélium",
+   "en": "Gospel",
+   "lines": [
+    {
+     "id": "gospel-1",
+     "kind": "rubric",
+     "en": "The Missal is transferred to the other side of the altar. At Low Masses, the priest, bowing down at the middle of the altar, with his hands joined, says:"
+    },
+    {
+     "id": "gospel-2",
+     "kind": "text",
+     "who": "P",
+     "la": "Munda cor meum ac lábia mea, omnípotens Deus, qui lábia Isaíæ Prophétæ cálculo mundásti igníto: ita me tua grata miseratióne dignáre mundáre, ut sanctum Evangélium tuum digne váleam nuntiáre. Per Christum, Dóminum nostrum. Amen.",
+     "en": "Cleanse my heart and my lips, O almighty God, who didst cleanse the lips of the prophet Isaias with a burning coal, and vouchsafe, through Thy gracious mercy, so to purify me, that I may worthily announce Thy holy Gospel. Through Christ our Lord. Amen."
+    },
+    {
+     "id": "gospel-3",
+     "kind": "text",
+     "who": "P",
+     "la": "Jube, Dómine, benedícere. Dóminus sit in corde meo et in lábiis meis: ut digne et competénter annúntiem Evangélium suum. Amen.",
+     "en": "Give me Thy blessing, O Lord. The Lord be in my heart and on my lips, that I may worthily and in a becoming manner, proclaim His holy Gospel. Amen."
+    },
+    {
+     "id": "gospel-4",
+     "kind": "text",
+     "who": "P",
+     "la": "Dóminus vobíscum.",
+     "en": "The Lord be with you."
+    },
+    {
+     "id": "gospel-5",
+     "kind": "text",
+     "who": "R",
+     "la": "Et cum spíritu tuo.",
+     "en": "And with thy spirit."
+    },
+    {
+     "id": "gospel-6",
+     "kind": "text",
+     "who": "P",
+     "la": "Sequéntia sancti Evangélii secúndum N.",
+     "en": "The continuation of the holy Gospel according to N."
+    },
+    {
+     "id": "gospel-7",
+     "kind": "text",
+     "who": "R",
+     "la": "Glória tibi, Dómine.",
+     "en": "Glory be to Thee, O Lord."
+    },
+    {
+     "id": "gospel-8",
+     "kind": "proper",
+     "slot": "gospel",
+     "la": "Evangélium",
+     "en": "The Gospel of the day."
+    },
+    {
+     "id": "gospel-9",
+     "kind": "text",
+     "who": "R",
+     "la": "Laus tibi, Christe.",
+     "en": "Praise be to Thee, O Christ."
+    },
+    {
+     "id": "gospel-10",
+     "kind": "rubric",
+     "en": "The priest kisses the book, saying quietly:"
+    },
+    {
+     "id": "gospel-11",
+     "kind": "text",
+     "who": "P",
+     "la": "Per Evangélica dicta, deleántur nostra delícta.",
+     "en": "By the words of the Gospel may our sins be blotted out."
+    }
+   ]
+  },
+  {
+   "id": "credo",
+   "title": "Credo",
+   "en": "Creed",
+   "lines": [
+    {
+     "id": "credo-1",
+     "kind": "rubric",
+     "en": "Said on Sundays and on certain feasts."
+    },
+    {
+     "id": "credo-2",
+     "kind": "text",
+     "who": "P",
+     "la": "Credo in unum Deum, Patrem omnipoténtem, factórem cæli et terræ, visibílium ómnium et invisibílium.",
+     "en": "I believe in one God, the Father almighty, Maker of heaven and earth, and of all things, visible and invisible."
+    },
+    {
+     "id": "credo-3",
+     "kind": "text",
+     "who": "P",
+     "la": "Et in unum Dóminum Jesum Christum, Fílium Dei unigénitum.",
+     "en": "And in one Lord Jesus Christ, the only begotten Son of God.",
+     "cont": true
+    },
+    {
+     "id": "credo-4",
+     "kind": "text",
+     "who": "P",
+     "la": "Et ex Patre natum ante ómnia sǽcula.",
+     "en": "And born of the Father, before all ages.",
+     "cont": true
+    },
+    {
+     "id": "credo-5",
+     "kind": "text",
+     "who": "P",
+     "la": "Deum de Deo, Lumen de Lúmine, Deum verum de Deo vero.",
+     "en": "God of God: Light of Light: true God of true God.",
+     "cont": true
+    },
+    {
+     "id": "credo-6",
+     "kind": "text",
+     "who": "P",
+     "la": "Génitum, non factum, consubstantiálem Patri: per quem ómnia facta sunt.",
+     "en": "Begotten, not made, consubstantial with the Father, by whom all things were made.",
+     "cont": true
+    },
+    {
+     "id": "credo-7",
+     "kind": "text",
+     "who": "P",
+     "la": "Qui propter nos hómines et propter nostram salútem descéndit de cælis.",
+     "en": "Who, for us men, and for our salvation, came down from heaven.",
+     "cont": true
+    },
+    {
+     "id": "credo-8",
+     "kind": "text",
+     "who": "P",
+     "la": "(Hic genuflectitur) Et incarnátus est de Spíritu Sancto ex María Vírgine: Et homo factus est.",
+     "en": "(Here kneel down.) And became incarnate by the Holy Ghost of the Virgin Mary: and was made man.",
+     "cont": true
+    },
+    {
+     "id": "credo-9",
+     "kind": "text",
+     "who": "P",
+     "la": "Crucifíxus étiam pro nobis: sub Póntio Piláto passus, et sepúltus est.",
+     "en": "He was crucified also for us, suffered under Pontius Pilate, and was buried.",
+     "cont": true
+    },
+    {
+     "id": "credo-10",
+     "kind": "text",
+     "who": "P",
+     "la": "Et resurréxit tértia die, secúndum Scriptúras.",
+     "en": "And the third day He rose again according to the Scriptures.",
+     "cont": true
+    },
+    {
+     "id": "credo-11",
+     "kind": "text",
+     "who": "P",
+     "la": "Et ascéndit in cælum: sedet ad déxteram Patris.",
+     "en": "And ascended into heaven, and sitteth at the right hand of the Father.",
+     "cont": true
+    },
+    {
+     "id": "credo-12",
+     "kind": "text",
+     "who": "P",
+     "la": "Et íterum ventúrus est cum glória judicáre vivos et mórtuos: cujus regni non erit finis.",
+     "en": "And He shall come again with glory to judge both the living and the dead, of whose kingdom there shall be no end.",
+     "cont": true
+    },
+    {
+     "id": "credo-13",
+     "kind": "text",
+     "who": "P",
+     "la": "Et in Spíritum Sanctum, Dóminum et vivificántem: qui ex Patre Filióque procédit.",
+     "en": "And in the Holy Ghost, the Lord and Giver of Life, proceeding from the Father and the Son.",
+     "cont": true
+    },
+    {
+     "id": "credo-14",
+     "kind": "text",
+     "who": "P",
+     "la": "Qui cum Patre et Fílio simul adorátur et conglorificátur: qui locútus est per Prophétas.",
+     "en": "Who together, with the Father and the Son, is adored and glorified: Who spoke by the prophets.",
+     "cont": true
+    },
+    {
+     "id": "credo-15",
+     "kind": "text",
+     "who": "P",
+     "la": "Et unam sanctam cathólicam et apostólicam Ecclésiam.",
+     "en": "And in one, holy, Catholic and Apostolic Church.",
+     "cont": true
+    },
+    {
+     "id": "credo-16",
+     "kind": "text",
+     "who": "P",
+     "la": "Confíteor unum baptísma in remissiónem peccatórum.",
+     "en": "I confess one baptism for the remission of sins.",
+     "cont": true
+    },
+    {
+     "id": "credo-17",
+     "kind": "text",
+     "who": "P",
+     "la": "Et exspécto resurrectiónem mortuórum.",
+     "en": "And I look for the resurrection of the dead.",
+     "cont": true
+    },
+    {
+     "id": "credo-18",
+     "kind": "text",
+     "who": "P",
+     "la": "Et vitam ventúri sæculi. Amen.",
+     "en": "And the life of the world to come. Amen.",
+     "cont": true
+    }
+   ]
+  },
+  {
+   "id": "offertory",
+   "title": "Offertórium",
+   "en": "Offertory",
+   "lines": [
+    {
+     "id": "offertory-1",
+     "kind": "rubric",
+     "en": "The priest kisses the altar, and turning to the people says:"
+    },
+    {
+     "id": "offertory-2",
+     "kind": "text",
+     "who": "P",
+     "la": "Dóminus vobíscum.",
+     "en": "The Lord be with you."
+    },
+    {
+     "id": "offertory-3",
+     "kind": "text",
+     "who": "R",
+     "la": "Et cum spíritu tuo.",
+     "en": "And with thy spirit."
+    },
+    {
+     "id": "offertory-4",
+     "kind": "text",
+     "who": "P",
+     "la": "Orémus.",
+     "en": "Let us pray."
+    },
+    {
+     "id": "offertory-5",
+     "kind": "proper",
+     "slot": "offertory",
+     "la": "Offertórium",
+     "en": "The Offertory verse of the day."
+    },
+    {
+     "id": "offertory-6",
+     "kind": "rubric",
+     "en": "The priest offers the host on the paten:"
+    },
+    {
+     "id": "offertory-7",
+     "kind": "text",
+     "who": "P",
+     "la": "Súscipe, sancte Pater, omnípotens ætérne Deus, hanc immaculátam hóstiam, quam ego indígnus fámulus tuus óffero tibi Deo meo vivo et vero, pro innumerabílibus peccátis, et offensiónibus, et neglegéntiis meis, et pro ómnibus circumstántibus, sed et pro ómnibus fidélibus christiánis vivis atque defúnctis: ut mihi, et illis profíciat ad salútem in vitam ætérnam. Amen.",
+     "en": "Accept, O holy Father, almighty and eternal God, this unspotted host, which I, Thy unworthy servant, offer unto Thee, my living and true God, for my innumerable sins, offenses, and negligences, and for all here present: as also for all faithful Christians, both living and dead, that it may avail both me and them for salvation unto life everlasting. Amen."
+    },
+    {
+     "id": "offertory-8",
+     "kind": "rubric",
+     "en": "Making the Sign of the Cross with the paten, he places the host upon the corporal. He pours wine and water into the chalice, blessing the water before it is mixed. He pours a few drops of water into the chalice containing wine, in remembrance of the water and blood which flowed from the side of Jesus when pierced by the soldier's lance."
+    },
+    {
+     "id": "offertory-9",
+     "kind": "text",
+     "who": "P",
+     "la": "Deus, ✠ qui humánæ substántiæ dignitátem mirabíliter condidísti, et mirabílius reformásti: da nobis per hujus aquæ et vini mystérium, ejus divinitátis esse consórtes, qui humanitátis nostræ fíeri dignátus est párticeps, Jesus Christus, Fílius tuus, Dóminus noster: Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus: per ómnia sǽcula sæculórum. Amen.",
+     "en": "O God, who, in creating human nature, didst wonderfully dignify it, and still more wonderfully restore it, grant that, by the Mystery of this water and wine, we may be made partakers of His divine nature, who vouchsafed to be made partaker of our human nature, even Jesus Christ our Lord, Thy Son, who with Thee, liveth and reigneth in the unity of the Holy Ghost, God: world without end. Amen."
+    },
+    {
+     "id": "offertory-10",
+     "kind": "rubric",
+     "en": "Then the priest takes the chalice, and offers it, saying:"
+    },
+    {
+     "id": "offertory-11",
+     "kind": "text",
+     "who": "P",
+     "la": "Offérimus tibi, Dómine, cálicem salutáris, tuam deprecántes cleméntiam: ut in conspéctu divínæ majestátis tuæ, pro nostra et totíus mundi salúte, cum odóre suavitátis ascéndat. Amen.",
+     "en": "We offer unto Thee, O Lord, the chalice of salvation, beseeching Thy clemency, that it may ascend before Thy divine Majesty, as a sweet savor, for our salvation, and for that of the whole world. Amen."
+    },
+    {
+     "id": "offertory-12",
+     "kind": "rubric",
+     "en": "The priest makes the Sign of the Cross with the chalice, places it upon the corporal, and covers it with the pall. Then, with his hands joined upon the Altar, and slightly bowing down, he says:"
+    },
+    {
+     "id": "offertory-13",
+     "kind": "text",
+     "who": "P",
+     "la": "In spíritu humilitátis et in ánimo contríto suscipiámur a te, Dómine: et sic fiat sacrifícium nostrum in conspéctu tuo hódie, ut pláceat tibi, Dómine Deus.",
+     "en": "Accept us, O Lord, in the spirit of humility and contrition of heart, and grant that the sacrifice which we offer this day in Thy sight may be pleasing to Thee, O Lord God."
+    },
+    {
+     "id": "offertory-14",
+     "kind": "rubric",
+     "en": "Raising his eyes towards heaven, extending and then joining his hands, the priest makes the Sign of the Cross over the host and the chalice, while he invokes the Holy Spirit."
+    },
+    {
+     "id": "offertory-15",
+     "kind": "text",
+     "who": "P",
+     "la": "Veni, sanctificátor omnípotens ætérne Deus: (Benedicit Oblata, prosequendo:) et béne✠dic hoc sacrifícium, tuo sancto nómini præparátum.",
+     "en": "Come, O almighty and eternal God, the Sanctifier, and bless ✠ this Sacrifice, prepared for the glory of Thy holy Name."
+    },
+    {
+     "id": "offertory-16",
+     "kind": "rubric",
+     "en": "The priest washes his fingers to symbolize the great purity and inner cleanliness of those who offer or participate in this great Sacrifice."
+    },
+    {
+     "id": "offertory-17",
+     "kind": "text",
+     "who": "P",
+     "la": "Lavábo inter innocéntes manus meas: et circúmdabo altáre tuum, Dómine: Ut áudiam vocem laudis, et enárrem univérsa mirabília tua. Dómine, diléxi decórem domus tuæ et locum habitatiónis glóriæ tuæ. Ne perdas cum ímpiis, Deus, ánimam meam, et cum viris sánguinum vitam meam: In quorum mánibus iniquitátes sunt: déxtera eórum repléta est munéribus. Ego autem in innocéntia mea ingréssus sum: rédime me et miserére mei. Pes meus stetit in dirécto: in ecclésiis benedícam te, Dómine.",
+     "en": "I will wash my hands among the innocent: and I will compass Thine altar, O Lord, That I may hear the voice of praise: and tell of all Thy wondrous works. I have loved, O Lord, the beauty of Thy house and the place where Thy glory dwelleth. Take not away my soul, O God, with the wicked: nor my life with blood-thirsty men. In whose hands are iniquities, their right hand is filled with gifts. But I have walked in my innocence: redeem me, and have mercy on me. My foot hath stood in the direct way, in the churches I will bless Thee, O Lord."
+    },
+    {
+     "id": "offertory-18",
+     "kind": "text",
+     "who": "P",
+     "la": "Glória Patri, et Fílio, et Spirítui Sancto. Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.",
+     "en": "Glory be to the Father, and to the Son, and to the Holy Ghost. As it was in the beginning, is now, and ever shall be, world without end. Amen."
+    },
+    {
+     "id": "offertory-19",
+     "kind": "rubric",
+     "en": "The Glória Patri is omitted in Passiontide and in Masses for the Dead."
+    },
+    {
+     "id": "offertory-20",
+     "kind": "rubric",
+     "en": "Bowing down before the middle of the altar, the priest, with joined hands, says:"
+    },
+    {
+     "id": "offertory-21",
+     "kind": "text",
+     "who": "P",
+     "la": "Súscipe, sancta Trínitas, hanc oblatiónem, quam tibi offérimus ob memóriam passiónis, resurrectiónis, et ascensiónis Jesu Christi, Dómini nostri: et in honórem beátæ Maríæ semper Vírginis, et beáti Joánnis Baptístæ, et sanctórum Apostolórum Petri et Pauli, et istórum et ómnium Sanctórum: ut illis profíciat ad honórem, nobis autem ad salútem: et illi pro nobis intercédere dignéntur in cælis, quorum memóriam ágimus in terris. Per eúndem Christum, Dóminum nostrum. Amen.",
+     "en": "Receive, O holy Trinity, this oblation which we make to Thee, in memory of the Passion, Resurrection and Ascension of our Lord Jesus Christ, and in honor of Blessed Mary, ever Virgin, blessed John the Baptist, the holy Apostles Peter and Paul, and of all the Saints, that it may avail unto their honor and our salvation, and may they vouchsafe to intercede for us in heaven, whose memory we celebrate on earth. Through the same Christ our Lord. Amen."
+    },
+    {
+     "id": "offertory-22",
+     "kind": "rubric",
+     "en": "The priest kisses the altar and, turning towards the people, extending, then joining his hands, says audibly:"
+    },
+    {
+     "id": "offertory-23",
+     "kind": "text",
+     "who": "P",
+     "la": "Oráte, fratres: ut meum ac vestrum sacrifícium acceptábile fiat apud Deum Patrem omnipoténtem.",
+     "en": "Brethren, pray that my Sacrifice and yours may be acceptable to God the Father almighty."
+    },
+    {
+     "id": "offertory-24",
+     "kind": "rubric",
+     "en": "The server answers:"
+    },
+    {
+     "id": "offertory-25",
+     "kind": "text",
+     "who": "R",
+     "la": "Suscípiat Dóminus sacrifícium de mánibus tuis (vel meis) ad laudem et glóriam nóminis sui, ad utilitátem quoque nostram, totiúsque Ecclésiæ suæ sanctæ.",
+     "en": "May the Lord receive the Sacrifice from thy hands, to the praise and glory of His Name, to our benefit and that of all His holy Church."
+    },
+    {
+     "id": "offertory-26",
+     "kind": "rubric",
+     "en": "The priest answers in a low voice:"
+    },
+    {
+     "id": "offertory-27",
+     "kind": "text",
+     "who": "P",
+     "la": "Amen.",
+     "en": "Amen."
+    },
+    {
+     "id": "offertory-28",
+     "kind": "proper",
+     "slot": "secret",
+     "la": "Secréta",
+     "en": "The Secret prayer of the day, said silently."
+    }
+   ]
+  },
+  {
+   "id": "preface",
+   "title": "Præfátio et Sanctus",
+   "en": "Preface and Sanctus",
+   "lines": [
+    {
+     "id": "preface-1",
+     "kind": "rubric",
+     "en": "The priest ends the Secret aloud:"
+    },
+    {
+     "id": "preface-2",
+     "kind": "text",
+     "who": "P",
+     "la": "Per ómnia sǽcula sæculórum.",
+     "en": "World without end."
+    },
+    {
+     "id": "preface-3",
+     "kind": "text",
+     "who": "R",
+     "la": "Amen.",
+     "en": "Amen."
+    },
+    {
+     "id": "preface-4",
+     "kind": "text",
+     "who": "P",
+     "la": "Dóminus vobíscum.",
+     "en": "The Lord be with you."
+    },
+    {
+     "id": "preface-5",
+     "kind": "text",
+     "who": "R",
+     "la": "Et cum spíritu tuo.",
+     "en": "And with thy spirit."
+    },
+    {
+     "id": "preface-6",
+     "kind": "text",
+     "who": "P",
+     "la": "Sursum corda.",
+     "en": "Lift up your hearts."
+    },
+    {
+     "id": "preface-7",
+     "kind": "text",
+     "who": "R",
+     "la": "Habémus ad Dóminum.",
+     "en": "We have lifted them up to the Lord."
+    },
+    {
+     "id": "preface-8",
+     "kind": "text",
+     "who": "P",
+     "la": "Grátias agámus Dómino, Deo nostro.",
+     "en": "Let us give thanks to the Lord our God."
+    },
+    {
+     "id": "preface-9",
+     "kind": "text",
+     "who": "R",
+     "la": "Dignum et justum est.",
+     "en": "It is meet and just."
+    },
+    {
+     "id": "preface-10",
+     "kind": "proper",
+     "slot": "preface",
+     "la": "Præfátio",
+     "en": "The Preface changes with the season and the feast."
+    },
+    {
+     "id": "preface-11",
+     "kind": "text",
+     "who": "P",
+     "la": "Sanctus, Sanctus, Sanctus Dóminus, Deus Sábaoth.",
+     "en": "Holy, Holy, Holy, Lord God of Sabaoth!"
+    },
+    {
+     "id": "preface-12",
+     "kind": "text",
+     "who": "P",
+     "la": "Pleni sunt cæli et terra glória tua.",
+     "en": "Heaven and earth are full of Thy glory!",
+     "cont": true
+    },
+    {
+     "id": "preface-13",
+     "kind": "text",
+     "who": "P",
+     "la": "Hosánna in excélsis.",
+     "en": "Hosanna in the highest!",
+     "cont": true
+    },
+    {
+     "id": "preface-14",
+     "kind": "text",
+     "who": "P",
+     "la": "Benedíctus, qui venit in nómine Dómini.",
+     "en": "Blessed is He that cometh in the Name of the Lord!",
+     "cont": true
+    },
+    {
+     "id": "preface-15",
+     "kind": "text",
+     "who": "P",
+     "la": "Hosánna in excélsis.",
+     "en": "Hosanna in the highest!",
+     "cont": true
+    }
+   ]
+  },
+  {
+   "id": "canon",
+   "title": "Canon Missæ",
+   "en": "Canon of the Mass",
+   "lines": [
+    {
+     "id": "canon-1",
+     "kind": "text",
+     "who": "P",
+     "la": "Te ígitur, clementíssime Pater, per Jesum Christum, Fílium tuum, Dóminum nostrum, súpplices rogámus, ac pétimus, (osculatur Altare et, junctis manibus ante pectus, dicit:) uti accépta hábeas et benedícas, (Signat ter super Hostiam et Calicem simul, dicens:) hæc ✠ dona, hæc ✠ múnera, hæc ✠ sancta sacrifícia illibáta, (Extensis manibus prosequitur:) in primis, quæ tibi offérimus pro Ecclésia tua sancta cathólica: quam pacificáre, custodíre, adunáre et régere dignéris toto orbe terrárum: una cum fámulo tuo Papa nostro N. et Antístite nostro N. et ómnibus orthodóxis, atque cathólicæ et apostólicæ fídei cultóribus.",
+     "en": "We therefore, humbly pray and beseech Thee, most merciful Father, through Jesus Christ, Thy Son, our Lord, (He kisses the altar) that Thou wouldst vouchsafe to accept and bless (He joins his hands and signs the oblation thrice with the Sign of the Cross.) these ✠ gifts, these ✠ presents, these ✠ holy unspotted Sacrifices, (Then extending his hands, he proceeds:) which in the first place we offer Thee for Thy holy Catholic Church to which vouchsafe to grant peace, as also to preserve, unite, and govern it throughout the world, together with Thy servant N. our Pope, and N. our Bishop, and all orthodox believers and professors of the Catholic and Apostolic Faith."
+    },
+    {
+     "id": "canon-2",
+     "kind": "rubric",
+     "en": "Commemoration of the living:"
+    },
+    {
+     "id": "canon-3",
+     "kind": "text",
+     "who": "P",
+     "la": "Meménto, Dómine, famulórum famularúmque tuárum N. et N. (Jungit manus, orat aliquantulum pro quibus orare intendit: deinde manibus extensis prosequitur:) et ómnium circumstántium, quorum tibi fides cógnita est et nota devótio, pro quibus tibi offérimus: vel qui tibi ófferunt hoc sacrifícium laudis, pro se suísque ómnibus: pro redemptióne animárum suárum, pro spe salútis et incolumitátis suæ: tibíque reddunt vota sua ætérno Deo, vivo et vero.",
+     "en": "Be mindful, O Lord, of Thy servants and handmaidens, N. and N. (The priest joins his hands and prays silently for those for whom he intends to pray. Then extending his hands, he proceeds:) and of all here present, whose faith and devotion are known unto Thee, for whom we offer, or who offer up to Thee, this sacrifice of praise for themselves, their families and friends, for the redemption of their souls, for the health and salvation they hope for; and who now pay their vows to Thee, the everlasting, living and true God."
+    },
+    {
+     "id": "canon-4",
+     "kind": "text",
+     "who": "P",
+     "la": "Communicántes, et memóriam venerántes, in primis gloriósæ semper Vírginis Maríæ, Genetrícis Dei et Dómini nostri Jesu Christi: sed et beáti Joseph, ejúsdem Vírginis Sponsi, et beatórum Apostolórum ac Mártyrum tuórum, Petri et Pauli, Andréæ, Jacóbi, Joánnis, Thomæ, Jacóbi, Philíppi, Bartholomǽi, Matthǽi, Simónis et Thaddǽi: Lini, Cleti, Cleméntis, Xysti, Cornélii, Cypriáni, Lauréntii, Chrysógoni, Joánnis et Pauli, Cosmæ et Damiáni: et ómnium Sanctórum tuórum; quorum méritis precibúsque concédas, ut in ómnibus protectiónis tuæ muniámur auxílio. (Jungit manus) Per eúndem Christum, Dóminum nostrum. Amen.",
+     "en": "We pray in union with and honor the memory, especially of the glorious ever Virgin Mary, mother of our God and Lord Jesus Christ: as also of the blessed Joseph, her Spouse, and of the blessed Apostles and Martyrs Peter and Paul, Andrew, James, John, Thomas, James, Philip, Bartholomew, Matthew, Simon, and Thaddeus; Linus, Cletus, Clement, Xystus, Cornelius, Cyprian, Lawrence, Chrysogonus, John and Paul, Cosmas and Damian, and of all Thy Saints, through whose merits and prayers, grant that we may in all things be defended by the help of Thy protection. (He joins his hands.) Through the same Christ our Lord. Amen."
+    },
+    {
+     "id": "canon-5",
+     "kind": "rubric",
+     "en": "Spreading his hands over the oblation:"
+    },
+    {
+     "id": "canon-6",
+     "kind": "text",
+     "who": "P",
+     "la": "Hanc ígitur oblatiónem servitútis nostræ, sed et cunctæ famíliæ tuæ, quǽsumus, Dómine, ut placátus accípias: diésque nostros in tua pace dispónas, atque ab ætérna damnatióne nos éripi, et in electórum tuórum júbeas grege numerári. (Jungit manus) Per Christum, Dóminum nostrum. Amen.",
+     "en": "We therefore beseech Thee, O Lord, graciously to accept this oblation of our service, as also of Thy whole family; and to dispose our days in Thy peace, preserve us from eternal damnation, and rank us in the number of Thine Elect. (He joins his hands.) Through the same Christ our Lord. Amen."
+    },
+    {
+     "id": "canon-7",
+     "kind": "text",
+     "who": "P",
+     "la": "Quam oblatiónem tu, Deus, in ómnibus, quǽsumus, (Signat ter super Oblata,) bene✠díctam, adscríp✠tam, ra✠tam, rationábilem, acceptabilémque fácere dignéris: (Signat semel super Hostiam,) ut nobis Cor✠pus, (et semel super Calicem,) et San✠guis fiat dilectíssimi Fílii tui, (Jungit manus,) Dómini nostri Jesu Christi.",
+     "en": "Which oblation do Thou, O God, vouchsafe in all respects, (He signs thrice the oblation with the Sign of the Cross.) to bless, ✠ approve, ✠ ratify, ✠ make worthy and acceptable; (He signs again the Host and chalice with the Sign of the Cross.) that it may be made for us the Body ✠ and Blood ✠ of Thy most beloved Son Jesus Christ our Lord."
+    },
+    {
+     "id": "canon-8",
+     "kind": "text",
+     "who": "P",
+     "la": "Qui prídie quam paterétur, (Accipit Hostiam,) accépit panem in sanctas ac venerábiles manus suas, (Elevat oculos ad cælum,) et elevátis óculis in cælum ad te Deum, Patrem suum omnipoténtem, (Caput inclinat,) tibi grátias agens, (Signat super Hostiam,) bene✠díxit, fregit, dedítque discípulis suis, dicens: Accípite, et manducáte ex hoc omnes.",
+     "en": "Who, the day before He suffered, (He takes the host.) took bread into His holy and venerable hands, (He raises his eyes to heaven.) and with His eyes lifted up towards heaven unto Thee, God, His almighty Father, giving thanks to Thee, (He signs the host with the Sign of the Cross) He blessed ✠ it, broke it and gave it to His disciples saying: Take and eat ye all of this,"
+    },
+    {
+     "id": "canon-9",
+     "kind": "text",
+     "who": "P",
+     "la": "HOC EST ENIM CORPUS MEUM.",
+     "en": "FOR THIS IS MY BODY.",
+     "solemn": true
+    },
+    {
+     "id": "canon-10",
+     "kind": "rubric",
+     "en": "The priest genuflects, elevates the Sacred Host, and genuflects again. Then, uncovering the chalice:"
+    },
+    {
+     "id": "canon-11",
+     "kind": "text",
+     "who": "P",
+     "la": "Símili modo postquam cenátum est, (Ambabus manibus accipit Calicem,) accípiens et hunc præclárum Cálicem in sanctas ac venerábiles manus suas: (item Caput inclinat,) item tibi grátias agens, (Sinistra tenens Calicem, dextera signat super eum,) bene✠díxit, dedítque discípulis suis, dicens: Accípite, et bíbite ex eo omnes.",
+     "en": "In like manner, after He had supped, (He takes the chalice with both his hands.) taking also this excellent chalice into His holy and venerable hands (He takes the chalice in his left hand, and with his right he signs it with the Sign of the Cross.) He blessed ✠, and gave it to His disciples, saying: Take and drink ye all of this,"
+    },
+    {
+     "id": "canon-12",
+     "kind": "text",
+     "who": "P",
+     "la": "HIC EST ENIM CALIX SANGUINIS MEI, NOVI ET ÆTERNI TESTAMENTI: MYSTERIUM FIDEI: QUI PRO VOBIS ET PRO MULTIS EFFUNDETUR IN REMISSIONEM PECCATORUM.",
+     "en": "FOR THIS IS THE CHALICE OF MY BLOOD OF THE NEW AND ETERNAL TESTAMENT, THE MYSTERY OF FAITH; WHICH SHALL BE SHED FOR YOU AND FOR MANY UNTO THE REMISSION OF SINS.",
+     "solemn": true
+    },
+    {
+     "id": "canon-13",
+     "kind": "rubric",
+     "en": "After the elevation of the Chalice, the priest says in a low voice:"
+    },
+    {
+     "id": "canon-14",
+     "kind": "text",
+     "who": "P",
+     "la": "Hæc quotiescúmque fecéritis, in mei memóriam faciétis.",
+     "en": "As often as ye do these things, ye shall do them in remembrance of Me."
+    },
+    {
+     "id": "canon-15",
+     "kind": "rubric",
+     "en": "The priest kneels and adores the Precious Blood; rising, he elevates the Chalice, and setting it down he covers it and adores it again."
+    },
+    {
+     "id": "canon-16",
+     "kind": "text",
+     "who": "P",
+     "la": "Unde et mémores, Dómine, nos servi tui, sed et plebs tua sancta, ejúsdem Christi Fílii tui, Dómini nostri, tam beátæ passiónis, nec non et ab ínferis resurrectiónis, sed et in cælos gloriósæ ascensiónis: offérimus præcláræ majestáti tuæ de tuis donis ac datis, (Jungit manus, et signat ter super Hostiam, et Calicem simul, dicens:) Hóstiam ✠ puram, Hóstiam ✠ sanctam, Hóstiam ✠ immaculátam, (Signat semel super Hostiam, dicens:) Panem ✠ sanctum vitæ ætérnæ, (et semel super Calicem, dicens:) et Cálicem ✠ salútis perpétuæ.",
+     "en": "Wherefore, O Lord, we Thy servants, as also Thy holy people, calling to mind the blessed Passion of the same Christ, Thy Son, our Lord, and also His Resurrection from the dead and His glorious Ascension into heaven: do offer unto Thy most excellent Majesty of Thine own gifts, bestowed upon us, (He joins his hands and signs thrice the Host and Chalice with the Sign of the Cross.) a pure ✠ Host, a holy ✠ Host, an unspotted ✠ Host, (He signs the Host and the Chalice, with the Sign of the Cross.) the holy ✠ Bread of eternal life, and the Chalice ✠ of everlasting salvation."
+    },
+    {
+     "id": "canon-17",
+     "kind": "rubric",
+     "en": "Extending his hands:"
+    },
+    {
+     "id": "canon-18",
+     "kind": "text",
+     "who": "P",
+     "la": "Supra quæ propítio ac seréno vultu respícere dignéris: et accépta habére, sicúti accépta habére dignátus es múnera púeri tui justi Abel, et sacrifícium Patriárchæ nostri Abrahæ: et quod tibi óbtulit summus sacérdos tuus Melchísedech, sanctum sacrifícium, immaculátam hóstiam.",
+     "en": "Upon which vouchsafe to look with a propitious and serene countenance, and to accept them, as Thou wert graciously pleased to accept the gifts of Thy just servant Abel, and the sacrifice of our patriarch Abraham, and that which Thy high priest Melchisedech offered to Thee, a holy sacrifice, an unspotted victim."
+    },
+    {
+     "id": "canon-19",
+     "kind": "rubric",
+     "en": "Bowing down, with his hands joined and placed upon the altar, he says:"
+    },
+    {
+     "id": "canon-20",
+     "kind": "text",
+     "who": "P",
+     "la": "Súpplices te rogámus, omnípotens Deus: jube hæc perférri per manus sancti Angeli tui in sublíme altáre tuum, in conspéctu divínæ majestátis tuæ: ut, quotquot (Osculatur Altare,) ex hac altáris participatióne sacrosánctum Fílii tui (Jungit manus, et signat semel super Hostiam, et semel super Calicem,) Cor✠pus, et Sán✠guinem sumpsérimus, (Seipsum signat, dicens:) omni benedictióne cælésti et grátia repleámur. (Jungit manus.) Per eúndem Christum, Dóminum nostrum. Amen.",
+     "en": "We most humbly beseech Thee, almighty God, command these offerings to be borne by the hands of Thy holy Angels to Thine altar on high, in the sight of Thy divine majesty, that as many (He kisses the altar.) as shall partake of the most holy (He joins his hand, and signs the Host and the Chalice with the Sign of the Cross.) Body ✠ and Blood ✠ of Thy Son (He signs himself with the Sign of the Cross.) at this altar, may be filled with every heavenly grace and blessing. Through the same Christ our Lord. Amen."
+    },
+    {
+     "id": "canon-21",
+     "kind": "rubric",
+     "en": "Commemoration of the dead:"
+    },
+    {
+     "id": "canon-22",
+     "kind": "text",
+     "who": "P",
+     "la": "Meménto étiam, Dómine, famulórum famularúmque tuárum N. et N., qui nos præcessérunt cum signo fídei, et dórmiunt in somno pacis. (Jungit manus, orat aliquántulum pro iis defunctis, pro quibus orare intendit, deinde extensis manibus prosequitur:) Ipsis, Dómine, et ómnibus in Christo quiescéntibus locum refrigérii, lucis, et pacis, ut indúlgeas, deprecámur. (Jungit manus, et caput inclinat, dicens:) Per eúndem Christum, Dóminum nostrum. Amen.",
+     "en": "Remember also, O Lord, Thy servants and handmaids N. and N., who are gone before us with the sign of faith, and rest in the sleep of peace. (He joins his hands and prays for such of the dead as he intends to pray for, then extending his hands he proceeds:) To these, O Lord, and to all that rest in Christ, grant, we beseech Thee, a place of refreshment, light, and peace; (He joins his hands, and bows his head:) Through the same Christ our Lord. Amen."
+    },
+    {
+     "id": "canon-23",
+     "kind": "rubric",
+     "en": "Pronounces in a somewhat elevated tone of voice, to symbolize an act of public self-humiliation; at the same time he strikes his breast in a token of contrition."
+    },
+    {
+     "id": "canon-24",
+     "kind": "text",
+     "who": "P",
+     "la": "Nobis quoque peccatóribus (Extensis manibus ut prius, secrete prosequitur:) fámulis tuis, de multitúdine miseratiónum tuárum sperántibus, partem áliquam et societátem donáre dignéris, cum tuis sanctis Apóstolis et Martýribus: cum Joánne, Stéphano, Matthía, Bárnaba, Ignátio, Alexándro, Marcellíno, Petro, Felicitáte, Perpétua, Agatha, Lúcia, Agnéte, Cæcília, Anastásia, et ómnibus Sanctis tuis: intra quorum nos consórtium, non æstimátor mériti, sed véniæ, quǽsumus, largítor admítte. (Jungit manus.) Per Christum, Dóminum nostrum.",
+     "en": "To us also, Thy sinful servants, confiding in the multitude of Thy mercies, vouchsafe to grant some part and fellowship with Thy holy Apostles and Martyrs, with John, Stephen, Matthias, Barnabas, Ignatius, Alexander, Marcellinus, Peter, Felicitas, Perpetua, Agatha, Lucy, Agnes, Cecilia, Anastasia, and with all Thy Saints, into whose company we beseech Thee to admit us, not weighing our merits, but pardoning our offenses. (He joins his hands.) Through Christ our Lord."
+    },
+    {
+     "id": "canon-25",
+     "kind": "text",
+     "who": "P",
+     "la": "Per quem hæc ómnia, Dómine, semper bona creas, (Signat ter super Hostiam, et Calicem simul, dicens:) sanctí✠ficas, viví✠ficas, bene✠dícis et præstas nobis.",
+     "en": "By Whom, O Lord, Thou dost ever create, (He signs thrice the Host and the Chalice, saying:) sanctify, ✠ quicken, ✠ bless, ✠ and give unto us all these good things."
+    },
+    {
+     "id": "canon-26",
+     "kind": "rubric",
+     "en": "He uncovers the Chalice, and genuflects: then taking the Host in his right hand, and holding the Chalice in his left, he signs with the Sign of the Cross three times across the Chalice, saying:"
+    },
+    {
+     "id": "canon-27",
+     "kind": "text",
+     "who": "P",
+     "la": "Per Ip✠sum, et cum Ip✠so, et in Ip✠so, (Cum ipsa Hostia signat bis inter se et Calicem, dicens:) est tibi Deo Patri ✠ omnipoténti, in unitáte Spíritus ✠ Sancti, (Elevans parum Calicem cum Hostia, dicit:) omnis honor, et glória.",
+     "en": "By Him, ✠ and with Him, ✠ and in Him ✠ (He signs twice between the Chalice and his breast.) is to Thee, God the Father ✠ almighty, in the unity of the Holy ✠ Ghost, (He elevates a little the Chalice with the Host.) all honor and glory."
+    },
+    {
+     "id": "canon-28",
+     "kind": "rubric",
+     "en": "Replacing the Host, and covering the Chalice, he kneels down, and rising again, he says (or sings):"
+    },
+    {
+     "id": "canon-29",
+     "kind": "text",
+     "who": "P",
+     "la": "Per ómnia sǽcula sæculórum.",
+     "en": "World without end."
+    },
+    {
+     "id": "canon-30",
+     "kind": "text",
+     "who": "R",
+     "la": "Amen.",
+     "en": "Amen."
+    }
+   ]
+  },
+  {
+   "id": "communion",
+   "title": "Pater noster et Commúnio",
+   "en": "Our Father and Communion",
+   "lines": [
+    {
+     "id": "communion-1",
+     "kind": "text",
+     "who": "P",
+     "la": "Orémus. Præcéptis salutáribus móniti, et divína institutióne formáti audémus dícere: (Extendit manus.)",
+     "en": "Let us pray. Instructed by Thy saving precepts, and following Thy divine institution, we are bold to say:"
+    },
+    {
+     "id": "communion-2",
+     "kind": "text",
+     "who": "P",
+     "la": "Pater noster, qui es in cælis.",
+     "en": "Our Father, who art in heaven,"
+    },
+    {
+     "id": "communion-3",
+     "kind": "text",
+     "who": "P",
+     "la": "Sanctificétur nomen tuum.",
+     "en": "hallowed be Thy Name;",
+     "cont": true
+    },
+    {
+     "id": "communion-4",
+     "kind": "text",
+     "who": "P",
+     "la": "Advéniat regnum tuum.",
+     "en": "Thy kingdom come;",
+     "cont": true
+    },
+    {
+     "id": "communion-5",
+     "kind": "text",
+     "who": "P",
+     "la": "Fiat volúntas tua, sicut in cælo et in terra.",
+     "en": "Thy will be done on earth as it is in heaven.",
+     "cont": true
+    },
+    {
+     "id": "communion-6",
+     "kind": "text",
+     "who": "P",
+     "la": "Panem nostrum quotidiánum da nobis hódie.",
+     "en": "Give us this day our daily bread.",
+     "cont": true
+    },
+    {
+     "id": "communion-7",
+     "kind": "text",
+     "who": "P",
+     "la": "Et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris.",
+     "en": "And forgive us our trespasses, as we forgive those who trespass against us.",
+     "cont": true
+    },
+    {
+     "id": "communion-8",
+     "kind": "text",
+     "who": "P",
+     "la": "Et ne nos indúcas in tentatiónem:",
+     "en": "And lead us not into temptation.",
+     "cont": true
+    },
+    {
+     "id": "communion-9",
+     "kind": "text",
+     "who": "R",
+     "la": "Sed líbera nos a malo.",
+     "en": "But deliver us from evil."
+    },
+    {
+     "id": "communion-10",
+     "kind": "rubric",
+     "en": "The priest answers silently: Amen."
+    },
+    {
+     "id": "communion-11",
+     "kind": "rubric",
+     "en": "Then the priest takes the paten between the first and second finger and says:"
+    },
+    {
+     "id": "communion-12",
+     "kind": "text",
+     "who": "P",
+     "la": "Líbera nos, quǽsumus, Dómine, ab ómnibus malis, prætéritis, præséntibus et futúris: et intercedénte beáta et gloriósa semper Vírgine Dei Genetríce María, cum beátis Apóstolis tuis Petro et Paulo, atque Andréa, et ómnibus Sanctis, (Signat se cum Patena a fronte ad pectus,) da propítius pacem in diébus nostris: (Patenam osculatur,) ut, ope misericórdiæ tuæ adjúti, et a peccáto simus semper líberi et ab omni perturbatióne secúri.",
+     "en": "Deliver us, we beseech Thee, O Lord, from all evils, past, present, and to come; and by the intercession of the Blessed and glorious ever Virgin Mary, Mother of God, and of the holy Apostles, Peter and Paul, and of Andrew, and of all the Saints, (He signs himself with the paten, and then kisses it.) mercifully grant peace in our days, that through the assistance of Thy mercy we may be always free from sin, and secure from all disturbance."
+    },
+    {
+     "id": "communion-13",
+     "kind": "rubric",
+     "en": "He breaks the Host over the chalice, saying:"
+    },
+    {
+     "id": "communion-14",
+     "kind": "text",
+     "who": "P",
+     "la": "Per eúndem Dóminum nostrum Jesum Christum, Fílium tuum. Qui tecum vivit et regnat in unitáte Spíritus Sancti Deus.",
+     "en": "Through the same Jesus Christ, Thy Son, our Lord. Who with Thee in the unity of the Holy Ghost liveth and reigneth God,"
+    },
+    {
+     "id": "communion-15",
+     "kind": "text",
+     "who": "P",
+     "la": "Per ómnia sǽcula sæculórum.",
+     "en": "World without end."
+    },
+    {
+     "id": "communion-16",
+     "kind": "text",
+     "who": "R",
+     "la": "Amen.",
+     "en": "Amen."
+    },
+    {
+     "id": "communion-17",
+     "kind": "rubric",
+     "en": "The priest makes the Sign of the Cross with the Particle over the Chalice, saying:"
+    },
+    {
+     "id": "communion-18",
+     "kind": "text",
+     "who": "P",
+     "la": "Pax ✠ Dómini sit ✠ semper vobís✠cum.",
+     "en": "The peace ✠ of the Lord be ✠ always with ✠ you."
+    },
+    {
+     "id": "communion-19",
+     "kind": "text",
+     "who": "R",
+     "la": "Et cum spíritu tuo.",
+     "en": "And with thy spirit."
+    },
+    {
+     "id": "communion-20",
+     "kind": "rubric",
+     "en": "He puts the Particle into the Chalice, saying:"
+    },
+    {
+     "id": "communion-21",
+     "kind": "text",
+     "who": "P",
+     "la": "Hæc commíxtio, et consecrátio Córporis et Sánguinis Dómini nostri Jesu Christi, fiat accipiéntibus nobis in vitam ætérnam. Amen.",
+     "en": "May this mixture and consecration of the Body and Blood of our Lord Jesus Christ be to us who receive it effectual unto eternal life. Amen."
+    },
+    {
+     "id": "communion-22",
+     "kind": "rubric",
+     "en": "He covers the Chalice, genuflects and rises; then bowing down and striking his breast thrice, he says:"
+    },
+    {
+     "id": "communion-23",
+     "kind": "text",
+     "who": "P",
+     "la": "Agnus Dei, qui tollis peccáta mundi: miserére nobis.",
+     "en": "Lamb of God, who takest away the sins of the world, have mercy on us."
+    },
+    {
+     "id": "communion-24",
+     "kind": "text",
+     "who": "P",
+     "la": "Agnus Dei, qui tollis peccáta mundi: miserére nobis.",
+     "en": "Lamb of God, who takest away the sins of the world, have mercy on us."
+    },
+    {
+     "id": "communion-25",
+     "kind": "text",
+     "who": "P",
+     "la": "Agnus Dei, qui tollis peccáta mundi: dona nobis pacem.",
+     "en": "Lamb of God, who takest away the sins of the world, grant us peace."
+    },
+    {
+     "id": "communion-26",
+     "kind": "rubric",
+     "en": "In Masses for the Dead, he says twice, instead of Miserere nobis: have mercy on us. Grant them rest. And lastly: Grant them eternal rest."
+    },
+    {
+     "id": "communion-27",
+     "kind": "rubric",
+     "en": "With his hands joined and resting on the altar, standing inclined, he says the three following prayers:"
+    },
+    {
+     "id": "communion-28",
+     "kind": "text",
+     "who": "P",
+     "la": "Dómine Jesu Christe, qui dixísti Apóstolis tuis: Pacem relínquo vobis, pacem meam do vobis: ne respícias peccáta mea, sed fidem Ecclésiæ tuæ; eámque secúndum voluntátem tuam pacificáre et coadunáre dignéris: Qui vivis et regnas Deus per ómnia sǽcula sæculórum. Amen.",
+     "en": "O Lord Jesus Christ, who saidst to Thine Apostles: Peace I leave you, My peace I give you: regard not my sins, but the faith of Thy Church; and vouchsafe to grant her that peace and unity which is agreeable to Thy will: Who livest and reignest God, world without end. Amen."
+    },
+    {
+     "id": "communion-29",
+     "kind": "text",
+     "who": "P",
+     "la": "Dómine Jesu Christe, Fili Dei vivi, qui ex voluntáte Patris, cooperánte Spíritu Sancto, per mortem tuam mundum vivificásti: líbera me per hoc sacrosánctum Corpus et Sánguinem tuum ab ómnibus iniquitátibus meis, et univérsis malis: et fac me tuis semper inhærére mandátis, et a te numquam separári permíttas: Qui cum eódem Deo Patre et Spíritu Sancto vivis et regnas Deus in sǽcula sæculórum. Amen.",
+     "en": "O Lord Jesus Christ, Son of the living God, who, according to the will of Thy Father, with the cooperation of the Holy Ghost, hast by Thy death given life to the world; deliver me by this Thy most sacred Body and Blood, from all my iniquities and from all evils; and make me always cleave to Thy commandments, and suffer me never to be separated from Thee, Who livest and reignest, with the same God the Father and the Holy Ghost, God, world without end. Amen."
+    },
+    {
+     "id": "communion-30",
+     "kind": "text",
+     "who": "P",
+     "la": "Percéptio Córporis tui, Dómine Jesu Christe, quod ego indígnus súmere præsúmo, non mihi provéniat in judícium et condemnatiónem: sed pro tua pietáte prosit mihi ad tutaméntum mentis et córporis, et ad medélam percipiéndam: Qui vivis et regnas cum Deo Patre in unitáte Spíritus Sancti Deus, per ómnia sǽcula sæculórum. Amen.",
+     "en": "Let not the partaking of Thy Body, O Lord, Jesus Christ, which I, though unworthy, presume to receive, turn to my judgment and condemnation; but let it, through Thy mercy, become a safeguard and remedy, both for soul and body; Who with God the Father, in the unity of the Holy Ghost, livest and reignest God, world without end. Amen."
+    },
+    {
+     "id": "communion-31",
+     "kind": "rubric",
+     "en": "The priest genuflects, rises and says:"
+    },
+    {
+     "id": "communion-32",
+     "kind": "text",
+     "who": "P",
+     "la": "Panem cæléstem accípiam, et nomen Dómini invocábo.",
+     "en": "I will take the Bread of heaven, and will call upon the Name of the Lord."
+    },
+    {
+     "id": "communion-33",
+     "kind": "rubric",
+     "en": "Slightly inclining, he takes both halves of the Host between the thumb and forefinger of his left hand, and the paten between the same forefinger and the middle one; then striking his breast with his right hand, and raising his voice a little, he says three times devoutly and humbly:"
+    },
+    {
+     "id": "communion-34",
+     "kind": "text",
+     "who": "P",
+     "la": "Dómine, non sum dignus, (Et secrete prosequitur:) ut intres sub tectum meum: sed tantum dic verbo, et sanábitur ánima mea.",
+     "en": "Lord, I am not worthy that Thou shouldst enter under my roof; say but the word, and my soul shall be healed."
+    },
+    {
+     "id": "communion-35",
+     "kind": "text",
+     "who": "P",
+     "la": "Dómine, non sum dignus, (Et secrete prosequitur:) ut intres sub tectum meum: sed tantum dic verbo, et sanábitur ánima mea.",
+     "en": "Lord, I am not worthy that Thou shouldst enter under my roof; say but the word, and my soul shall be healed."
+    },
+    {
+     "id": "communion-36",
+     "kind": "text",
+     "who": "P",
+     "la": "Dómine, non sum dignus, (Et secrete prosequitur:) ut intres sub tectum meum: sed tantum dic verbo, et sanábitur ánima mea.",
+     "en": "Lord, I am not worthy that Thou shouldst enter under my roof; say but the word, and my soul shall be healed."
+    },
+    {
+     "id": "communion-37",
+     "kind": "rubric",
+     "en": "Then with his right hand, making the Sign of the Cross with the Host over the paten, he says:"
+    },
+    {
+     "id": "communion-38",
+     "kind": "text",
+     "who": "P",
+     "la": "Corpus Dómini nostri Jesu Christi custódiat ánimam meam in vitam ætérnam. Amen.",
+     "en": "The Body of our Lord Jesus Christ preserve my soul unto life everlasting. Amen."
+    },
+    {
+     "id": "communion-39",
+     "kind": "rubric",
+     "en": "Then he uncovers the Chalice, genuflects, collects whatever fragments may remain on the corporal, and purifies the paten over the Chalice, saying:"
+    },
+    {
+     "id": "communion-40",
+     "kind": "text",
+     "who": "P",
+     "la": "Quid retríbuam Dómino pro ómnibus, quæ retríbuit mihi? Cálicem salutáris accípiam, et nomen Dómini invocábo. Laudans invocábo Dóminum, et ab inimícis meis salvus ero.",
+     "en": "What return shall I make to the Lord for all He has given to me? I will take the chalice of salvation, and call upon the Name of the Lord. Praising I will call upon the Lord, and I shall be saved from my enemies."
+    },
+    {
+     "id": "communion-41",
+     "kind": "rubric",
+     "en": "The priest takes the Chalice and making the Sign of the Cross with it, says:"
+    },
+    {
+     "id": "communion-42",
+     "kind": "text",
+     "who": "P",
+     "la": "Sanguis Dómini nostri Jesu Christi custódiat ánimam meam in vitam ætérnam. Amen.",
+     "en": "The Blood of our Lord Jesus Christ preserve my soul unto life everlasting. Amen."
+    },
+    {
+     "id": "communion-43",
+     "kind": "rubric",
+     "en": "For the Communion of the faithful the priest turns with a Host, saying the words below. The 1962 rubrics omit the Confiteor that was formerly said at this point; many places keep it by custom."
+    },
+    {
+     "id": "communion-44",
+     "kind": "text",
+     "who": "P",
+     "la": "Ecce Agnus Dei, ecce, qui tollit peccáta mundi.",
+     "en": "Behold the Lamb of God, behold Him who taketh away the sins of the world."
+    },
+    {
+     "id": "communion-45",
+     "kind": "rubric",
+     "en": "Then, three times. In many places the people say it with him:"
+    },
+    {
+     "id": "communion-46",
+     "kind": "text",
+     "who": "A",
+     "la": "Dómine, non sum dignus, ut intres sub tectum meum, sed tantum dic verbo, et sanábitur ánima mea.",
+     "en": "Lord, I am not worthy that Thou shouldst enter under my roof; say but the word, and my soul shall be healed."
+    },
+    {
+     "id": "communion-47",
+     "kind": "rubric",
+     "en": "To each communicant:"
+    },
+    {
+     "id": "communion-48",
+     "kind": "text",
+     "who": "P",
+     "la": "Corpus Dómini nostri Jesu Christi custódiat ánimam tuam in vitam ætérnam. Amen.",
+     "en": "The Body of our Lord Jesus Christ preserve thy soul unto life everlasting. Amen."
+    },
+    {
+     "id": "communion-49",
+     "kind": "rubric",
+     "en": "At the ablutions:"
+    },
+    {
+     "id": "communion-50",
+     "kind": "text",
+     "who": "P",
+     "la": "Quod ore súmpsimus, Dómine, pura mente capiámus: et de múnere temporáli fiat nobis remédium sempitérnum.",
+     "en": "Grant, O Lord, that what we have taken with our mouth, we may receive with a pure mind; and from a temporal gift may it become to us an eternal remedy."
+    },
+    {
+     "id": "communion-51",
+     "kind": "text",
+     "who": "P",
+     "la": "Corpus tuum, Dómine, quod sumpsi, et Sanguis, quem potávi, adhǽreat viscéribus meis: et præsta; ut in me non remáneat scélerum mácula, quem pura et sancta refecérunt sacraménta: Qui vivis et regnas in sǽcula sæculórum. Amen.",
+     "en": "May Thy Body, O Lord, which I have received, and Thy Blood which I have drunk, cleave to my bowels; and grant that no stain of sin may remain in me, who have been fed with this pure and holy Sacrament; Who livest and reignest for ever and ever. Amen."
+    }
+   ]
+  },
+  {
+   "id": "postcommunion",
+   "title": "Commúnio et Postcommúnio",
+   "en": "Communion verse and Postcommunion",
+   "lines": [
+    {
+     "id": "postcommunion-1",
+     "kind": "proper",
+     "slot": "communion",
+     "la": "Commúnio",
+     "en": "The Communion verse of the day."
+    },
+    {
+     "id": "postcommunion-2",
+     "kind": "rubric",
+     "en": "The priest kisses the altar. Then he turns to the people, and says or sings:"
+    },
+    {
+     "id": "postcommunion-3",
+     "kind": "text",
+     "who": "P",
+     "la": "Dóminus vobíscum.",
+     "en": "The Lord be with you."
+    },
+    {
+     "id": "postcommunion-4",
+     "kind": "text",
+     "who": "R",
+     "la": "Et cum spíritu tuo.",
+     "en": "And with thy spirit."
+    },
+    {
+     "id": "postcommunion-5",
+     "kind": "text",
+     "who": "P",
+     "la": "Orémus.",
+     "en": "Let us pray."
+    },
+    {
+     "id": "postcommunion-6",
+     "kind": "proper",
+     "slot": "postcommunion",
+     "la": "Postcommúnio",
+     "en": "The Postcommunion prayer of the day."
+    }
+   ]
+  },
+  {
+   "id": "dismissal",
+   "title": "Ite, Missa est",
+   "en": "Dismissal, blessing and Last Gospel",
+   "lines": [
+    {
+     "id": "dismissal-1",
+     "kind": "text",
+     "who": "P",
+     "la": "Dóminus vobíscum.",
+     "en": "The Lord be with you."
+    },
+    {
+     "id": "dismissal-2",
+     "kind": "text",
+     "who": "R",
+     "la": "Et cum spíritu tuo.",
+     "en": "And with thy spirit."
+    },
+    {
+     "id": "dismissal-3",
+     "kind": "text",
+     "who": "P",
+     "la": "Ite, Missa est.",
+     "en": "Go, the Mass is ended."
+    },
+    {
+     "id": "dismissal-4",
+     "kind": "text",
+     "who": "R",
+     "la": "Deo grátias.",
+     "en": "Thanks be to God."
+    },
+    {
+     "id": "dismissal-5",
+     "kind": "rubric",
+     "en": "Bowing before the altar, silently:"
+    },
+    {
+     "id": "dismissal-6",
+     "kind": "text",
+     "who": "P",
+     "la": "Pláceat tibi, sancta Trínitas, obséquium servitútis meæ: et præsta; ut sacrifícium, quod óculis tuæ majestátis indígnus óbtuli, tibi sit acceptábile, mihíque et ómnibus, pro quibus illud óbtuli, sit, te miseránte, propitiábile. Per Christum, Dóminum nostrum. Amen.",
+     "en": "May the performance of my homage be pleasing to Thee, O holy Trinity: and grant that the Sacrifice which I, though unworthy, have offered up in the sight of Thy Majesty, may be acceptable to Thee, and through Thy mercy, be a propitiation for me, and for all those for whom I have offered it. Through Christ our Lord. Amen."
+    },
+    {
+     "id": "dismissal-7",
+     "kind": "rubric",
+     "en": "He kisses the altar, and raising his eyes, extending, raising and joining his hands, he bows down his head and says:"
+    },
+    {
+     "id": "dismissal-8",
+     "kind": "text",
+     "who": "P",
+     "la": "Benedícat vos omnípotens Deus, Pater, et Fílius, ✠ et Spíritus Sanctus.",
+     "en": "May almighty God the Father, Son, ✠ and Holy Ghost, bless you."
+    },
+    {
+     "id": "dismissal-9",
+     "kind": "text",
+     "who": "R",
+     "la": "Amen.",
+     "en": "Amen."
+    },
+    {
+     "id": "dismissal-10",
+     "kind": "rubric",
+     "en": "Then turning to the Gospel side of the altar, the priest says:"
+    },
+    {
+     "id": "dismissal-11",
+     "kind": "text",
+     "who": "P",
+     "la": "Dóminus vobíscum.",
+     "en": "The Lord be with you."
+    },
+    {
+     "id": "dismissal-12",
+     "kind": "text",
+     "who": "R",
+     "la": "Et cum spíritu tuo.",
+     "en": "And with thy spirit."
+    },
+    {
+     "id": "dismissal-13",
+     "kind": "rubric",
+     "en": "He then traces the Sign of the Cross, first upon the altar, and then upon his forehead, lips, and breast, and says:"
+    },
+    {
+     "id": "dismissal-14",
+     "kind": "text",
+     "who": "P",
+     "la": "Inítium ✠ sancti Evangélii secúndum Joánnem.",
+     "en": "The beginning ✠ of the holy Gospel according to John."
+    },
+    {
+     "id": "dismissal-15",
+     "kind": "text",
+     "who": "R",
+     "la": "Glória tibi, Dómine.",
+     "en": "Glory be to Thee, O Lord."
+    },
+    {
+     "id": "dismissal-16",
+     "kind": "text",
+     "who": "P",
+     "la": "In princípio erat Verbum, et Verbum erat apud Deum, et Deus erat Verbum.",
+     "en": "In the beginning was the Word, and the Word was with God, and the Word was God."
+    },
+    {
+     "id": "dismissal-17",
+     "kind": "text",
+     "who": "P",
+     "la": "Hoc erat in princípio apud Deum.",
+     "en": "The same was in the beginning with God.",
+     "cont": true
+    },
+    {
+     "id": "dismissal-18",
+     "kind": "text",
+     "who": "P",
+     "la": "Omnia per ipsum facta sunt: et sine ipso factum est nihil, quod factum est:",
+     "en": "All things were made by Him, and without Him was made nothing that was made:",
+     "cont": true
+    },
+    {
+     "id": "dismissal-19",
+     "kind": "text",
+     "who": "P",
+     "la": "in ipso vita erat, et vita erat lux hóminum:",
+     "en": "in Him was life, and the life was the Light of men;",
+     "cont": true
+    },
+    {
+     "id": "dismissal-20",
+     "kind": "text",
+     "who": "P",
+     "la": "et lux in ténebris lucet, et ténebræ eam non comprehendérunt.",
+     "en": "and the Light shineth in darkness, and the darkness did not comprehend it.",
+     "cont": true
+    },
+    {
+     "id": "dismissal-21",
+     "kind": "text",
+     "who": "P",
+     "la": "Fuit homo missus a Deo, cui nomen erat Joánnes.",
+     "en": "There was a man sent from God, whose name was John.",
+     "cont": true
+    },
+    {
+     "id": "dismissal-22",
+     "kind": "text",
+     "who": "P",
+     "la": "Hic venit in testimónium, ut testimónium perhibéret de lúmine, ut omnes créderent per illum.",
+     "en": "This man came for a witness, to testify concerning the Light, that all might believe through Him.",
+     "cont": true
+    },
+    {
+     "id": "dismissal-23",
+     "kind": "text",
+     "who": "P",
+     "la": "Non erat ille lux, sed ut testimónium perhibéret de lúmine.",
+     "en": "He was not the Light, but he was to testify concerning the Light.",
+     "cont": true
+    },
+    {
+     "id": "dismissal-24",
+     "kind": "text",
+     "who": "P",
+     "la": "Erat lux vera, quæ illúminat omnem hóminem veniéntem in hunc mundum.",
+     "en": "That was the true Light, which enlighteneth every man that cometh into this world.",
+     "cont": true
+    },
+    {
+     "id": "dismissal-25",
+     "kind": "text",
+     "who": "P",
+     "la": "In mundo erat, et mundus per ipsum factus est, et mundus eum non cognóvit.",
+     "en": "He was in the world, and the world was made by Him, and the world knew Him not.",
+     "cont": true
+    },
+    {
+     "id": "dismissal-26",
+     "kind": "text",
+     "who": "P",
+     "la": "In própria venit, et sui eum non recepérunt.",
+     "en": "He came unto His own, and His own received Him not.",
+     "cont": true
+    },
+    {
+     "id": "dismissal-27",
+     "kind": "text",
+     "who": "P",
+     "la": "Quotquot autem recepérunt eum, dedit eis potestátem fílios Dei fíeri, his, qui credunt in nómine ejus:",
+     "en": "But as many as received Him to them He gave power to become sons of God, to them that believe in His Name,",
+     "cont": true
+    },
+    {
+     "id": "dismissal-28",
+     "kind": "text",
+     "who": "P",
+     "la": "qui non ex sanguínibus, neque ex voluntáte carnis, neque ex voluntáte viri, sed ex Deo nati sunt.",
+     "en": "who are born not of blood, nor of the will of the flesh, nor of the will of man, but of God.",
+     "cont": true
+    },
+    {
+     "id": "dismissal-29",
+     "kind": "text",
+     "who": "P",
+     "la": "(Genuflectit dicens:) Et Verbum caro factum est, (Et surgens prosequitur:)",
+     "en": "(Here all kneel.) And the Word was made flesh,",
+     "cont": true
+    },
+    {
+     "id": "dismissal-30",
+     "kind": "text",
+     "who": "P",
+     "la": "et habitávit in nobis:",
+     "en": "and dwelt among us:",
+     "cont": true
+    },
+    {
+     "id": "dismissal-31",
+     "kind": "text",
+     "who": "P",
+     "la": "et vídimus glóriam ejus, glóriam quasi Unigéniti a Patre, plenum grátiæ et veritátis.",
+     "en": "and we saw His glory, the glory as of the Only begotten of the Father, full of grace and truth.",
+     "cont": true
+    },
+    {
+     "id": "dismissal-32",
+     "kind": "text",
+     "who": "R",
+     "la": "Deo grátias.",
+     "en": "Thanks be to God."
+    }
+   ]
+  },
+  {
+   "id": "leonine",
+   "title": "Preces post Missam",
+   "en": "Leonine prayers after Low Mass",
+   "lines": [
+    {
+     "id": "leonine-1",
+     "kind": "rubric",
+     "en": "To be said kneeling after the celebration of Low Mass."
+    },
+    {
+     "id": "leonine-2",
+     "kind": "rubric",
+     "en": "The Hail Mary is said three times."
+    },
+    {
+     "id": "leonine-3",
+     "kind": "text",
+     "who": "P",
+     "la": "Ave María, grátia plena, Dóminus tecum, benedícta tu in muliéribus et benedíctus fructus ventris tui, Jesus.",
+     "en": "Hail Mary, full of grace; The Lord is with thee; Blessed art thou amongst women, And blessed is the fruit of thy womb, Jesus."
+    },
+    {
+     "id": "leonine-4",
+     "kind": "text",
+     "who": "A",
+     "la": "Sancta María, Mater Dei, ora pro nobis peccatóribus, nunc et in hora mortis nostræ. Amen.",
+     "en": "Holy Mary, Mother of God, Pray for us sinners, now and at the hour of our death. Amen."
+    },
+    {
+     "id": "leonine-5",
+     "kind": "text",
+     "who": "A",
+     "la": "Salve Regína, Mater misericórdiæ, vita, dulcédo, et spes nostra, salve.",
+     "en": "Hail, holy Queen, Mother of Mercy, our life, our sweetness, and our hope."
+    },
+    {
+     "id": "leonine-6",
+     "kind": "text",
+     "who": "A",
+     "la": "Ad te clamámus, éxsules fílii Evæ.",
+     "en": "To thee do we cry, poor banished children of Eve.",
+     "cont": true
+    },
+    {
+     "id": "leonine-7",
+     "kind": "text",
+     "who": "A",
+     "la": "Ad te suspirámus geméntes et flentes in hac lacrymárum valle.",
+     "en": "To thee do we send up our sighs, mourning and weeping in this valley of tears.",
+     "cont": true
+    },
+    {
+     "id": "leonine-8",
+     "kind": "text",
+     "who": "A",
+     "la": "Eia ergo, Advocáta nostra, illos tuos misericórdes óculos ad nos convérte.",
+     "en": "Turn then, most gracious Advocate, thine eyes of mercy towards us.",
+     "cont": true
+    },
+    {
+     "id": "leonine-9",
+     "kind": "text",
+     "who": "A",
+     "la": "Et Jesum, benedíctum fructum ventris tui, nobis, post hoc exílium, osténde.",
+     "en": "And after this our exile, show unto us the blessed Fruit of thy womb, Jesus.",
+     "cont": true
+    },
+    {
+     "id": "leonine-10",
+     "kind": "text",
+     "who": "A",
+     "la": "O clemens, o pia, o dulcis Virgo María.",
+     "en": "O clement, O loving, O sweet Virgin Mary.",
+     "cont": true
+    },
+    {
+     "id": "leonine-11",
+     "kind": "text",
+     "who": "P",
+     "la": "Ora pro nobis, sancta Dei Génitrix.",
+     "en": "Pray for us, O Holy Mother of God."
+    },
+    {
+     "id": "leonine-12",
+     "kind": "text",
+     "who": "A",
+     "la": "Ut digni efficiámur promissiónibus Christi.",
+     "en": "That we may be made worthy of the promises of Christ."
+    },
+    {
+     "id": "leonine-13",
+     "kind": "text",
+     "who": "P",
+     "la": "Orémus. Deus, refúgium nostrum et virtus, pópulum ad te clamántem propítius réspice; et intercedénte gloriósa, et immaculáta Vírgine Dei Genitríce María, cum beáto Joseph, ejus Sponso, ac beatis Apóstolis tuis Petro et Paulo, et ómnibus Sanctis, quas pro conversióne peccatórum, pro libertáte et exaltatióne sanctæ Matris Ecclésiæ, preces effúndimus, miséricors et benígnus exáudi. Per eúndem Christum Dóminum nostrum. Amen.",
+     "en": "Let us pray. O God, our refuge and our strength, look down in mercy on Thy people who cry to Thee; and by the intercession of the glorious and Immaculate Virgin Mary, Mother of God, of St. Joseph her Spouse, of Thy blessed Apostles Peter and Paul, and of all the Saints, in mercy and goodness hear our prayers for the conversion of sinners, and for the liberty and exaltation of our holy Mother the Church. Through the same Christ our Lord. Amen."
+    },
+    {
+     "id": "leonine-14",
+     "kind": "text",
+     "who": "A",
+     "la": "Sancte Míchaël Archángele, defénde nos in prǽlio; contra nequítiam et insídias diáboli esto præsídium.",
+     "en": "Holy Michael Archangel, defend us in the day of battle; be our safeguard against the wickedness and snares of the devil."
+    },
+    {
+     "id": "leonine-15",
+     "kind": "text",
+     "who": "A",
+     "la": "Imperet illi Deus, súpplices deprecámur:",
+     "en": "May God rebuke him, we humbly pray:",
+     "cont": true
+    },
+    {
+     "id": "leonine-16",
+     "kind": "text",
+     "who": "A",
+     "la": "tuque, Princeps milítiæ Cæléstis, sátanam aliósque spíritus malígnos, qui ad perditiónem animárum pervagántur in mundo, divína virtúte in inférnum detrúde. Amen.",
+     "en": "and do thou, Prince of the heavenly host, by the power of God thrust down to hell Satan and all wicked spirits, who wander through the world for the ruin of souls. Amen.",
+     "cont": true
+    },
+    {
+     "id": "leonine-17",
+     "kind": "rubric",
+     "en": "Three times:"
+    },
+    {
+     "id": "leonine-18",
+     "kind": "text",
+     "who": "P",
+     "la": "Cor Jesu sacratíssimum.",
+     "en": "Most Sacred Heart of Jesus,"
+    },
+    {
+     "id": "leonine-19",
+     "kind": "text",
+     "who": "A",
+     "la": "Miserére nobis.",
+     "en": "Have mercy upon us."
+    }
+   ]
+  }
+ ]
+}

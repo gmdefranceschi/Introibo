@@ -1,0 +1,1 @@
+{"type":"module","name":"introibo","version":"1.0.0","private":true,"scripts":{"test":"node --test test/*.test.mjs","start":"python3 -m http.server 8080","single":"node tools/build-single.mjs"}}

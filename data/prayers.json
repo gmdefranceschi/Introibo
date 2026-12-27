@@ -1,0 +1,1189 @@
+{
+ "schema": 1,
+ "items": [
+  {
+   "id": "signum-crucis",
+   "title": "Signum Crucis",
+   "en": "Sign of the Cross",
+   "group": "Everyday prayers",
+   "lines": [
+    {
+     "id": "prayer-signum-crucis-1",
+     "kind": "text",
+     "la": "In nómine Patris, ✠ et Fílii, et Spíritus Sancti. Amen.",
+     "en": "In the Name of the Father, and of the Son, ✠ and of the Holy Ghost. Amen."
+    }
+   ]
+  },
+  {
+   "id": "pater-noster",
+   "title": "Pater noster",
+   "en": "Our Father",
+   "group": "Everyday prayers",
+   "lines": [
+    {
+     "id": "prayer-pater-noster-1",
+     "kind": "text",
+     "la": "Pater noster, qui es in cælis,",
+     "en": "Our Father, who art in heaven,"
+    },
+    {
+     "id": "prayer-pater-noster-2",
+     "kind": "text",
+     "la": "sanctificétur nomen tuum:",
+     "en": "Hallowed be thy name."
+    },
+    {
+     "id": "prayer-pater-noster-3",
+     "kind": "text",
+     "la": "advéniat regnum tuum:",
+     "en": "Thy kingdom come."
+    },
+    {
+     "id": "prayer-pater-noster-4",
+     "kind": "text",
+     "la": "fiat volúntas tua, sicut in cælo et in terra.",
+     "en": "Thy will be done on earth as it is in heaven."
+    },
+    {
+     "id": "prayer-pater-noster-5",
+     "kind": "text",
+     "la": "Panem nostrum cotidiánum da nobis hódie:",
+     "en": "Give us this day our daily bread."
+    },
+    {
+     "id": "prayer-pater-noster-6",
+     "kind": "text",
+     "la": "et dimítte nobis débita nostra, sicut et nos dimíttimus debitóribus nostris:",
+     "en": "And forgive us our trespasses, as we forgive those who trespass against us."
+    },
+    {
+     "id": "prayer-pater-noster-7",
+     "kind": "text",
+     "la": "et ne nos indúcas in tentatiónem: sed líbera nos a malo. Amen.",
+     "en": "And lead us not into temptation: But deliver us from evil. Amen."
+    }
+   ]
+  },
+  {
+   "id": "ave-maria",
+   "title": "Ave María",
+   "en": "Hail Mary",
+   "group": "Everyday prayers",
+   "lines": [
+    {
+     "id": "prayer-ave-maria-1",
+     "kind": "text",
+     "la": "Ave María, grátia plena; Dóminus tecum: benedícta tu in muliéribus, et benedíctus fructus ventris tui Jesus.",
+     "en": "Hail Mary, full of grace; The Lord is with thee; Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus."
+    },
+    {
+     "id": "prayer-ave-maria-2",
+     "kind": "text",
+     "la": "Sancta María, Mater Dei, ora pro nobis peccatóribus, nunc et in hora mortis nostræ. Amen.",
+     "en": "Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+    }
+   ]
+  },
+  {
+   "id": "gloria-patri",
+   "title": "Glória Patri",
+   "en": "Glory be",
+   "group": "Everyday prayers",
+   "lines": [
+    {
+     "id": "prayer-gloria-patri-1",
+     "kind": "text",
+     "who": "P",
+     "la": "Glória Patri, et Fílio, et Spirítui Sancto.",
+     "en": "Glory be to the Father, and to the Son, and to the Holy Ghost."
+    },
+    {
+     "id": "prayer-gloria-patri-2",
+     "kind": "text",
+     "who": "R",
+     "la": "Sicut erat in princípio, et nunc, et semper, et in sǽcula sæculórum. Amen.",
+     "en": "As it was in the beginning, is now, and ever shall be, world without end. Amen."
+    }
+   ]
+  },
+  {
+   "id": "symbolum-apostolorum",
+   "title": "Sýmbolum Apostolórum",
+   "en": "Apostles’ Creed",
+   "group": "Everyday prayers",
+   "lines": [
+    {
+     "id": "prayer-symbolum-apostolorum-1",
+     "kind": "text",
+     "la": "Credo in Deum, Patrem omnipoténtem, Creatórem cæli et terræ.",
+     "en": "I believe in God, the Father almighty, Creator of heaven and earth."
+    },
+    {
+     "id": "prayer-symbolum-apostolorum-2",
+     "kind": "text",
+     "la": "Et in Jesum Christum, Fílium ejus únicum, Dóminum nostrum:",
+     "en": "And in Jesus Christ, his only Son, our Lord;"
+    },
+    {
+     "id": "prayer-symbolum-apostolorum-3",
+     "kind": "text",
+     "la": "qui concéptus est de Spíritu Sancto, natus ex María Vírgine,",
+     "en": "who was conceived by the Holy Ghost, born of the Virgin Mary,"
+    },
+    {
+     "id": "prayer-symbolum-apostolorum-4",
+     "kind": "text",
+     "la": "passus sub Póntio Piláto, crucifíxus, mórtuus, et sepúltus:",
+     "en": "suffered under Pontius Pilate, was crucified, died and was buried:"
+    },
+    {
+     "id": "prayer-symbolum-apostolorum-5",
+     "kind": "text",
+     "la": "descéndit ad ínferos; tértia die resurréxit a mórtuis;",
+     "en": "he descended into hell; the third day he arose again from the dead;"
+    },
+    {
+     "id": "prayer-symbolum-apostolorum-6",
+     "kind": "text",
+     "la": "ascéndit ad cælos; sedet ad déxteram Dei Patris omnipoténtis:",
+     "en": "he ascended into heaven; sitteth at the right hand of God the Father almighty:"
+    },
+    {
+     "id": "prayer-symbolum-apostolorum-7",
+     "kind": "text",
+     "la": "inde ventúrus est judicáre vivos et mórtuos.",
+     "en": "from thence he shall come to judge the living and the dead."
+    },
+    {
+     "id": "prayer-symbolum-apostolorum-8",
+     "kind": "text",
+     "la": "Credo in Spíritum Sanctum,",
+     "en": "I believe in the Holy Ghost,"
+    },
+    {
+     "id": "prayer-symbolum-apostolorum-9",
+     "kind": "text",
+     "la": "sanctam Ecclésiam cathólicam,",
+     "en": "the holy Catholic Church,"
+    },
+    {
+     "id": "prayer-symbolum-apostolorum-10",
+     "kind": "text",
+     "la": "Sanctórum communiónem,",
+     "en": "the communion of Saints,"
+    },
+    {
+     "id": "prayer-symbolum-apostolorum-11",
+     "kind": "text",
+     "la": "remissiónem peccatórum,",
+     "en": "the forgiveness of sins."
+    },
+    {
+     "id": "prayer-symbolum-apostolorum-12",
+     "kind": "text",
+     "la": "carnis resurrectiónem,",
+     "en": "The resurrection of the body."
+    },
+    {
+     "id": "prayer-symbolum-apostolorum-13",
+     "kind": "text",
+     "la": "vitam ætérnam. Amen.",
+     "en": "And life everlasting. Amen."
+    }
+   ]
+  },
+  {
+   "id": "confiteor",
+   "title": "Confíteor",
+   "en": "I confess",
+   "group": "Everyday prayers",
+   "note": "The form said outside Mass. At Mass the server adds “et tibi, pater … et te, pater.”",
+   "lines": [
+    {
+     "id": "prayer-confiteor-1",
+     "kind": "text",
+     "la": "Confíteor Deo omnipoténti, beátæ Maríæ semper Vírgini, beáto Michaéli Archángelo, beáto Joánni Baptístæ, sanctis Apóstolis Petro et Paulo, et ómnibus Sanctis,",
+     "en": "I confess to almighty God, to blessed Mary ever Virgin, to blessed Michael the Archangel, to blessed John the Baptist, to the holy Apostles Peter and Paul, and to all the Saints,"
+    },
+    {
+     "id": "prayer-confiteor-2",
+     "kind": "text",
+     "la": "quia peccávi nimis, cogitatióne, verbo et ópere: (percutit sibi pectus)",
+     "en": "that I have sinned exceedingly in thought, word and deed:"
+    },
+    {
+     "id": "prayer-confiteor-3",
+     "kind": "text",
+     "la": "mea culpa, mea culpa, mea máxima culpa.",
+     "en": "through my fault, through my fault, through my most grievous fault."
+    },
+    {
+     "id": "prayer-confiteor-4",
+     "kind": "text",
+     "la": "Ídeo precor beátam Maríam semper Vírginem, beátum Michaélem Archángelum, beátum Joánnem Baptístam, sanctos Apóstolos Petrum et Paulum, et omnes Sanctos, oráre pro me ad Dóminum Deum nostrum.",
+     "en": "Therefore I beseech blessed Mary ever Virgin, blessed Michael the Archangel, blessed John the Baptist, the holy Apostles Peter and Paul, and all the Saints, to pray for me to our Lord our God."
+    }
+   ]
+  },
+  {
+   "id": "ante-cibum",
+   "title": "Benedíctio mensæ",
+   "en": "Grace before meals",
+   "group": "Everyday prayers",
+   "lines": [
+    {
+     "id": "prayer-ante-cibum-1",
+     "kind": "text",
+     "la": "Bénedic, Dómine, nos, et hæc tua dona, quæ de tua largitáte sumus sumptúri. Per Christum Dóminum nostrum. Amen.",
+     "en": "Bless us, O Lord, and these thy gifts, which we are about to receive from thy bounty. Through Christ our Lord. Amen."
+    }
+   ]
+  },
+  {
+   "id": "requiem",
+   "title": "Réquiem ætérnam",
+   "en": "Eternal rest",
+   "group": "Everyday prayers",
+   "lines": [
+    {
+     "id": "prayer-requiem-1",
+     "kind": "text",
+     "who": "P",
+     "la": "Réquiem ætérnam dona eis, Dómine.",
+     "en": "Eternal rest grant unto them, O Lord."
+    },
+    {
+     "id": "prayer-requiem-2",
+     "kind": "text",
+     "who": "R",
+     "la": "Et lux perpétua lúceat eis.",
+     "en": "And let perpetual light shine upon them."
+    }
+   ]
+  },
+  {
+   "id": "sancte-michael",
+   "title": "Sancte Míchaël Archángele",
+   "en": "Saint Michael",
+   "group": "Everyday prayers",
+   "lines": [
+    {
+     "id": "prayer-sancte-michael-1",
+     "kind": "text",
+     "la": "Sancte Míchaël Archángele, defénde nos in prǽlio; contra nequítiam et insídias diáboli esto præsídium.",
+     "en": "Holy Michael Archangel, defend us in the day of battle; be our safeguard against the wickedness and snares of the devil."
+    },
+    {
+     "id": "prayer-sancte-michael-2",
+     "kind": "text",
+     "la": "Imperet illi Deus, súpplices deprecámur:",
+     "en": "May God rebuke him, we humbly pray:"
+    },
+    {
+     "id": "prayer-sancte-michael-3",
+     "kind": "text",
+     "la": "tuque, Princeps milítiæ Cæléstis, sátanam aliósque spíritus malígnos, qui ad perditiónem animárum pervagántur in mundo, divína virtúte in inférnum detrúde. Amen.",
+     "en": "and do thou, Prince of the heavenly host, by the power of God thrust down to hell Satan and all wicked spirits, who wander through the world for the ruin of souls. Amen."
+    }
+   ]
+  },
+  {
+   "id": "gloria",
+   "title": "Glória in excélsis Deo",
+   "en": "Gloria",
+   "group": "From the Mass",
+   "lines": [
+    {
+     "id": "prayer-gloria-1",
+     "kind": "text",
+     "la": "Glória in excélsis Deo.",
+     "en": "Glory be to God on high,"
+    },
+    {
+     "id": "prayer-gloria-2",
+     "kind": "text",
+     "la": "Et in terra pax homínibus bonæ voluntátis.",
+     "en": "and on earth peace to men of good will."
+    },
+    {
+     "id": "prayer-gloria-3",
+     "kind": "text",
+     "la": "Laudámus te.",
+     "en": "We praise Thee."
+    },
+    {
+     "id": "prayer-gloria-4",
+     "kind": "text",
+     "la": "Benedícimus te.",
+     "en": "We bless Thee."
+    },
+    {
+     "id": "prayer-gloria-5",
+     "kind": "text",
+     "la": "Adorámus te.",
+     "en": "We adore Thee."
+    },
+    {
+     "id": "prayer-gloria-6",
+     "kind": "text",
+     "la": "Glorificámus te.",
+     "en": "We glorify Thee."
+    },
+    {
+     "id": "prayer-gloria-7",
+     "kind": "text",
+     "la": "Grátias ágimus tibi propter magnam glóriam tuam.",
+     "en": "We give Thee thanks for Thy great glory."
+    },
+    {
+     "id": "prayer-gloria-8",
+     "kind": "text",
+     "la": "Dómine Deus, Rex cæléstis, Deus Pater omnípotens.",
+     "en": "O Lord God, heavenly King, God the Father almighty."
+    },
+    {
+     "id": "prayer-gloria-9",
+     "kind": "text",
+     "la": "Dómine Fili unigénite, Jesu Christe.",
+     "en": "O Lord Jesus Christ, the only begotten Son."
+    },
+    {
+     "id": "prayer-gloria-10",
+     "kind": "text",
+     "la": "Dómine Deus, Agnus Dei, Fílius Patris.",
+     "en": "O Lord God, Lamb of God, Son of the Father."
+    },
+    {
+     "id": "prayer-gloria-11",
+     "kind": "text",
+     "la": "Qui tollis peccáta mundi, miserére nobis.",
+     "en": "Who takest away the sins of the world, have mercy on us."
+    },
+    {
+     "id": "prayer-gloria-12",
+     "kind": "text",
+     "la": "Qui tollis peccáta mundi, súscipe deprecatiónem nostram.",
+     "en": "Who takest away the sins of the world, receive our prayer."
+    },
+    {
+     "id": "prayer-gloria-13",
+     "kind": "text",
+     "la": "Qui sedes ad déxteram Patris, miserére nobis.",
+     "en": "Who sittest at the right hand of the Father, have mercy on us."
+    },
+    {
+     "id": "prayer-gloria-14",
+     "kind": "text",
+     "la": "Quóniam tu solus Sanctus.",
+     "en": "For Thou only art holy."
+    },
+    {
+     "id": "prayer-gloria-15",
+     "kind": "text",
+     "la": "Tu solus Dóminus.",
+     "en": "Thou only art the Lord."
+    },
+    {
+     "id": "prayer-gloria-16",
+     "kind": "text",
+     "la": "Tu solus Altíssimus, Jesu Christe.",
+     "en": "Thou only art most high, O Jesus Christ."
+    },
+    {
+     "id": "prayer-gloria-17",
+     "kind": "text",
+     "la": "Cum Sancto Spíritu ✠ in glória Dei Patris. Amen.",
+     "en": "Together with the Holy Ghost ✠ in the glory of God the Father. Amen."
+    }
+   ]
+  },
+  {
+   "id": "credo",
+   "title": "Credo in unum Deum",
+   "en": "Nicene Creed",
+   "group": "From the Mass",
+   "lines": [
+    {
+     "id": "prayer-credo-1",
+     "kind": "text",
+     "la": "Credo in unum Deum, Patrem omnipoténtem, factórem cæli et terræ, visibílium ómnium et invisibílium.",
+     "en": "I believe in one God, the Father almighty, Maker of heaven and earth, and of all things, visible and invisible."
+    },
+    {
+     "id": "prayer-credo-2",
+     "kind": "text",
+     "la": "Et in unum Dóminum Jesum Christum, Fílium Dei unigénitum.",
+     "en": "And in one Lord Jesus Christ, the only begotten Son of God."
+    },
+    {
+     "id": "prayer-credo-3",
+     "kind": "text",
+     "la": "Et ex Patre natum ante ómnia sǽcula.",
+     "en": "And born of the Father, before all ages."
+    },
+    {
+     "id": "prayer-credo-4",
+     "kind": "text",
+     "la": "Deum de Deo, Lumen de Lúmine, Deum verum de Deo vero.",
+     "en": "God of God: Light of Light: true God of true God."
+    },
+    {
+     "id": "prayer-credo-5",
+     "kind": "text",
+     "la": "Génitum, non factum, consubstantiálem Patri: per quem ómnia facta sunt.",
+     "en": "Begotten, not made, consubstantial with the Father, by whom all things were made."
+    },
+    {
+     "id": "prayer-credo-6",
+     "kind": "text",
+     "la": "Qui propter nos hómines et propter nostram salútem descéndit de cælis.",
+     "en": "Who, for us men, and for our salvation, came down from heaven."
+    },
+    {
+     "id": "prayer-credo-7",
+     "kind": "text",
+     "la": "(Hic genuflectitur) Et incarnátus est de Spíritu Sancto ex María Vírgine: Et homo factus est.",
+     "en": "(Here kneel down.) And became incarnate by the Holy Ghost of the Virgin Mary: and was made man."
+    },
+    {
+     "id": "prayer-credo-8",
+     "kind": "text",
+     "la": "Crucifíxus étiam pro nobis: sub Póntio Piláto passus, et sepúltus est.",
+     "en": "He was crucified also for us, suffered under Pontius Pilate, and was buried."
+    },
+    {
+     "id": "prayer-credo-9",
+     "kind": "text",
+     "la": "Et resurréxit tértia die, secúndum Scriptúras.",
+     "en": "And the third day He rose again according to the Scriptures."
+    },
+    {
+     "id": "prayer-credo-10",
+     "kind": "text",
+     "la": "Et ascéndit in cælum: sedet ad déxteram Patris.",
+     "en": "And ascended into heaven, and sitteth at the right hand of the Father."
+    },
+    {
+     "id": "prayer-credo-11",
+     "kind": "text",
+     "la": "Et íterum ventúrus est cum glória judicáre vivos et mórtuos: cujus regni non erit finis.",
+     "en": "And He shall come again with glory to judge both the living and the dead, of whose kingdom there shall be no end."
+    },
+    {
+     "id": "prayer-credo-12",
+     "kind": "text",
+     "la": "Et in Spíritum Sanctum, Dóminum et vivificántem: qui ex Patre Filióque procédit.",
+     "en": "And in the Holy Ghost, the Lord and Giver of Life, proceeding from the Father and the Son."
+    },
+    {
+     "id": "prayer-credo-13",
+     "kind": "text",
+     "la": "Qui cum Patre et Fílio simul adorátur et conglorificátur: qui locútus est per Prophétas.",
+     "en": "Who together, with the Father and the Son, is adored and glorified: Who spoke by the prophets."
+    },
+    {
+     "id": "prayer-credo-14",
+     "kind": "text",
+     "la": "Et unam sanctam cathólicam et apostólicam Ecclésiam.",
+     "en": "And in one, holy, Catholic and Apostolic Church."
+    },
+    {
+     "id": "prayer-credo-15",
+     "kind": "text",
+     "la": "Confíteor unum baptísma in remissiónem peccatórum.",
+     "en": "I confess one baptism for the remission of sins."
+    },
+    {
+     "id": "prayer-credo-16",
+     "kind": "text",
+     "la": "Et exspécto resurrectiónem mortuórum.",
+     "en": "And I look for the resurrection of the dead."
+    },
+    {
+     "id": "prayer-credo-17",
+     "kind": "text",
+     "la": "Et vitam ventúri sæculi. Amen.",
+     "en": "And the life of the world to come. Amen."
+    }
+   ]
+  },
+  {
+   "id": "sanctus",
+   "title": "Sanctus",
+   "en": "Holy, holy, holy",
+   "group": "From the Mass",
+   "lines": [
+    {
+     "id": "prayer-sanctus-1",
+     "kind": "text",
+     "la": "Sanctus, Sanctus, Sanctus Dóminus, Deus Sábaoth.",
+     "en": "Holy, Holy, Holy, Lord God of Sabaoth!"
+    },
+    {
+     "id": "prayer-sanctus-2",
+     "kind": "text",
+     "la": "Pleni sunt cæli et terra glória tua.",
+     "en": "Heaven and earth are full of Thy glory!"
+    },
+    {
+     "id": "prayer-sanctus-3",
+     "kind": "text",
+     "la": "Hosánna in excélsis.",
+     "en": "Hosanna in the highest!"
+    },
+    {
+     "id": "prayer-sanctus-4",
+     "kind": "text",
+     "la": "Benedíctus, qui venit in nómine Dómini.",
+     "en": "Blessed is He that cometh in the Name of the Lord!"
+    },
+    {
+     "id": "prayer-sanctus-5",
+     "kind": "text",
+     "la": "Hosánna in excélsis.",
+     "en": "Hosanna in the highest!"
+    }
+   ]
+  },
+  {
+   "id": "agnus-dei",
+   "title": "Agnus Dei",
+   "en": "Lamb of God",
+   "group": "From the Mass",
+   "lines": [
+    {
+     "id": "prayer-agnus-dei-1",
+     "kind": "text",
+     "la": "Agnus Dei, qui tollis peccáta mundi: miserére nobis.",
+     "en": "Lamb of God, who takest away the sins of the world, have mercy on us."
+    },
+    {
+     "id": "prayer-agnus-dei-2",
+     "kind": "text",
+     "la": "Agnus Dei, qui tollis peccáta mundi: miserére nobis.",
+     "en": "Lamb of God, who takest away the sins of the world, have mercy on us."
+    },
+    {
+     "id": "prayer-agnus-dei-3",
+     "kind": "text",
+     "la": "Agnus Dei, qui tollis peccáta mundi: dona nobis pacem.",
+     "en": "Lamb of God, who takest away the sins of the world, grant us peace."
+    }
+   ]
+  },
+  {
+   "id": "domine-non-sum-dignus",
+   "title": "Dómine, non sum dignus",
+   "en": "Lord, I am not worthy",
+   "group": "From the Mass",
+   "note": "Said three times.",
+   "lines": [
+    {
+     "id": "prayer-domine-non-sum-dignus-1",
+     "kind": "text",
+     "la": "Dómine, non sum dignus, ut intres sub tectum meum, sed tantum dic verbo, et sanábitur ánima mea.",
+     "en": "Lord, I am not worthy that Thou shouldst enter under my roof; say but the word, and my soul shall be healed."
+    }
+   ]
+  },
+  {
+   "id": "asperges",
+   "title": "Aspérges me",
+   "en": "Sprinkling with holy water",
+   "group": "From the Mass",
+   "note": "Sung before the principal Mass on Sundays outside Paschaltide.",
+   "lines": [
+    {
+     "id": "prayer-asperges-1",
+     "kind": "text",
+     "la": "Aspérges me, Dómine, hyssópo, et mundábor: lavábis me, et super nivem dealbábor.",
+     "en": "Thou shalt sprinkle me, O Lord, with hyssop, and I shall be cleansed; Thou shalt wash me, and I shall become whiter than snow."
+    },
+    {
+     "id": "prayer-asperges-2",
+     "kind": "text",
+     "la": "Miserére mei, Deus, secúndum magnam misericórdiam tuam.",
+     "en": "Have mercy on me, O God, according to Thy great mercy."
+    }
+   ]
+  },
+  {
+   "id": "vidi-aquam",
+   "title": "Vidi aquam",
+   "en": "Sprinkling in Paschaltide",
+   "group": "From the Mass",
+   "lines": [
+    {
+     "id": "prayer-vidi-aquam-1",
+     "kind": "text",
+     "la": "Vidi aquam egrediéntem de templo a látere dextro, allelúja: et omnes ad quos pervénit aqua ista salvi facti sunt et dicent: allelúja, allelúja.",
+     "en": "I saw water flowing from the right side of the temple, alleluia; and all they to whom that water came were saved; and they shall say: alleluia, alleluia."
+    },
+    {
+     "id": "prayer-vidi-aquam-2",
+     "kind": "text",
+     "la": "Confitémini Dómino, quoniam bonus: quoniam in sǽculum misericórdia eius.",
+     "en": "Praise the Lord, because He is good; because His mercy endureth forever."
+    }
+   ]
+  },
+  {
+   "id": "salve-regina",
+   "title": "Salve Regína",
+   "en": "Hail, Holy Queen",
+   "group": "To Our Lady",
+   "note": "From Trinity Sunday until Advent.",
+   "lines": [
+    {
+     "id": "prayer-salve-regina-1",
+     "kind": "text",
+     "la": "Salve, Regína, mater misericórdiæ; vita, dulcédo et spes nostra, salve.",
+     "en": "Hail holy Queen, Mother of Mercy, our life, our sweetness, and our hope."
+    },
+    {
+     "id": "prayer-salve-regina-2",
+     "kind": "text",
+     "la": "Ad te clamámus éxsules fílii Hevæ.",
+     "en": "To thee do we cry, poor banished children of Eve."
+    },
+    {
+     "id": "prayer-salve-regina-3",
+     "kind": "text",
+     "la": "Ad te suspirámus geméntes et flentes in hac lacrimárum valle.",
+     "en": "To thee do we send up our sighs, mourning and weeping In this valley of tears."
+    },
+    {
+     "id": "prayer-salve-regina-4",
+     "kind": "text",
+     "la": "Eja ergo, advocáta nostra, illos tuos misericórdes óculos ad nos convérte.",
+     "en": "Turn then, most gracious Advocate, thine eyes of mercy toward us."
+    },
+    {
+     "id": "prayer-salve-regina-5",
+     "kind": "text",
+     "la": "Et Jesum, benedíctum fructum ventris tui, nobis post hoc exsílium osténde.",
+     "en": "And after this our exile show unto us the blessed fruit of thy womb, Jesus."
+    },
+    {
+     "id": "prayer-salve-regina-6",
+     "kind": "text",
+     "la": "O clemens, o pia, o dulcis Virgo María.",
+     "en": "O clement, O loving, O sweet Virgin Mary."
+    },
+    {
+     "id": "prayer-salve-regina-7",
+     "kind": "text",
+     "who": "P",
+     "la": "Ora pro nobis, sancta Dei Génetrix.",
+     "en": "Pray for us, O Holy Mother of God."
+    },
+    {
+     "id": "prayer-salve-regina-8",
+     "kind": "text",
+     "who": "R",
+     "la": "Ut digni efficiámur promissiónibus Christi.",
+     "en": "That we may be made worthy of the promises of Christ."
+    },
+    {
+     "id": "prayer-salve-regina-9",
+     "kind": "text",
+     "who": "P",
+     "la": "Orémus. Omnípotens sempitérne Deus, qui gloriósæ Vírginis Matris Maríæ corpus et ánimam, ut dignum Fílii tui habitáculum éffici mererétur, Spíritu Sancto cooperánte, præparásti: da, ut, cujus commemoratióne lætámur, ejus pia intercessióne, ab instántibus malis et a morte perpétua liberémur. Per eúmdem Christum Dóminum nostrum. Amen.",
+     "en": "Let us pray. O almighty, everlasting God, who by the cooperation of the Holy Spirit, didst prepare the body and soul of Mary, glorious Virgin and Mother, to become a worthy dwelling for Thy Son; grant that we who rejoice in her commemoration may, by her gracious intercession, be delivered from present evils and from everlasting death. Through the same Christ our Lord. Amen."
+    }
+   ]
+  },
+  {
+   "id": "alma-redemptoris",
+   "title": "Alma Redemptóris Mater",
+   "en": "Mother of Christ",
+   "group": "To Our Lady",
+   "note": "From Advent until Candlemas. The versicle and collect here are those of Advent. The English is a verse rendering.",
+   "lines": [
+    {
+     "id": "prayer-alma-redemptoris-1",
+     "kind": "text",
+     "la": "Alma Redemptóris Mater, quæ pérvia cæli Porta manes, et stella maris, succúrre cadénti, Súrgere qui curat, pópulo: tu quæ genuísti, Natúra miránte, tuum sanctum Genitórem, Virgo prius ac postérius, Gabriélis ab ore Sumens illud Ave, peccatórum miserére.",
+     "en": "Mother of Christ, hear thou thy people's cry Star of the deep and Portal of the sky! Mother of Him who thee from nothing made. Sinking we strive and call to thee for aid: O, by that joy which Gabriel brought to thee, Thou Virgin first and last, let us thy mercy see."
+    },
+    {
+     "id": "prayer-alma-redemptoris-2",
+     "kind": "text",
+     "who": "P",
+     "la": "Ángelus Dómini nuntiávit Maríæ.",
+     "en": "The Angel of the Lord announced unto Mary."
+    },
+    {
+     "id": "prayer-alma-redemptoris-3",
+     "kind": "text",
+     "who": "R",
+     "la": "Et concépit de Spíritu Sancto.",
+     "en": "And she conceived of the Holy Spirit."
+    },
+    {
+     "id": "prayer-alma-redemptoris-4",
+     "kind": "text",
+     "who": "P",
+     "la": "Orémus. Grátiam tuam, quǽsumus, Dómine, méntibus nostris infúnde: ut, qui, Ángelo nuntiánte, Christi Fílii tui incarnatiónem cognóvimus; per passiónem ejus et crucem, ad resurrectiónis glóriam perducámur. Per eúmdem Christum Dóminum nostrum. Amen.",
+     "en": "Let us pray. Pour forth, we beseech thee, O Lord, thy grace into our hearts: that as we have known the incarnation of thy Son Jesus Christ by the message of an Angel, so too by his Cross and passion may we be brought to the glory of his resurrection. Through the same Christ our Lord. Amen."
+    }
+   ]
+  },
+  {
+   "id": "ave-regina-caelorum",
+   "title": "Ave Regína cælórum",
+   "en": "Hail, Queen of Heaven",
+   "group": "To Our Lady",
+   "note": "From Candlemas until Holy Week. The English is a verse rendering.",
+   "lines": [
+    {
+     "id": "prayer-ave-regina-caelorum-1",
+     "kind": "text",
+     "la": "Ave, Regína cælórum, Ave, Dómina Angelórum:",
+     "en": "Hail, O Queen of heaven, enthroned! Hail, by Angels Mistress owned!"
+    },
+    {
+     "id": "prayer-ave-regina-caelorum-2",
+     "kind": "text",
+     "la": "Salve radix, salve porta, Ex qua mundo lux est orta:",
+     "en": "Root of Jesse, Gate of morn, Whence the world's true Light was born:"
+    },
+    {
+     "id": "prayer-ave-regina-caelorum-3",
+     "kind": "text",
+     "la": "Gaude, Virgo gloriósa, Super omnes speciósa,",
+     "en": "Glorious Virgin, joy to thee, Loveliest whom in heaven they see:"
+    },
+    {
+     "id": "prayer-ave-regina-caelorum-4",
+     "kind": "text",
+     "la": "Vale, o valde decóra, Et pro nobis Christum exóra.",
+     "en": "Fairest thou, where all are fair, Plead with Christ our sins to spare."
+    },
+    {
+     "id": "prayer-ave-regina-caelorum-5",
+     "kind": "text",
+     "who": "P",
+     "la": "Dignáre me laudáre te, Virgo sacráta.",
+     "en": "Allow me to praise thee, holy Virgin."
+    },
+    {
+     "id": "prayer-ave-regina-caelorum-6",
+     "kind": "text",
+     "who": "R",
+     "la": "Da mihi virtútem contra hostes tuos.",
+     "en": "Give me strength against thine enemies."
+    },
+    {
+     "id": "prayer-ave-regina-caelorum-7",
+     "kind": "text",
+     "who": "P",
+     "la": "Orémus. Concéde, miséricors Deus, fragilitáti nostræ præsídium; ut, qui sanctæ Dei Genetrícis memóriam ágimus; intercessiónis ejus auxílio, a nostris iniquitátibus resurgámus. Per eúmdem Christum Dóminum nostrum. Amen.",
+     "en": "Let us pray. Grant, O merciful God, to our weak natures thy protection, that we who commemorate the holy Mother of God may, by the help of her intercession, arise from our iniquities. Through the same Christ our Lord. Amen."
+    }
+   ]
+  },
+  {
+   "id": "regina-caeli",
+   "title": "Regína cæli",
+   "en": "Queen of Heaven",
+   "group": "To Our Lady",
+   "note": "In Paschaltide, also in place of the Angelus.",
+   "lines": [
+    {
+     "id": "prayer-regina-caeli-1",
+     "kind": "text",
+     "la": "Regína cæli, lætáre, allelúja;",
+     "en": "O Queen of heaven rejoice! alleluia:"
+    },
+    {
+     "id": "prayer-regina-caeli-2",
+     "kind": "text",
+     "la": "Quia quem meruísti portáre, allelúja,",
+     "en": "For He whom thou didst merit to bear, alleluia,"
+    },
+    {
+     "id": "prayer-regina-caeli-3",
+     "kind": "text",
+     "la": "Resurréxit, sicut dixit, allelúja:",
+     "en": "Hath arisen as he said, alleluia."
+    },
+    {
+     "id": "prayer-regina-caeli-4",
+     "kind": "text",
+     "la": "Ora pro nobis Deum, allelúja.",
+     "en": "Pray for us to God, alleluia."
+    },
+    {
+     "id": "prayer-regina-caeli-5",
+     "kind": "text",
+     "who": "P",
+     "la": "Gaude et lætáre, Virgo María, allelúja.",
+     "en": "Rejoice and be glad, O Virgin Mary, alleluia."
+    },
+    {
+     "id": "prayer-regina-caeli-6",
+     "kind": "text",
+     "who": "R",
+     "la": "Quia surréxit Dóminus vere, allelúja.",
+     "en": "Because the Lord is truly risen, alleluia."
+    },
+    {
+     "id": "prayer-regina-caeli-7",
+     "kind": "text",
+     "who": "P",
+     "la": "Orémus. Deus, qui per resurrectiónem Fílii tui, Dómini nostri Jesu Christi, mundum lætificáre dignátus es: præsta, quǽsumus; ut, per ejus Genetrícem Vírginem Maríam, perpétuæ capiámus gáudia vitæ. Per eúmdem Christum Dóminum nostrum. Amen.",
+     "en": "Let us pray. O God, who gave joy to the world through the resurrection of thy Son, our Lord Jesus Christ; grant, we beseech thee, that through his Mother, the Virgin Mary, we may obtain the joys of everlasting life. Through the same Christ our Lord. Amen."
+    }
+   ]
+  },
+  {
+   "id": "angelus",
+   "title": "Angelus Dómini",
+   "en": "The Angelus",
+   "group": "To Our Lady",
+   "note": "Morning, noon and evening.",
+   "lines": [
+    {
+     "id": "prayer-angelus-1",
+     "kind": "text",
+     "who": "P",
+     "la": "Ángelus Dómini nuntiávit Maríæ.",
+     "en": "The Angel of the Lord announced unto Mary."
+    },
+    {
+     "id": "prayer-angelus-2",
+     "kind": "text",
+     "who": "R",
+     "la": "Et concépit de Spíritu Sancto.",
+     "en": "And she conceived of the Holy Spirit."
+    },
+    {
+     "id": "prayer-angelus-3",
+     "kind": "text",
+     "who": "P",
+     "la": "Ave María, grátia plena; Dóminus tecum: benedícta tu in muliéribus, et benedíctus fructus ventris tui Jesus.",
+     "en": "Hail Mary, full of grace; The Lord is with thee; Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus."
+    },
+    {
+     "id": "prayer-angelus-4",
+     "kind": "text",
+     "who": "R",
+     "la": "Sancta María, Mater Dei, ora pro nobis peccatóribus, nunc et in hora mortis nostræ. Amen.",
+     "en": "Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+    },
+    {
+     "id": "prayer-angelus-5",
+     "kind": "text",
+     "who": "P",
+     "la": "Ecce ancílla Dómini.",
+     "en": "Behold the handmaid of the Lord."
+    },
+    {
+     "id": "prayer-angelus-6",
+     "kind": "text",
+     "who": "R",
+     "la": "Fiat mihi secúndum verbum tuum.",
+     "en": "Be it done unto me according to thy word."
+    },
+    {
+     "id": "prayer-angelus-7",
+     "kind": "text",
+     "who": "P",
+     "la": "Ave María, grátia plena; Dóminus tecum: benedícta tu in muliéribus, et benedíctus fructus ventris tui Jesus.",
+     "en": "Hail Mary, full of grace; The Lord is with thee; Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus."
+    },
+    {
+     "id": "prayer-angelus-8",
+     "kind": "text",
+     "who": "R",
+     "la": "Sancta María, Mater Dei, ora pro nobis peccatóribus, nunc et in hora mortis nostræ. Amen.",
+     "en": "Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+    },
+    {
+     "id": "prayer-angelus-9",
+     "kind": "text",
+     "who": "P",
+     "la": "Et Verbum caro factum est.",
+     "en": "And the Word was made flesh."
+    },
+    {
+     "id": "prayer-angelus-10",
+     "kind": "text",
+     "who": "R",
+     "la": "Et habitávit in nobis.",
+     "en": "And dwelt among us."
+    },
+    {
+     "id": "prayer-angelus-11",
+     "kind": "text",
+     "who": "P",
+     "la": "Ave María, grátia plena; Dóminus tecum: benedícta tu in muliéribus, et benedíctus fructus ventris tui Jesus.",
+     "en": "Hail Mary, full of grace; The Lord is with thee; Blessed art thou amongst women, and blessed is the fruit of thy womb, Jesus."
+    },
+    {
+     "id": "prayer-angelus-12",
+     "kind": "text",
+     "who": "R",
+     "la": "Sancta María, Mater Dei, ora pro nobis peccatóribus, nunc et in hora mortis nostræ. Amen.",
+     "en": "Holy Mary, Mother of God, pray for us sinners, now and at the hour of our death. Amen."
+    },
+    {
+     "id": "prayer-angelus-13",
+     "kind": "text",
+     "who": "P",
+     "la": "Ora pro nobis, sancta Dei Génetrix.",
+     "en": "Pray for us, O Holy Mother of God."
+    },
+    {
+     "id": "prayer-angelus-14",
+     "kind": "text",
+     "who": "R",
+     "la": "Ut digni efficiámur promissiónibus Christi.",
+     "en": "That we may be made worthy of the promises of Christ."
+    },
+    {
+     "id": "prayer-angelus-15",
+     "kind": "text",
+     "who": "P",
+     "la": "Orémus. Grátiam tuam, quǽsumus, Dómine, méntibus nostris infúnde: ut, qui, Ángelo nuntiánte, Christi Fílii tui incarnatiónem cognóvimus; per passiónem ejus et crucem, ad resurrectiónis glóriam perducámur. Per eúmdem Christum Dóminum nostrum. Amen.",
+     "en": "Let us pray. Pour forth, we beseech thee, O Lord, thy grace into our hearts: that as we have known the incarnation of thy Son Jesus Christ by the message of an Angel, so too by his Cross and passion may we be brought to the glory of his resurrection. Through the same Christ our Lord. Amen."
+    }
+   ]
+  },
+  {
+   "id": "te-deum",
+   "title": "Te Deum",
+   "en": "We praise thee, O God",
+   "group": "Praise and devotion",
+   "lines": [
+    {
+     "id": "prayer-te-deum-1",
+     "kind": "text",
+     "la": "Te Deum laudámus: te Dóminum confitémur.",
+     "en": "We praise thee, O God we acknowledge thee to be the Lord."
+    },
+    {
+     "id": "prayer-te-deum-2",
+     "kind": "text",
+     "la": "Te ætérnum Patrem omnis terra venerátur.",
+     "en": "All the earth doth worship thee the Father everlasting."
+    },
+    {
+     "id": "prayer-te-deum-3",
+     "kind": "text",
+     "la": "Tibi omnes Ángeli, tibi Cæli, et univérsæ Potestátes:",
+     "en": "To thee all Angels cry aloud the Heavens, and all the Powers therein."
+    },
+    {
+     "id": "prayer-te-deum-4",
+     "kind": "text",
+     "la": "Tibi Chérubim et Séraphim incessábili voce proclámant:",
+     "en": "To thee Cherubim and Seraphim continually do cry,"
+    },
+    {
+     "id": "prayer-te-deum-5",
+     "kind": "text",
+     "la": "Sanctus, Sanctus, Sanctus Dóminus Deus Sábaoth.",
+     "en": "Holy, Holy, Holy Lord God of Sabaoth;"
+    },
+    {
+     "id": "prayer-te-deum-6",
+     "kind": "text",
+     "la": "Pleni sunt cæli et terra majestátis glóriæ tuæ.",
+     "en": "Heaven and earth are full of the Majesty of thy glory."
+    },
+    {
+     "id": "prayer-te-deum-7",
+     "kind": "text",
+     "la": "Te gloriósus Apostolórum chorus,",
+     "en": "The glorious company of the Apostles praise thee."
+    },
+    {
+     "id": "prayer-te-deum-8",
+     "kind": "text",
+     "la": "Te Prophetárum laudábilis númerus,",
+     "en": "The goodly fellowship of the Prophets praise thee."
+    },
+    {
+     "id": "prayer-te-deum-9",
+     "kind": "text",
+     "la": "Te Mártyrum candidátus laudat exércitus.",
+     "en": "The noble army of Martyrs praise thee."
+    },
+    {
+     "id": "prayer-te-deum-10",
+     "kind": "text",
+     "la": "Te per orbem terrárum sancta confitétur Ecclésia,",
+     "en": "The holy Church throughout all the world doth acknowledge thee;"
+    },
+    {
+     "id": "prayer-te-deum-11",
+     "kind": "text",
+     "la": "Patrem imménsæ majestátis;",
+     "en": "The Father of an infinite Majesty;"
+    },
+    {
+     "id": "prayer-te-deum-12",
+     "kind": "text",
+     "la": "Venerándum tuum verum et únicum Fílium;",
+     "en": "Thine honourable, true and only Son;"
+    },
+    {
+     "id": "prayer-te-deum-13",
+     "kind": "text",
+     "la": "Sanctum quoque Paráclitum Spíritum.",
+     "en": "Also the Holy Ghost the Comforter."
+    },
+    {
+     "id": "prayer-te-deum-14",
+     "kind": "text",
+     "la": "Tu Rex glóriæ, Christe.",
+     "en": "Thou art the King of Glory O Christ."
+    },
+    {
+     "id": "prayer-te-deum-15",
+     "kind": "text",
+     "la": "Tu Patris sempitérnus es Fílius.",
+     "en": "Thou art the everlasting Son of the Father."
+    },
+    {
+     "id": "prayer-te-deum-16",
+     "kind": "text",
+     "la": "Tu, ad liberándum susceptúrus hóminem: non horruísti Vírginis uterum.",
+     "en": "When thou tookest upon thee to deliver man thou didst not abhor the Virgin's womb."
+    },
+    {
+     "id": "prayer-te-deum-17",
+     "kind": "text",
+     "la": "Tu, devícto mortis acúleo, aperuísti credéntibus regna cælórum.",
+     "en": "When thou hadst overcome the sharpness of death thou didst open the Kingdom of Heaven to all believers."
+    },
+    {
+     "id": "prayer-te-deum-18",
+     "kind": "text",
+     "la": "Tu ad déxteram Dei sedes, in glória Patris.",
+     "en": "Thou sittest at the right hand of God in the glory of the Father."
+    },
+    {
+     "id": "prayer-te-deum-19",
+     "kind": "text",
+     "la": "Judex créderis esse ventúrus.",
+     "en": "We believe that thou shalt come to be our Judge."
+    },
+    {
+     "id": "prayer-te-deum-20",
+     "kind": "text",
+     "la": "Te ergo quǽsumus, tuis fámulis súbveni, quos pretióso sánguine redemísti.",
+     "en": "We therefore pray thee, help thy servants whom thou hast redeemed with thy precious blood."
+    },
+    {
+     "id": "prayer-te-deum-21",
+     "kind": "text",
+     "la": "Ætérna fac cum Sanctis tuis in glória numerári.",
+     "en": "Make them to be numbered with thy Saints in glory everlasting."
+    },
+    {
+     "id": "prayer-te-deum-22",
+     "kind": "text",
+     "la": "Salvum fac pópulum tuum, Dómine, et bénedic hereditáti tuæ.",
+     "en": "O Lord, save thy people and bless thine heritage."
+    },
+    {
+     "id": "prayer-te-deum-23",
+     "kind": "text",
+     "la": "Et rege eos, et extólle illos usque in ætérnum.",
+     "en": "Govern them and lift them up for ever."
+    },
+    {
+     "id": "prayer-te-deum-24",
+     "kind": "text",
+     "la": "Per síngulos dies benedícimus te.",
+     "en": "Day by day we magnify thee;"
+    },
+    {
+     "id": "prayer-te-deum-25",
+     "kind": "text",
+     "la": "Et laudámus nomen tuum in sǽculum, et in sǽculum sǽculi.",
+     "en": "And we worship thy Name ever world without end."
+    },
+    {
+     "id": "prayer-te-deum-26",
+     "kind": "text",
+     "la": "Dignáre, Dómine, die isto sine peccáto nos custodíre.",
+     "en": "Vouchsafe, O Lord to keep us this day without sin."
+    },
+    {
+     "id": "prayer-te-deum-27",
+     "kind": "text",
+     "la": "Miserére nostri, Dómine, miserére nostri.",
+     "en": "O Lord, have mercy upon us have mercy upon us."
+    },
+    {
+     "id": "prayer-te-deum-28",
+     "kind": "text",
+     "la": "Fiat misericórdia tua, Dómine, super nos, quemádmodum sperávimus in te.",
+     "en": "O Lord, let thy mercy lighten upon us as our trust is in thee."
+    },
+    {
+     "id": "prayer-te-deum-29",
+     "kind": "text",
+     "la": "In te, Dómine, sperávi: non confúndar in ætérnum.",
+     "en": "O Lord, in thee have I trusted let me never be confounded."
+    }
+   ]
+  },
+  {
+   "id": "adoro-te",
+   "title": "Adóro te devóte",
+   "en": "Godhead here in hiding",
+   "group": "Praise and devotion",
+   "note": "Saint Thomas Aquinas. The English is the verse rendering by Gerard Manley Hopkins.",
+   "lines": [
+    {
+     "id": "prayer-adoro-te-1",
+     "kind": "text",
+     "la": "Adóro te devóte, latens Déitas, Quæ sub his figúris vere látitas: Tibi se cor meum totum súbjicit, Quia, te contémplans, totum déficit.",
+     "en": "Godhead here in hiding, whom I do adore, Masked by these bare shadows, shape and nothing more, See, Lord, at thy service low lies here a heart Lost, all lost in wonder at the God thou art."
+    },
+    {
+     "id": "prayer-adoro-te-2",
+     "kind": "text",
+     "la": "Visus, tactus, gustus in te fállitur, Sed audítu solo tuto créditur: Credo, quidquid dixit Dei Fílius, Nil hoc verbo Veritátis vérius.",
+     "en": "Seeing, touching, tasting are in thee deceived: How says trusty hearing? that shall be believed; What God's Son has told me, take for truth I do; Truth himself speaks truly or there's nothing true."
+    },
+    {
+     "id": "prayer-adoro-te-3",
+     "kind": "text",
+     "la": "In Cruce latébat sola Déitas, At hic latet simul et humánitas; Ambo tamen credens atque cónfitens, Peto, quod petívit latro pænitens.",
+     "en": "On the cross thy godhead made no sign to men, Here thy very manhood steals from human ken: Both are my confession, both are my belief, And I pray the prayer of the dying thief."
+    },
+    {
+     "id": "prayer-adoro-te-4",
+     "kind": "text",
+     "la": "Plagas, sicut Thomas, non intúeor, Deum tamen meum te confíteor: Fac me tibi semper magis crédere, In te spem habére, te dilígere.",
+     "en": "I am not like Thomas, wounds I cannot see, But can plainly call thee Lord and God as he; Let me to a deeper faith daily nearer move, Daily make me harder hope and dearer love."
+    },
+    {
+     "id": "prayer-adoro-te-5",
+     "kind": "text",
+     "la": "O memoriále mortis Dómini, Panis vivus, vitam præstans hómini, Præsta meæ menti de te vívere, Et te illi semper dulce sápere.",
+     "en": "O thou our reminder of Christ crucified, Living Bread, the life of us for whom he died, Lend this life to me then: feed and feast my mind, There be thou the sweetness man was meant to find."
+    },
+    {
+     "id": "prayer-adoro-te-6",
+     "kind": "text",
+     "la": "Pie pellicáne, Jesu Dómine, Me immúndum munda tuo Sánguine, Cujus una stilla salvum fácere Totum mundum quit ab omni scélere.",
+     "en": "Bring the tender tale true of the Pelican; Bathe me, Jesu Lord, in what thy bosom ran— Blood whereof a single drop has power to win All the world forgiveness of its world of sin."
+    },
+    {
+     "id": "prayer-adoro-te-7",
+     "kind": "text",
+     "la": "Jesu, quem velátum nunc aspício, Oro, fiat illud, quod tam sítio: Ut, te reveláta cernens fácie, Visu sim beátus tuæ glóriæ. Amen.",
+     "en": "Jesu, whom I look at shrouded here below, I beseech thee send me what I thirst for so, Some day to gaze on thee face to face in light And be blest for ever with thy glory's sight. Amen."
+    }
+   ]
+  }
+ ]
+}
