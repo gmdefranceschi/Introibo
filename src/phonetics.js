@@ -29,7 +29,8 @@ function units(word) {
   for (let i = 0; i < w.length; i++) {
     const c = w[i], n = at(i + 1);
     if (isV(i)) {
-      if (c === "i" && !L[i].stress && isV(i + 1) && (i === 0 || isV(i - 1))) { cons("y"); continue; }
+      const afterQu = at(i - 1) === "u" && (at(i - 2) === "q" || (at(i - 2) === "g" && at(i - 3) === "n")); // quia, réquiem: the u is no vowel
+      if (c === "i" && !L[i].stress && isV(i + 1) && (i === 0 || (isV(i - 1) && !afterQu))) { cons("y"); continue; }
       const pair = c + n;
       const glide = pair === "au" || (pair === "eu" && EU_DIPHTHONG.test(w));
       if (glide && !L[i + 1].stress && !L[i + 1].split) { out.push({ v: pair, stress: L[i].stress }); i++; continue; }
@@ -112,4 +113,39 @@ export function italian(word) {
     else out += { ch: "c", sh: "sc", j: "g", ny: "gn", ts: "z", dz: "z", ks: "x", kw: "qu", gw: "gu", y: "i" }[x.k] || x.k;
   });
   return out;
+}
+
+const IPA_V = { a: "a", e: "e", i: "i", o: "o", u: "u", y: "i", æ: "e", œ: "e", au: "aw", eu: "ew" };
+const IPA_STRESSED = { ...IPA_V, e: "ɛ", o: "ɔ", æ: "ɛ", œ: "ɛ" };
+const IPA_C = { ch: "ʧ", sh: "ʃ", j: "ʤ", ny: "ɲ", ts: "ʦ", dz: "ʣ", kw: "kw", gw: "ɡw", y: "j", g: "ɡ" };
+const UNSTRESSED = new Set("et in ad de ex a ab e ut ne si per cum aut nec ac at te me se tu qui quæ quod sub pro".split(" "));
+/** One word in phonetic signs, for the voice that makes the recordings (tools/audio). */
+export function ipa(word) {
+  const u = units(word), marks = syllables(word);
+  const sign = (x) => x?.k && (IPA_C[x.k] || x.k);
+  let n = -1, out = "";
+  u.forEach((x, i) => {
+    if (x.v) {
+      n++;
+      const stress = marks.length > 1 ? marks[n].stress : !UNSTRESSED.has(word.toLowerCase());
+      out += stress ? `ˈ${IPA_STRESSED[x.v]}` : IPA_V[x.v];
+      return;
+    }
+    const a = sign(u[i - 1]), me = sign(x), b = sign(u[i + 1]);
+    const pair = (p, q) => (p === q && p.length === 1) || (p === "t" && q === "ʧ") || (p === "d" && q === "ʤ"); // a doubled consonant is held
+    if (b && pair(me, b)) return;
+    out += me + (a && pair(a, me) ? "ː" : "");
+  });
+  return out;
+}
+/** A text in phonetic signs, without rubrics and crosses. Its recording is filed under audioName() of this. */
+export const phonetic = (text) => text.replace(/\([^)]*\)/g, " ").replace(/\bN\. et N\./g, "").replace(/\bN\./g, "").replace(/-/g, " ").replace(/(?<=\p{L})✠(?=\p{L})/gu, "").replace(/✠/g, "")
+  .replace(/[\p{L}\u0301\u0308]+/gu, ipa).replace(/\s+/g, " ").replace(/ ([,;:.!?])/g, "$1").trim();
+export function audioName(text) {
+  const s = phonetic(text);
+  let a = 0xdeadbeef, b = 0x41c6ce57; // cyrb53, a small hash that gives the same name here and in the build
+  for (let i = 0; i < s.length; i++) { const c = s.charCodeAt(i); a = Math.imul(a ^ c, 2654435761); b = Math.imul(b ^ c, 1597334677); }
+  a = Math.imul(a ^ (a >>> 16), 2246822507) ^ Math.imul(b ^ (b >>> 13), 3266489909);
+  b = Math.imul(b ^ (b >>> 16), 2246822507) ^ Math.imul(a ^ (a >>> 13), 3266489909);
+  return (4294967296 * (2097151 & b) + (a >>> 0)).toString(36);
 }

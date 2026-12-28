@@ -23,7 +23,9 @@ it once, and add it to the Home Screen. The service worker stores every file, fo
     data/pronunciation.json  the rules shown on the Sounds page
     src/data.js              loads data/ and builds indexes, cards and quiz exchanges
     src/phonetics.js         respells any accented Latin word by rule
-    src/speech.js            says words with the device's Italian voice, using italian() from phonetics.js
+    audio/, data/audio.json  recordings, and the list of them (see Recordings)
+    src/audio.js             plays the recordings and keeps the coming Masses on the device
+    src/speech.js            Listen buttons: a recording if there is one, else the device's Italian voice
     src/srs.js, store.js     review schedule; progress saved in the browser
     src/reader.js            parallel verses and the word sheet
     src/views/               one file per page
@@ -51,6 +53,7 @@ never rewords them. Small corrections (missing accents, crosses, typing slips) a
 Taken from outside those files:
 - The middle versicles of the Angelus, and the English for "Sequéntia sancti Evangélii secúndum N."
 - Accents on the grace before meals, which the source prints without them.
+- Typing slips in the Propers: cœtum, cœlo, Apostolórum, homínibus, vobis fácio.
 - Some short English rubrics.
 
 1962 points: Saint Joseph is named in the Canon, and the Confiteor before the people's Communion is described in a
@@ -59,6 +62,20 @@ Dead (noted in rubrics). The glossary was written for this app; check it against
 Stelten if you rely on it for study.
 
 Fonts: Gentium Book Plus and Alegreya Sans, SIL Open Font License (see `fonts/`).
+
+## Recordings
+
+`audio/` holds one mp3 per verse, made ahead of time with the Kokoro voice model (Apache 2.0), Italian voice `im_nicola`. The voice is given phonetic signs from `ipa()` in `src/phonetics.js`, not spelling, so it follows the Roman rules. The file name is a hash of those signs: change a word or a rule and the old file no longer matches. Single words use the device's Italian voice.
+
+To add Masses (ids are in `data/propers.json`), with the model from https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models unpacked:
+
+    node tools/audio/list.mjs todo core <mass id>... > todo.json
+    python3 tools/audio/make.py <model folder> todo.json
+    node tools/audio/list.mjs index && node tools/build-sw.mjs && npm test
+
+Words printed without an accent take their stress from the same word elsewhere, or from `MORE` in `list.mjs`. If that stress is corrected, delete the old mp3 by hand, since its name does not change.
+
+On the device, `src/audio.js` keeps the core and the next four Masses, and lets older ones go. It does this whenever the app is opened online.
 
 ## Sync between devices
 

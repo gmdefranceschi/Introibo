@@ -11,6 +11,7 @@ import { progress } from "./views/progress.js";
 import { propers } from "./views/propers.js";
 import { sounds } from "./views/sounds.js";
 import * as sync from "./sync.js";
+import { keep } from "./audio.js";
 
 // To add a page: write a view, add it here, and add a ribbon in index.html.
 const ROUTES = [
@@ -51,5 +52,9 @@ async function start() {
   // Offline: the service worker keeps every file. It needs https (or localhost) and its own tab.
   if ("serviceWorker" in navigator && window.top === window.self && !window.__INTROIBO_DATA__ && (location.protocol === "https:" || location.hostname === "localhost"))
     navigator.serviceWorker.register("sw.js").catch(console.error);
+  // Recordings for the coming Masses are fetched whenever the app is opened, brought back to the front or back online.
+  const refresh = () => { if (document.visibilityState === "visible" && navigator.onLine) keep(); };
+  refresh();
+  addEventListener("online", refresh); document.addEventListener("visibilitychange", refresh);
 }
 start();

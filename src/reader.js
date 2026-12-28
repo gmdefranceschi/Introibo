@@ -161,7 +161,7 @@ function show() {
     mode("Whole verse", whole, () => { pick = { ...pick, start: pick.start ?? pick.from, from: 0, to: count - 1 }; picking = false; }));
   sheet.replaceChildren(...[
     h("div", { class: "sheet-head" }, la(text, "b", many ? "la long" : "la"), !many && h("span", { class: "say" }, respell(text)), close),
-    listen([["Listen", text], ["Slowly", text, 0.5], ...(whole ? [] : [["Hear the verse", pick.row.dataset.la]])]),
+    listen([["Listen", whole ? pick.row.dataset.la : text], ["Slowly", whole ? pick.row.dataset.la : text, 0.5], ...(whole ? [] : [["Hear the verse", pick.row.dataset.la]])]),
     span, picking && !whole && h("p", { class: "gram hint" }, many ? "To change the phrase, tap a different last word." : "Now tap the last word of the phrase."),
     ...(many ? phrase(text, where, whole) : word(text, where)),
   ].filter(Boolean));

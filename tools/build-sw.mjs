@@ -5,6 +5,7 @@ import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 const root = fileURLToPath(new URL("..", import.meta.url));
 const walk = (d) => readdirSync(root + d, { withFileTypes: true }).flatMap((f) => (f.isDirectory() ? walk(`${d}/${f.name}`) : [`${d}/${f.name}`]));
+// audio/ is left out on purpose: src/audio.js keeps the recordings the learner needs.
 const files = ["index.html", "manifest.json", ...["css", "src", "data", "fonts", "icons"].flatMap(walk).filter((f) => /\.(css|js|json|woff2|png)$/.test(f))].sort();
 const hash = createHash("sha256");
 for (const f of files) hash.update(f).update(readFileSync(root + f));

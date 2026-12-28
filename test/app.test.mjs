@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readFileSync, readdirSync } from "node:fs";
-import { respell, plain, italian } from "../src/phonetics.js";
+import { respell, plain, italian, ipa, phonetic, audioName } from "../src/phonetics.js";
 import { review, isKnown } from "../src/srs.js";
 
 const read = (n) => JSON.parse(readFileSync(new URL(`../data/${n}.json`, import.meta.url), "utf8"));
@@ -30,7 +30,7 @@ test("every glossary form occurs in the texts", () => {
   assert.deepEqual(missing, []);
 });
 test("pronunciation follows the Roman rules", () => {
-  const cases = { "cælórum": "cheh-LAW-room", "excélsis": "ehk-SHEHL-sees", Agnus: "AH-nyoos", mihi: "MEE-kee", "grátias": "GRAH-tsee-ahs", "descéndit": "deh-SHEHN-deet",
+  const cases = { quia: "KWEE-ah", "réquiem": "REH-kwee-ehm", "cælórum": "cheh-LAW-room", "excélsis": "ehk-SHEHL-sees", Agnus: "AH-nyoos", mihi: "MEE-kee", "grátias": "GRAH-tsee-ahs", "descéndit": "deh-SHEHN-deet",
     ecce: "EHT-cheh", "Dómine": "DAW-mee-neh", "sánguinem": "SAHN-gwee-nehm", Deus: "DEH-oos", Angelus: "AHN-jeh-loos", "hóstiam": "AWS-tee-ahm", "laudámus": "lahw-DAH-moos", "bene✠díctam": "beh-neh-DEEK-tahm" };
   for (const [w, s] of Object.entries(cases)) assert.equal(respell(w), s, w);
 });
@@ -132,4 +132,16 @@ test("merging two devices: latest review wins, counts add up, removals carry ove
   assert.ok(same(merge(m, phone, phone), m)); // a repeat after a failed save changes nothing
   assert.deepEqual(merge(pad, null, pad).days, pad.days); // first sign-in with the same backup on both: not doubled
   assert.ok(same(merge(shared({}), null, m), m)); // a new device takes everything
+});
+
+test("the recording voice is given Roman sounds", () => {
+  const cases = { "cælis": "ʧˈɛlis", "excélsis": "ekʃˈɛlsis", Agnus: "ˈaɲus", "quia": "kwˈia", "ecce": "ˈɛʧːe", "peccáta": "pekːˈata", "grátias": "ɡrˈaʦias", et: "et" };
+  for (const [w, s] of Object.entries(cases)) assert.equal(ipa(w), s, w);
+  assert.equal(phonetic("(Jungit manus) Ecce ✠ Agnus Dei."), "ˈɛʧːe ˈaɲus dˈɛi.");
+});
+test("every recording that is listed exists, and the core is complete", () => {
+  const a = read("audio");
+  for (const n of [...a.core, ...Object.values(a.masses).flat()]) assert.ok(existsSync(new URL(`../audio/${n}.mp3`, import.meta.url)), n);
+  const { items } = D.phrases;
+  for (const la of [...texts.map((l) => l.la), ...items.map((p) => p.la)]) if (/\p{L}/u.test(phonetic(la))) assert.ok(a.core.includes(audioName(la)), la);
 });

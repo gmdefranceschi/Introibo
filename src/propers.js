@@ -29,6 +29,11 @@ export function mass() {
 export function choose(id, date = null) { state.mass = { id, date, set: dayNumber() }; save(); }
 export function follow() { delete state.mass; save(); }
 
+/** Masses of the coming dates, nearest first. */
+export function nextMasses(count) {
+  const all = dates(), i = all.indexOf(upcoming());
+  return all.slice(i, i + count).flatMap((d) => db.calendar.dates[d]);
+}
 /** The dates before and after the one shown, for the arrows. */
 export function neighbours(date) {
   const all = dates(), at = date || upcoming(), i = all.indexOf(at);

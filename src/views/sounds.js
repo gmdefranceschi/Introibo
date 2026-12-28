@@ -6,7 +6,7 @@ import { listen, canSpeak } from "../speech.js";
 export function sounds() {
   const g = db.pronunciation;
   return h("article", {}, h("header", {}, la("Pronuntiátio", "h1"), h("p", { class: "sub" }, "Latin as the Church says it, after the Roman manner")),
-    h("p", { class: "note" }, canSpeak ? "Listen uses your device’s Italian voice, a close guide to Roman Latin but not a recording. Trust the written rules if the two differ." : "This browser cannot speak. Open the app in Safari or Chrome to hear the words."),
+    h("p", { class: "note" }, canSpeak ? "Listen uses your device’s Italian voice for single words, a close guide to Roman Latin but not a recording. Trust the written rules if the two differ." : "This browser cannot speak. Open the app in Safari or Chrome to hear the words."),
     g.groups.map((x) => h("section", {}, h("h2", {}, x.title), h("dl", { class: "rules" }, x.rules.map((r) => [h("dt", {}, r.sign), h("dd", {}, r.sound,
       r.examples.map((w) => { const full = accent(w); return h("span", { class: "ex" }, la(full), " ", h("span", { class: "say" }, respell(full)), " ", listen([["Listen", full]])); }))])))),
     h("p", { class: "gram" }, "In the respellings, capitals mark the stressed syllable, and “aw” stands for a pure open o. ", g.source, " Customs differ a little from place to place: follow your own schola."));
