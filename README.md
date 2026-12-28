@@ -53,7 +53,7 @@ never rewords them. Small corrections (missing accents, crosses, typing slips) a
 Taken from outside those files:
 - The middle versicles of the Angelus, and the English for "Sequéntia sancti Evangélii secúndum N."
 - Accents on the grace before meals, which the source prints without them.
-- Typing slips in the Propers: cœtum, cœlo, Apostolórum, homínibus, vobis fácio.
+- Typing slips in the Propers: cœtum, cœlo, Apostolórum, homínibus, vobis fácio, habéret, éxpedit, prophetíæ, redémit, mandúcat.
 - Some short English rubrics.
 
 1962 points: Saint Joseph is named in the Canon, and the Confiteor before the people's Communion is described in a

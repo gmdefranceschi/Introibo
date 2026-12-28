@@ -25,7 +25,9 @@ const stressed = (la) => la.replace(/(?<=\p{L})✠(?=\p{L})/gu, "").normalize("N
   return [...m].sort((a, b) => b[1] - a[1])[0][0];
 });
 const have = (n) => existsSync(`${root}audio/${n}.mp3`);
-const [cmd, ...want] = process.argv.slice(2);
+const [cmd, ...given] = process.argv.slice(2);
+// "all": every Mass, those that come soonest on the calendar first
+const want = given[0] === "all" ? [...new Set([...Object.entries(read("calendar").dates).filter(([d]) => d >= new Date().toISOString().slice(0, 10)).flatMap(([, ids]) => ids), ...P.forms.map((f) => f.id)])] : given;
 if (cmd === "todo") {
   const list = want.flatMap((w) => { if (w === "core") return core; const f = P.forms.find((x) => x.id === w); if (!f) throw new Error(`no Mass called ${w}`); return ofMass(f); });
   console.log(JSON.stringify([...unique(list)].filter(([n]) => !have(n)).map(([name, la]) => ({ name, la, ipa: phonetic(stressed(la.replace(/\([^)]*\)/g, " "))) }))));
@@ -37,7 +39,8 @@ if (cmd === "todo") {
   const base = [...unique(core).keys()], inCore = new Set(base), used = new Set(base), masses = {};
   for (const f of P.forms) {
     const names = [...unique(ofMass(f)).keys()].filter((n) => !inCore.has(n));
-    if (names.every(have)) { masses[f.id] = names; names.forEach((n) => used.add(n)); }
+    names.forEach((n) => used.add(n)); // a Mass that is only partly recorded keeps what it has
+    if (names.every(have)) masses[f.id] = names;
   }
   for (const f of readdirSync(`${root}audio`)) if (f.endsWith(".mp3") && !used.has(f.slice(0, -4))) { unlinkSync(`${root}audio/${f}`); console.log("removed unused", f); }
   writeFileSync(`${root}data/audio.json`, JSON.stringify({ schema: 1, core: base.filter(have), masses }));
