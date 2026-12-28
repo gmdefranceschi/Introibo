@@ -99,6 +99,14 @@ dl{margin:0}.keywords dl{padding-bottom:14px}
 .sheet .gram{margin-left:8px}
 .quiet{border:0;background:none;min-height:44px;padding:0 4px;color:var(--violet);text-decoration:underline;text-underline-offset:3px}
 
+.sheet{max-height:58vh}.sheet .long{font-size:21px;font-weight:400;line-height:1.35;flex:1 1 0}.sheet-head:has(.long){flex-wrap:nowrap}.sheet .ask{flex:1;font-size:20px}
+.sheet textarea{margin:0 auto}.sheet .hint{margin-left:0}.sheet label{font-weight:700}
+.hit{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center;justify-content:space-between}.added b{color:var(--yes)}
+.ews{display:flex;flex-wrap:wrap}.ew{border:0;background:none;padding:7px 4px;min-height:38px;border-radius:3px;font-size:18px}.ew[aria-pressed=true]{background:var(--violet);color:var(--on-violet)}
+.pickable .gram{margin-left:0}
+.made .row{display:flex;gap:18px;align-items:center}.made .row .gram{margin-right:auto}.hint{margin-top:14px}
+.mode:disabled{color:var(--soft);cursor:default;border-style:dashed}.mode:disabled:hover{border-color:var(--line)}
+.signin{display:grid;gap:6px;max-width:24rem;margin:12px 0}.signin label{font-weight:700}.signin input{font:inherit;padding:10px 12px;min-height:44px;border:1px solid var(--line);border-radius:4px;background:var(--paper,transparent);color:inherit}.signin .btn{margin-top:10px;justify-self:start}
 .listen{display:inline-flex;flex-wrap:wrap;gap:8px;align-items:center}.listen.mid{justify-content:center}
 .hear{min-height:44px;padding:4px 14px;border:1px solid var(--violet);border-radius:4px;background:none;color:var(--violet);font-size:16px}
 .ex .hear{border:0;padding:4px 6px;text-decoration:underline;text-underline-offset:3px}

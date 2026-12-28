@@ -91,3 +91,45 @@ test("old missal prayers: traditional English, no leftovers", async () => {
     if (r.la) { assert.ok(r.en, k); if (!/Humble your heads/.test(r.en)) assert.doesNotMatch(r.en, /\b(You|Your)\b/, k); }
   }
 });
+
+test("cards the learner makes: stored, listed first, and in the quiz only once learned", async () => {
+  const { db } = await import("../src/data.js");
+  const store = await import("../src/store.js");
+  const my = await import("../src/mycards.js");
+  db.cards = [{ key: "v:deus", deck: "words", la: "Deus", en: "God", gram: "Dei, m.", from: "x" }, { key: "p:a", deck: "phrases", la: "Et cum spíritu tuo.", en: "And with thy spirit." }];
+  assert.equal(my.existing("et cum spíritu tuo").key, "p:a");
+  const key = my.keyFor("Dóminus vobíscum,");
+  my.add({ key, la: "Dóminus vobíscum", en: "The Lord be with you", where: { verse: "V. Dóminus vobíscum. Orémus.", english: "The Lord be with you. Let us pray.", from: "Collect", route: "mass-collect" } });
+  my.add({ key: "v:deus", la: "Dei", where: { from: "Canon", route: "mass-canon" } });
+  assert.equal(my.allCards().length, 3); // the app's own card is not duplicated
+  assert.deepEqual(my.myCards().map((c) => c.key), ["v:deus", key]);
+  assert.equal(my.find("v:deus").en, "God");
+  const inQuiz = () => my.quizCards().some((c) => c.key === key);
+  assert.equal(inQuiz(), false);
+  store.state.cards[key] = review(null, "good", 100); assert.equal(inQuiz(), false);
+  store.state.cards[key] = review(store.state.cards[key], "good", 101); assert.equal(inQuiz(), true);
+  const backup = store.exportText();
+  store.reset(); assert.ok(my.has(key)); assert.equal(inQuiz(), false); // erasing progress keeps the cards
+  my.remove(key); assert.equal(my.has(key), false);
+  store.importText(backup); assert.ok(my.has(key));
+});
+
+test("merging two devices: latest review wins, counts add up, removals carry over", async () => {
+  const { merge, shared, same } = await import("../src/merge.js");
+  const c = (day, i, n) => ({ i, e: 2.5, d: day + i, n, l: 0 });
+  const base = shared({ cards: { a: c(10, 1, 1), b: c(10, 1, 1), gone: c(10, 1, 1) }, mine: { "m:x": { la: "x", en: "1" }, "m:y": { la: "y", en: "1" } }, days: { 10: 5 }, quiz: { la2en: { right: 3, total: 4 } } });
+  const pad = shared(base), phone = shared(base);
+  pad.cards.a = c(11, 3, 2); phone.cards.a = c(12, 1, 3); // both answered: phone later
+  pad.cards.b = c(11, 3, 2); delete phone.cards.gone; delete phone.mine["m:y"];
+  pad.mine["m:z"] = { la: "z", en: "3" }; pad.mine["m:x"].en = "2";
+  pad.days[10] = 7; phone.days[10] = 6; phone.days[11] = 1;
+  pad.quiz.la2en = { right: 4, total: 6 }; phone.quiz.la2en = { right: 5, total: 7 };
+  const m = merge(pad, base, phone);
+  assert.deepEqual(m.cards, { a: phone.cards.a, b: pad.cards.b });
+  assert.deepEqual(m.mine, { "m:x": { la: "x", en: "2" }, "m:z": { la: "z", en: "3" } });
+  assert.deepEqual(m.days, { 10: 8, 11: 1 });
+  assert.deepEqual(m.quiz.la2en, { right: 6, total: 9 });
+  assert.ok(same(merge(m, phone, phone), m)); // a repeat after a failed save changes nothing
+  assert.deepEqual(merge(pad, null, pad).days, pad.days); // first sign-in with the same backup on both: not doubled
+  assert.ok(same(merge(shared({}), null, m), m)); // a new device takes everything
+});

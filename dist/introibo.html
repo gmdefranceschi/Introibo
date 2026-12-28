@@ -605,6 +605,101 @@ dl {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+.sheet {
+  max-height: 58vh;
+}
+.sheet .long {
+  font-size: 21px;
+  font-weight: 400;
+  line-height: 1.35;
+  flex: 1 1 0;
+}
+.sheet-head:has(.long) {
+  flex-wrap: nowrap;
+}
+.sheet .ask {
+  flex: 1;
+  font-size: 20px;
+}
+.sheet textarea {
+  margin: 0 auto;
+}
+.sheet .hint {
+  margin-left: 0;
+}
+.sheet label {
+  font-weight: 700;
+}
+.hit {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  align-items: center;
+  justify-content: space-between;
+}
+.added b {
+  color: var(--yes);
+}
+.ews {
+  display: flex;
+  flex-wrap: wrap;
+}
+.ew {
+  border: 0;
+  background: none;
+  padding: 7px 4px;
+  min-height: 38px;
+  border-radius: 3px;
+  font-size: 18px;
+}
+.ew[aria-pressed=true] {
+  background: var(--violet);
+  color: var(--on-violet);
+}
+.pickable .gram {
+  margin-left: 0;
+}
+.made .row {
+  display: flex;
+  gap: 18px;
+  align-items: center;
+}
+.made .row .gram {
+  margin-right: auto;
+}
+.hint {
+  margin-top: 14px;
+}
+.mode:disabled {
+  color: var(--soft);
+  cursor: default;
+  border-style: dashed;
+}
+.mode:disabled:hover {
+  border-color: var(--line);
+}
+.signin {
+  display: grid;
+  gap: 6px;
+  max-width: 24rem;
+  margin: 12px 0;
+}
+.signin label {
+  font-weight: 700;
+}
+.signin input {
+  font: inherit;
+  padding: 10px 12px;
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--paper,transparent);
+  color: inherit;
+}
+.signin .btn {
+  margin-top: 10px;
+  justify-self: start;
+}
 .listen {
   display: inline-flex;
   flex-wrap: wrap;
@@ -1051,17 +1146,17 @@ textarea {
   var EU_DIPHTHONG = /^(euch|euge|heu$|seu$|ceu$|neu$)/;
   var LIQUID_START = /[bcdfgkpt]/;
   var plain = (w) => w.normalize("NFD").replace(/[\u0300-\u036f✠]/g, "").toLowerCase();
-  function letters(word) {
+  function letters(word2) {
     const out = [];
-    for (const ch of word.normalize("NFD").toLowerCase()) {
+    for (const ch of word2.normalize("NFD").toLowerCase()) {
       if (ch === "́") out[out.length - 1].stress = true;
       else if (ch === "̈") out[out.length - 1].split = true;
       else if (/[a-zæœ]/.test(ch)) out.push({ c: ch });
     }
     return out;
   }
-  function units(word) {
-    const L = letters(word), w = L.map((l) => l.c).join(""), out = [];
+  function units(word2) {
+    const L = letters(word2), w = L.map((l) => l.c).join(""), out = [];
     const at = (i) => w[i] || "", isV = (i) => VOWEL.includes(at(i)) && at(i) !== "";
     const soft = (i) => at(i) !== "" && SOFT.includes(at(i));
     const cons = (...ks) => ks.forEach((k) => out.push({ k }));
@@ -1127,8 +1222,8 @@ textarea {
     }
     return out;
   }
-  function syllables(word) {
-    const u = units(word), syl = [];
+  function syllables(word2) {
+    const u = units(word2), syl = [];
     let pending = [];
     for (const x of u) {
       if (x.k) {
@@ -1137,18 +1232,18 @@ textarea {
       }
       let onset = pending;
       if (syl.length && pending.length > 1) {
-        let keep = 1;
+        let keep2 = 1;
         const [a, b] = pending.slice(-2);
-        if ((b === "r" || b === "l") && LIQUID_START.test(a) && a.length === 1) keep = 2;
-        syl[syl.length - 1].text += pending.slice(0, -keep).join("");
-        onset = pending.slice(-keep);
+        if ((b === "r" || b === "l") && LIQUID_START.test(a) && a.length === 1) keep2 = 2;
+        syl[syl.length - 1].text += pending.slice(0, -keep2).join("");
+        onset = pending.slice(-keep2);
       }
       syl.push({ text: onset.join("") + SOUND[x.v], stress: !!x.stress });
       pending = [];
     }
     if (syl.length) syl[syl.length - 1].text += pending.join("");
     if (syl.length === 2 && !syl.some((s) => s.stress)) syl[0].stress = true;
-    if (syl.length > 2 && !syl.some((s) => s.stress) && /^[AEIOUÆŒ][^A-ZÆŒ]/.test(word)) syl[0].stress = true;
+    if (syl.length > 2 && !syl.some((s) => s.stress) && /^[AEIOUÆŒ][^A-ZÆŒ]/.test(word2)) syl[0].stress = true;
     return syl;
   }
   function respell(text) {
@@ -1156,8 +1251,8 @@ textarea {
   }
   var GRAVE = { a: "à", e: "è", i: "ì", o: "ò", u: "ù" };
   var FRONT = /^[eèiì]/;
-  function italian(word) {
-    const u = units(word), marks = syllables(word);
+  function italian(word2) {
+    const u = units(word2), marks = syllables(word2);
     const vowels = u.filter((x) => x.v).length;
     let n = -1, out = "";
     const spelt = u.map((x) => {
@@ -1220,7 +1315,7 @@ textarea {
   }
   var wordsOf = (s) => (stripRubrics(s).replace(new RegExp("(?<=\\p{L})✠(?=\\p{L})", "gu"), "").match(new RegExp("\\p{L}+", "gu")) || []).map(plain);
   var stripRubrics = (s) => s.replace(/\([^)]*\)/g, " ").replace(/\s+/g, " ").trim();
-  var lookup = (word) => db.words.get(plain(word)) || [];
+  var lookup = (word2) => db.words.get(plain(word2)) || [];
   function where(la2) {
     const v = db.verses.find((x) => x.la.includes(la2));
     return v ? { from: v.from, route: v.route } : {};
@@ -1279,10 +1374,17 @@ textarea {
     // day number -> answers given (cards and quiz)
     quiz: {},
     // quiz mode -> { right, total }
-    byHeart: {}
+    byHeart: {},
     // prayer id -> day number
+    mine: {}
+    // card key -> a card the learner made (see mycards.js)
   });
   var ok = true;
+  var saved = () => {
+  };
+  var onSave = (fn) => {
+    saved = fn;
+  };
   function read() {
     try {
       return merge(JSON.parse(localStorage.getItem(KEY)));
@@ -1293,13 +1395,17 @@ textarea {
   function merge(x) {
     const b = blank();
     if (!x || x.v !== 1) return b;
-    for (const k of ["cards", "fresh", "days", "quiz", "byHeart"]) if (x[k] && typeof x[k] === "object") b[k] = x[k];
+    for (const k of ["cards", "fresh", "days", "quiz", "byHeart", "mine"]) if (x[k] && typeof x[k] === "object") b[k] = x[k];
     if (x.mass) b.mass = x.mass;
     Object.assign(b.settings, x.settings);
     return b;
   }
   var state = read();
   function save() {
+    store();
+    saved();
+  }
+  function store() {
     try {
       localStorage.setItem(KEY, JSON.stringify(state));
       ok = true;
@@ -1308,9 +1414,19 @@ textarea {
     }
   }
   var canSave = () => {
-    save();
+    store();
     return ok;
   };
+  function reload() {
+    try {
+      if (ok && localStorage.getItem(KEY)) state = read();
+    } catch {
+    }
+  }
+  function replace(parts) {
+    state = { ...state, ...parts };
+    store();
+  }
   function set(name, value) {
     state.settings[name] = value;
     save();
@@ -1325,13 +1441,13 @@ textarea {
     const x = JSON.parse(text);
     if (!x || x.v !== 1 || typeof x.cards !== "object") throw new Error("not a backup");
     for (const s of Object.values(x.cards)) if (![s.i, s.e, s.d, s.n].every(Number.isFinite)) throw new Error("damaged backup");
+    for (const m of Object.values(x.mine || {})) if (!m || ["la", "en", "from", "route"].some((k) => m[k] != null && typeof m[k] !== "string")) throw new Error("damaged backup");
     state = merge(x);
     save();
   }
   function reset() {
-    const s = state.settings;
-    state = blank();
-    state.settings = s;
+    const { settings, mine } = state;
+    state = { ...blank(), settings, mine };
     save();
   }
 
@@ -1382,14 +1498,14 @@ textarea {
   };
   function listen(choices2, cls = "") {
     if (!canSpeak) return null;
-    const note = h("span", { class: "gram", role: "status" });
+    const note2 = h("span", { class: "gram", role: "status" });
     return h("span", { class: `listen ${cls}` }, choices2.map(([label, text, rate = 0.8]) => h("button", { type: "button", class: "hear", "aria-label": `${label}: ${text.slice(0, 60)}`, onclick: (e) => {
       e.stopPropagation();
-      note.textContent = "";
+      note2.textContent = "";
       speak(text, rate, (m) => {
-        note.textContent = m;
+        note2.textContent = m;
       });
-    } }, label)), note);
+    } }, label)), note2);
   }
 
   // src/propers.js
@@ -1440,6 +1556,183 @@ textarea {
   }
   var longDate = (d) => (/* @__PURE__ */ new Date(`${d}T12:00:00`)).toLocaleDateString(void 0, { weekday: "long", day: "numeric", month: "long", year: "numeric" });
 
+  // src/mycards.js
+  var LEARNED = 3;
+  var words = (s) => (s.match(new RegExp("\\p{L}+", "gu")) || []).map(plain).join(" ");
+  var existing = (latin2) => db.cards.find((c) => c.deck === "phrases" && words(c.la) === words(latin2));
+  var keyFor = (latin2) => `m:${words(latin2)}`;
+  var has = (key) => !!state.mine[key];
+  function add({ key, la: la2, en, where: where2 = {} }) {
+    const at = { from: where2.from, route: where2.route };
+    if (where2.verse && words(where2.verse) !== words(la2)) at.example = { la: stripRubrics(where2.verse), en: stripRubrics(where2.english || "") };
+    state.mine[key] = key.startsWith("m:") ? { la: la2, en, ...at } : at;
+    save();
+    return find(key);
+  }
+  function edit(key, en) {
+    state.mine[key].en = en;
+    save();
+  }
+  function remove(key) {
+    delete state.mine[key];
+    if (key.startsWith("m:")) delete state.cards[key];
+    save();
+  }
+  function allCards() {
+    const own = [], base = new Map(db.cards.map((c) => [c.key, c]));
+    for (const [key, m] of Object.entries(state.mine)) {
+      const b = base.get(key);
+      if (b) base.set(key, { ...b, ...clean(m), mine: true });
+      else if (m.la && m.en) own.push({ key, ...m, own: true, mine: true, deck: words(m.la).includes(" ") ? "phrases" : "words" });
+    }
+    return [...base.values(), ...own];
+  }
+  var clean = (m) => Object.fromEntries(Object.entries(m).filter(([, v]) => v));
+  var find = (key) => allCards().find((c) => c.key === key);
+  var myCards = () => {
+    const order = Object.keys(state.mine);
+    return allCards().filter((c) => c.mine).sort((a, b) => order.indexOf(b.key) - order.indexOf(a.key));
+  };
+  var learned = (c) => (state.cards[c.key]?.i || 0) >= LEARNED;
+  var quizCards = () => allCards().filter((c) => !c.own || learned(c));
+
+  // src/views/cards.js
+  var NEW_PER_DAY = 10;
+  var DECKS = [["all", "Everything"], ["phrases", "Responses and phrases"], ["words", "Words"], ["mine", "My cards"]];
+  var queue = null;
+  var shown = false;
+  var done = 0;
+  var extra = 0;
+  var extraDay = 0;
+  var editing = null;
+  var deck = () => state.settings.deck === "mine" ? myCards() : allCards().filter((c) => state.settings.deck === "all" || c.deck === state.settings.deck);
+  function counts() {
+    const today = dayNumber(), cards2 = deck();
+    if (extraDay !== today) {
+      extra = 0;
+      extraDay = today;
+    }
+    const due = cards2.filter((c) => isDue(state.cards[c.key], today));
+    const fresh = cards2.filter((c) => !state.cards[c.key]);
+    const allowed = Math.max(0, NEW_PER_DAY + extra - (state.fresh[today] || 0));
+    const own = fresh.filter((c) => c.mine), rest = fresh.filter((c) => !c.mine);
+    return { due, fresh: [...own, ...rest.slice(0, allowed)], left: fresh.length };
+  }
+  function enqueue(card) {
+    if (queue?.length && !queue.some((c) => c.key === card.key)) queue.splice(1, 0, card);
+  }
+  function dequeue(key) {
+    if (queue) queue = queue.filter((c) => c.key !== key);
+  }
+  function mineList(redraw) {
+    const list = myCards();
+    if (!list.length) return h("p", { class: "gram hint" }, "You have not made any cards yet. In the Mass or a prayer, press “Make a card”, or tap a word.");
+    return h("section", {}, h("h2", {}, `Cards you made (${list.length})`), h("ul", { class: "missed made" }, list.map((c) => {
+      if (editing === c.key) {
+        const box = h("textarea", { rows: 2, "aria-label": `Meaning of ${c.la}` });
+        box.value = c.en;
+        return h("li", {}, la(c.la, "p"), box, h("div", { class: "btns" }, button("Save meaning", () => {
+          const t = box.value.trim();
+          if (t) edit(c.key, t);
+          editing = null;
+          redraw();
+        }), button("Cancel", () => {
+          editing = null;
+          redraw();
+        }, "quiet")));
+      }
+      return h("li", {}, la(c.la, "p"), h("p", { class: "en" }, c.en), h(
+        "div",
+        { class: "row" },
+        h("span", { class: "gram" }, learned(c) ? "Learned: in the quiz" : state.cards[c.key] ? "Learning" : "New"),
+        c.own && button("Edit", () => {
+          editing = c.key;
+          redraw();
+        }, "quiet", { "aria-label": `Edit the meaning of ${c.la}` }),
+        button("Remove", () => {
+          dequeue(c.key);
+          remove(c.key);
+          redraw();
+        }, "quiet", { "aria-label": `Remove ${c.la} from your cards` })
+      ));
+    })));
+  }
+  function cards(redraw) {
+    if (queue && queue.length) return study(redraw);
+    const { due, fresh, left } = counts();
+    const start3 = () => {
+      queue = [...shuffle(due), ...fresh];
+      done = 0;
+      shown = false;
+      redraw();
+    };
+    const choose2 = (name, opts) => h("div", { class: "seg", role: "group" }, opts.map(([v, t]) => button(t, () => {
+      set(name, v);
+      redraw();
+    }, "tog", { "aria-pressed": String(state.settings[name] === v) })));
+    const n = due.length + fresh.length;
+    const finished = queue && done > 0;
+    return h(
+      "article",
+      {},
+      h("header", {}, la("Memoria", "h1"), h("p", { class: "sub" }, finished ? `Done. You answered ${done} ${done === 1 ? "card" : "cards"}.` : "Cards drawn from the Mass, shown again just before you forget them")),
+      h("div", { class: "today" }, h("p", {}, h("b", {}, due.length), " to review"), h("p", {}, h("b", {}, fresh.length), " new")),
+      n ? button("Start", start3, "btn main") : h("p", {}, left ? "Nothing more is due today." : state.settings.deck === "mine" && !myCards().length ? "Your own deck is empty." : "You have started every card in this deck. Come back when reviews are due."),
+      !n && left > 0 && button("Learn 10 more now", () => {
+        extra += Math.max(0, (state.fresh[dayNumber()] || 0) - NEW_PER_DAY - extra) + 10;
+        redraw();
+      }, "btn"),
+      h("h2", {}, "Deck"),
+      choose2("deck", DECKS),
+      h("h2", {}, "Show first"),
+      choose2("dir", [["la", "Latin"], ["en", "English"]]),
+      mineList(redraw)
+    );
+  }
+  function study(redraw) {
+    const c = queue[0], s = state.cards[c.key], latinFirst = state.settings.dir === "la";
+    const answer = (g) => {
+      const today = dayNumber();
+      if (!s && !c.mine) state.fresh[today] = (state.fresh[today] || 0) + 1;
+      state.cards[c.key] = review(s, g, today);
+      queue.shift();
+      if (g === "again") queue.splice(Math.min(4, queue.length), 0, c);
+      else done++;
+      shown = false;
+      save();
+      countAnswer();
+      redraw();
+      document.querySelector(".card button, .btn.main")?.focus({ preventScroll: true });
+    };
+    const L = [la(c.la, "p", "la big"), h("p", { class: "say" }, respell(c.la)), listen([["Listen", c.la], ["Slowly", c.la, 0.5]], "mid")], E = h("p", { class: "en big" }, c.en);
+    const grades = [["again", "Again"], ["hard", "Hard"], ["good", "Good"], ["easy", "Easy"]];
+    return h(
+      "article",
+      { class: "study" },
+      h("div", { class: "bar-top" }, h("span", {}, `${queue.length} left`), button("Stop", () => {
+        queue = null;
+        redraw();
+      }, "quiet")),
+      h(
+        "section",
+        { class: "card", "aria-live": "polite" },
+        latinFirst ? L : E,
+        shown ? [
+          h("hr"),
+          latinFirst ? E : L,
+          c.gram && h("p", { class: "gram" }, c.gram),
+          c.example && h("blockquote", {}, la(c.example.la, "p"), h("p", { class: "en" }, c.example.en)),
+          c.route && h("a", { href: `#${c.route}`, class: "from" }, `Found in: ${c.from}`)
+        ] : null
+      ),
+      shown ? h("div", { class: "grades" }, grades.map(([g, t]) => button([t, h("small", {}, interval(review(s, g).i))], () => answer(g), `btn g-${g}`))) : button("Show answer", () => {
+        shown = true;
+        redraw();
+        document.querySelector(".g-good")?.focus({ preventScroll: true });
+      }, "btn main")
+    );
+  }
+
   // src/reader.js
   function latin(text) {
     const box = h("div", { class: "la", lang: "la" });
@@ -1470,12 +1763,12 @@ textarea {
       if (!l.la) return null;
       if (l.kind === "proper") return proper2(l, redraw);
       const next = texts[texts.indexOf(l) + 1];
-      const show = !l.cont && (l.who === "R" || l.who === "A" || l.who === "V" || l.who === "P" && next && next.who === "R");
+      const show2 = !l.cont && (l.who === "R" || l.who === "A" || l.who === "V" || l.who === "P" && next && next.who === "R");
       const [sign, name] = SIGN[l.who] || [];
       const row = h(
         "div",
-        { "data-la": l.la, class: `verse ${l.who === "R" || l.who === "A" ? "resp" : ""} ${l.solemn ? "solemn" : ""}` },
-        h("div", { class: "sign", title: show ? name : null }, show ? sign : ""),
+        { "data-la": l.la, "data-en": l.en, class: `verse ${l.who === "R" || l.who === "A" ? "resp" : ""} ${l.solemn ? "solemn" : ""}` },
+        h("div", { class: "sign", title: show2 ? name : null }, show2 ? sign : ""),
         latin(l.la)
       );
       if (state.settings.english) row.append(english(l.en));
@@ -1483,8 +1776,8 @@ textarea {
         const b = button("Show English", () => b.replaceWith(english(l.en)), "peek", { "aria-label": `Show the English of: ${l.la.slice(0, 40)}` });
         row.append(b);
       }
-      const note = l.note && state.settings.english !== false && h("p", { class: "rub ref" }, l.note);
-      return l.ref || note ? [l.ref && h("p", { class: "rub ref" }, l.ref), row, note] : row;
+      const note2 = l.note && state.settings.english !== false && h("p", { class: "rub ref" }, l.note);
+      return l.ref || note2 ? [l.ref && h("p", { class: "rub ref" }, l.ref), row, note2] : row;
     }));
   }
   var chosenPreface = "";
@@ -1492,7 +1785,7 @@ textarea {
     const own = proper(l.slot);
     const others = db.slots[l.slot] || [];
     const other = others.find((x) => x.id === chosenPreface);
-    const pick = others.length > 0 && h("label", {}, "Preface ", h(
+    const pick2 = others.length > 0 && h("label", {}, "Preface ", h(
       "select",
       { id: `slot-${l.slot}`, onchange: (e) => {
         chosenPreface = e.target.value;
@@ -1503,7 +1796,7 @@ textarea {
     ));
     const rows = other ? other.lines : own;
     if (!rows) return h("div", { class: "proper" }, la(l.la, "b"), h("span", {}, l.en));
-    return h("div", { class: "filled" }, h("div", { class: "proper" }, la((NAMES[l.slot] || [l.la])[0], "b"), h("span", {}, other ? other.en : mass().form.en), pick), verses(rows, redraw));
+    return h("div", { class: "filled" }, h("div", { class: "proper" }, la((NAMES[l.slot] || [l.la])[0], "b"), h("span", {}, other ? other.en : mass().form.en), pick2), verses(rows, redraw));
   }
   function keyWords(lines, max = 12) {
     const seen = /* @__PURE__ */ new Set(), out = [];
@@ -1523,39 +1816,205 @@ textarea {
     );
   }
   var sheet;
-  var last;
+  var pick = null;
+  var picking = false;
+  var inRow = (row) => [...row.querySelectorAll(":scope > .la .w")];
+  var paint = () => {
+    document.querySelectorAll(".w.on").forEach((w) => w.classList.remove("on"));
+    if (pick) inRow(pick.row).slice(pick.from, pick.to + 1).forEach((w) => w.classList.add("on"));
+  };
   function closeSheet() {
     hush();
-    if (!sheet) return;
-    sheet.remove();
+    pick = null;
+    picking = false;
+    paint();
+    sheet?.remove();
     sheet = null;
-    last?.classList.remove("on");
+  }
+  function startCard() {
+    closeSheet();
+    picking = true;
+    show();
   }
   function initSheet() {
     document.addEventListener("click", (e) => {
-      const w = e.target.closest?.(".w");
-      if (w) openSheet(w);
-      else if (sheet && !sheet.contains(e.target)) closeSheet();
+      const w = e.target.closest?.(".verse .w");
+      if (w) return tap(w);
+      if (sheet && !e.composedPath().includes(sheet) && !e.target.closest?.(".make") && !selected()) closeSheet();
     });
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape") closeSheet();
     });
+    let wait;
+    document.addEventListener("selectionchange", () => {
+      clearTimeout(wait);
+      wait = setTimeout(() => {
+        const s = selected();
+        if (!s || pick && pick.row === s.row && pick.from === s.from && pick.to === s.to) return;
+        pick = s;
+        picking = false;
+        show();
+      }, 350);
+    });
   }
-  function openSheet(el) {
-    closeSheet();
-    last = el;
-    el.classList.add("on");
-    const word = el.dataset.w.replace("✠", ""), hits = lookup(word), verse = el.closest(".verse")?.dataset.la;
-    sheet = h(
-      "aside",
-      { class: "sheet", role: "dialog", "aria-label": `About ${word}` },
-      h("div", { class: "sheet-head" }, la(word, "b"), h("span", { class: "say" }, respell(word)), button("Close", closeSheet, "quiet")),
-      listen([["Listen", word], ["Slowly", word, 0.5], ...verse ? [["Whole verse", verse]] : []]),
-      hits.map((v) => h("p", {}, plain(v.la) !== plain(word) && ["from ", la(v.la, "i"), " "], h("strong", {}, v.en), h("span", { class: "gram" }, v.gram))),
-      !hits.length && h("p", { class: "gram" }, "Not in the word list yet. The verse’s English gives the sense."),
-      h("a", { href: "#sounds" }, "Pronunciation guide")
+  function selected() {
+    const s = getSelection();
+    if (!s || s.isCollapsed || !s.rangeCount) return null;
+    const range = s.getRangeAt(0), at = range.startContainer;
+    const row = (at.nodeType === 1 ? at : at.parentElement)?.closest(".verse");
+    if (!row) return null;
+    const hit = inRow(row).map((w, i) => {
+      if (!range.intersectsNode(w)) return -1;
+      const part = document.createRange();
+      part.selectNodeContents(w);
+      if (range.compareBoundaryPoints(Range.START_TO_START, part) > 0) part.setStart(range.startContainer, range.startOffset);
+      if (range.compareBoundaryPoints(Range.END_TO_END, part) < 0) part.setEnd(range.endContainer, range.endOffset);
+      return part.toString() ? i : -1;
+    }).filter((i) => i >= 0);
+    return hit.length ? { row, from: hit[0], to: hit.at(-1) } : null;
+  }
+  function tap(w) {
+    const row = w.closest(".verse"), i = inRow(row).indexOf(w);
+    if (picking && pick && pick.row === row) pick = { row, from: Math.min(pick.start ?? pick.from, i), to: Math.max(pick.start ?? pick.from, i), start: pick.start ?? pick.from };
+    else pick = { row, from: i, to: i, start: i };
+    show();
+  }
+  function chosen() {
+    const w = inRow(pick.row), r = document.createRange();
+    r.setStartBefore(w[pick.from]);
+    r.setEndAfter(w[pick.to]);
+    const box = h("div");
+    box.append(r.cloneContents());
+    box.querySelectorAll(".inline, .cross").forEach((x) => x.remove());
+    return box.textContent.replace(/\s+/g, " ").replace(/ ([,;:.!?])/g, "$1").trim();
+  }
+  function place(row) {
+    const f = mass().form, part = row.closest(".one-proper")?.querySelector("h2 .en")?.textContent;
+    const title = row.closest("article")?.querySelector("header .sub")?.textContent;
+    const own = part || row.closest(".filled");
+    return { verse: row.dataset.la, english: row.dataset.en, from: own ? `${f.en}, ${part || title}` : title, route: own ? `propers-${f.id}` : location.hash.slice(1) || "mass" };
+  }
+  function show() {
+    hush();
+    paint();
+    if (!sheet) {
+      sheet = h("aside", { class: "sheet", role: "dialog" });
+      document.body.append(sheet);
+    }
+    const close = button("Close", closeSheet, "quiet");
+    if (!pick) {
+      sheet.setAttribute("aria-label", "Make a card");
+      sheet.replaceChildren(
+        h("div", { class: "sheet-head" }, h("b", { class: "ask" }, "Make a card"), close),
+        h("p", {}, "Tap a Latin word. For a phrase, tap its first word and then its last.")
+      );
+      return;
+    }
+    const text = chosen(), many = pick.to > pick.from, count2 = inRow(pick.row).length, where2 = place(pick.row);
+    const whole = pick.from === 0 && pick.to === count2 - 1 && count2 > 1;
+    sheet.setAttribute("aria-label", `About ${text}`);
+    const mode = (label, on, fn) => button(label, () => {
+      fn();
+      show();
+    }, "tog", { "aria-pressed": String(on) });
+    const span = count2 > 1 && h(
+      "div",
+      { class: "seg", role: "group", "aria-label": "How much to choose" },
+      mode("Word", !many && !picking, () => {
+        const i = pick.start ?? pick.from;
+        pick = { ...pick, from: i, to: i, start: i };
+        picking = false;
+      }),
+      mode("Phrase", !whole && (many || picking), () => {
+        const i = pick.start ?? pick.from;
+        if (whole) pick = { ...pick, from: i, to: i, start: i };
+        picking = true;
+      }),
+      mode("Whole verse", whole, () => {
+        pick = { ...pick, start: pick.start ?? pick.from, from: 0, to: count2 - 1 };
+        picking = false;
+      })
     );
-    document.body.append(sheet);
+    sheet.replaceChildren(...[
+      h("div", { class: "sheet-head" }, la(text, "b", many ? "la long" : "la"), !many && h("span", { class: "say" }, respell(text)), close),
+      listen([["Listen", text], ["Slowly", text, 0.5], ...whole ? [] : [["Hear the verse", pick.row.dataset.la]]]),
+      span,
+      picking && !whole && h("p", { class: "gram hint" }, many ? "To change the phrase, tap a different last word." : "Now tap the last word of the phrase."),
+      ...many ? phrase(text, where2, whole) : word(text, where2)
+    ].filter(Boolean));
+    const words2 = inRow(pick.row), low = words2[pick.to].getBoundingClientRect().bottom, top = sheet.getBoundingClientRect().top;
+    if (low > top - 12) scrollBy({ top: low - top + 40 });
+  }
+  function saved2(key) {
+    return h(
+      "p",
+      { class: "added", role: "status" },
+      h("b", {}, "In your cards. "),
+      h("a", { href: "#cards" }, "Open cards"),
+      " ",
+      button("Remove", () => {
+        dequeue(key);
+        remove(key);
+        show();
+      }, "quiet")
+    );
+  }
+  var keep = (card) => {
+    enqueue(add(card));
+    picking = false;
+    show();
+  };
+  function word(text, where2) {
+    const hits = lookup(text);
+    if (!hits.length) return maker(text, where2, "");
+    return [
+      ...hits.map((v) => h(
+        "div",
+        { class: "hit" },
+        h("p", {}, plain(v.la) !== plain(text) && ["from ", la(v.la, "i"), " "], h("strong", {}, v.en), h("span", { class: "gram" }, v.gram)),
+        has(`v:${v.id}`) ? saved2(`v:${v.id}`) : button("Make a card", () => keep({ key: `v:${v.id}`, la: text, where: where2 }), "btn", { "aria-label": `Make a card of ${v.la}, ${v.en}` })
+      )),
+      h("a", { href: "#sounds" }, "Pronunciation guide")
+    ];
+  }
+  function phrase(text, where2, whole) {
+    const c = existing(text);
+    if (!c) return maker(text, where2, whole ? stripRubrics(where2.english || "") : "");
+    return [h("p", {}, h("strong", {}, c.en)), has(c.key) ? saved2(c.key) : button("Make a card", () => keep({ key: c.key, la: c.la, where: where2 }), "btn main")];
+  }
+  function maker(text, where2, start3) {
+    const key = keyFor(text);
+    if (has(key)) return [h("p", {}, h("strong", {}, find(key).en)), saved2(key)];
+    const box = h("textarea", { rows: 2, id: "meaning", placeholder: "Tap the English below, or type it" });
+    box.value = start3;
+    const warn = h("p", { class: "gram", role: "status" });
+    const make = button("Make a card", () => {
+      const en = box.value.trim();
+      if (!en) {
+        warn.textContent = "Add the meaning first.";
+        return;
+      }
+      keep({ key, la: text, en, where: where2 });
+    }, "btn main");
+    const english2 = stripRubrics(where2.english || "").replace(/✠/g, "").split(/\s+/).filter(Boolean);
+    let a = null, b = null;
+    const chips = english2.map((t, i) => h("button", { type: "button", class: "ew", onclick: () => {
+      if (a === null || b !== a) a = b = i;
+      else {
+        b = Math.max(a, i);
+        a = Math.min(a, i);
+      }
+      chips.forEach((c, k) => c.setAttribute("aria-pressed", String(k >= a && k <= b)));
+      box.value = english2.slice(a, b + 1).join(" ").replace(/^[“"(]+|[,;:”")]+$/g, "");
+      warn.textContent = "";
+    }, "aria-pressed": "false" }, t));
+    return [
+      h("label", { for: "meaning" }, "Meaning"),
+      box,
+      make,
+      warn,
+      !start3 && chips.length > 0 && h("div", { class: "pickable" }, h("p", { class: "gram" }, "In the verse’s English, tap the first and last words that match:"), h("div", { class: "ews" }, chips))
+    ];
   }
 
   // src/views/mass.js
@@ -1573,6 +2032,7 @@ textarea {
         set("rubrics", !s.rubrics);
         redraw();
       }),
+      button("Make a card", startCard, "tog make"),
       button("A−", () => {
         set("size", Math.max(0.85, +(s.size - 0.1).toFixed(2)));
         redraw();
@@ -1584,19 +2044,19 @@ textarea {
     );
   }
   function linesFor(p, f) {
-    const note = (en) => ({ kind: "rubric", en });
-    if (p.id === "gloria" && f.noGloria) return [note("The Glória is omitted in this Mass.")];
-    if (p.id === "credo" && f.noCredo) return [note("The Creed is omitted in this Mass.")];
+    const note2 = (en) => ({ kind: "rubric", en });
+    if (p.id === "gloria" && f.noGloria) return [note2("The Glória is omitted in this Mass.")];
+    if (p.id === "credo" && f.noCredo) return [note2("The Creed is omitted in this Mass.")];
     if (p.id === "gospel") return [...p.lines.slice(0, p.lines.findIndex((l) => l.la?.startsWith("Sequéntia"))), p.lines.find((l) => l.slot === "gospel")];
     if (p.id === "epistle") return p.lines.filter((l) => l.kind === "proper");
     if (p.id === "canon") return p.lines.map((l) => {
       const slot = l.la?.startsWith("Communicántes") ? "communicantes" : l.la?.startsWith("Hanc ígitur") ? "hancigitur" : l.la?.startsWith("Qui prídie") ? "quipridie" : null;
       const own = slot && proper(slot, f);
-      return own ? [note(`Proper to this Mass: ${f.en}.`), { ...l, ...own[0], who: l.who }] : l;
+      return own ? [note2(`Proper to this Mass: ${f.en}.`), { ...l, ...own[0], who: l.who }] : l;
     }).flat();
-    if (p.id === "foot" && (f.requiem || f.noJudica)) return [note(f.requiem ? "In Masses for the Dead the psalm Júdica me is omitted: the priest goes from “Introíbo” to “Adjutórium nostrum.”" : "From Passion Sunday to Holy Thursday the psalm Júdica me is omitted: the priest goes from “Introíbo” to “Adjutórium nostrum.”"), ...p.lines];
-    if (p.id === "communion" && f.requiem) return [note("In Masses for the Dead the Agnus Dei ends “dona eis réquiem,” said twice, and then “dona eis réquiem sempitérnam.” The kiss of peace and its prayer are omitted."), ...p.lines];
-    if (p.id === "dismissal" && f.requiem) return [note("In Masses for the Dead the priest says “Requiéscant in pace,” we answer “Amen,” and there is no blessing."), ...p.lines];
+    if (p.id === "foot" && (f.requiem || f.noJudica)) return [note2(f.requiem ? "In Masses for the Dead the psalm Júdica me is omitted: the priest goes from “Introíbo” to “Adjutórium nostrum.”" : "From Passion Sunday to Holy Thursday the psalm Júdica me is omitted: the priest goes from “Introíbo” to “Adjutórium nostrum.”"), ...p.lines];
+    if (p.id === "communion" && f.requiem) return [note2("In Masses for the Dead the Agnus Dei ends “dona eis réquiem,” said twice, and then “dona eis réquiem sempitérnam.” The kiss of peace and its prayer are omitted."), ...p.lines];
+    if (p.id === "dismissal" && f.requiem) return [note2("In Masses for the Dead the priest says “Requiéscant in pace,” we answer “Amen,” and there is no blessing."), ...p.lines];
     return p.lines;
   }
   function mass2(id, redraw) {
@@ -1674,105 +2134,11 @@ textarea {
     );
   }
 
-  // src/views/cards.js
-  var NEW_PER_DAY = 10;
-  var DECKS = [["all", "Everything"], ["phrases", "Responses and phrases"], ["words", "Words"]];
-  var queue = null;
-  var shown = false;
-  var done = 0;
-  var extra = 0;
-  var extraDay = 0;
-  var deck = () => db.cards.filter((c) => state.settings.deck === "all" || c.deck === state.settings.deck);
-  function counts() {
-    const today = dayNumber(), cards2 = deck();
-    if (extraDay !== today) {
-      extra = 0;
-      extraDay = today;
-    }
-    const due = cards2.filter((c) => isDue(state.cards[c.key], today));
-    const fresh = cards2.filter((c) => !state.cards[c.key]);
-    const allowed = Math.max(0, NEW_PER_DAY + extra - (state.fresh[today] || 0));
-    return { due, fresh: fresh.slice(0, allowed), left: fresh.length };
-  }
-  function cards(redraw) {
-    if (queue && queue.length) return study(redraw);
-    const { due, fresh, left } = counts();
-    const start2 = () => {
-      queue = [...shuffle(due), ...fresh];
-      done = 0;
-      shown = false;
-      redraw();
-    };
-    const choose2 = (name, opts) => h("div", { class: "seg", role: "group" }, opts.map(([v, t]) => button(t, () => {
-      set(name, v);
-      redraw();
-    }, "tog", { "aria-pressed": String(state.settings[name] === v) })));
-    const n = due.length + fresh.length;
-    const finished = queue && done > 0;
-    return h(
-      "article",
-      {},
-      h("header", {}, la("Memoria", "h1"), h("p", { class: "sub" }, finished ? `Done. You answered ${done} ${done === 1 ? "card" : "cards"}.` : "Cards drawn from the Mass, shown again just before you forget them")),
-      h("div", { class: "today" }, h("p", {}, h("b", {}, due.length), " to review"), h("p", {}, h("b", {}, fresh.length), " new")),
-      n ? button("Start", start2, "btn main") : h("p", {}, left ? "Nothing more is due today." : "You have started every card in this deck. Come back when reviews are due."),
-      !n && left > 0 && button("Learn 10 more now", () => {
-        extra += Math.max(0, (state.fresh[dayNumber()] || 0) - NEW_PER_DAY - extra) + 10;
-        redraw();
-      }, "btn"),
-      h("h2", {}, "Deck"),
-      choose2("deck", DECKS),
-      h("h2", {}, "Show first"),
-      choose2("dir", [["la", "Latin"], ["en", "English"]])
-    );
-  }
-  function study(redraw) {
-    const c = queue[0], s = state.cards[c.key], latinFirst = state.settings.dir === "la";
-    const answer = (g) => {
-      const today = dayNumber();
-      if (!s) state.fresh[today] = (state.fresh[today] || 0) + 1;
-      state.cards[c.key] = review(s, g, today);
-      queue.shift();
-      if (g === "again") queue.splice(Math.min(4, queue.length), 0, c);
-      else done++;
-      shown = false;
-      save();
-      countAnswer();
-      redraw();
-      document.querySelector(".card button, .btn.main")?.focus({ preventScroll: true });
-    };
-    const L = [la(c.la, "p", "la big"), h("p", { class: "say" }, respell(c.la)), listen([["Listen", c.la], ["Slowly", c.la, 0.5]], "mid")], E = h("p", { class: "en big" }, c.en);
-    const grades = [["again", "Again"], ["hard", "Hard"], ["good", "Good"], ["easy", "Easy"]];
-    return h(
-      "article",
-      { class: "study" },
-      h("div", { class: "bar-top" }, h("span", {}, `${queue.length} left`), button("Stop", () => {
-        queue = null;
-        redraw();
-      }, "quiet")),
-      h(
-        "section",
-        { class: "card", "aria-live": "polite" },
-        latinFirst ? L : E,
-        shown ? [
-          h("hr"),
-          latinFirst ? E : L,
-          c.gram && h("p", { class: "gram" }, c.gram),
-          c.example && h("blockquote", {}, la(c.example.la, "p"), h("p", { class: "en" }, c.example.en)),
-          c.route && h("a", { href: `#${c.route}`, class: "from" }, `Found in: ${c.from}`)
-        ] : null
-      ),
-      shown ? h("div", { class: "grades" }, grades.map(([g, t]) => button([t, h("small", {}, interval(review(s, g).i))], () => answer(g), `btn g-${g}`))) : button("Show answer", () => {
-        shown = true;
-        redraw();
-        document.querySelector(".g-good")?.focus({ preventScroll: true });
-      }, "btn main")
-    );
-  }
-
   // src/views/quiz.js
   var MODES = {
     la2en: ["Latin to English", "See the Latin, choose the meaning"],
     en2la: ["English to Latin", "See the meaning, choose the Latin"],
+    mine: ["My cards", "The cards you made, once you have learned them"],
     blank: ["Complete the response", "Supply the missing word of a response at Mass"]
   };
   var LENGTH = 10;
@@ -1788,8 +2154,8 @@ textarea {
   function build(mode) {
     if (mode === "blank") return shuffle(db.exchanges).slice(0, LENGTH).map(({ cue, line, from }) => {
       const text = stripRubrics(line.la);
-      const words = [...text.matchAll(new RegExp("\\p{L}+", "gu"))].filter((m2) => m2[0].length > 2);
-      const m = shuffle(words)[0], used = new Set(wordsOf(text));
+      const words2 = [...text.matchAll(new RegExp("\\p{L}+", "gu"))].filter((m2) => m2[0].length > 2);
+      const m = shuffle(words2)[0], used = new Set(wordsOf(text));
       const others = [...new Set(db.exchanges.flatMap((e) => stripRubrics(e.line.la).match(new RegExp("\\p{L}+", "gu"))).map((w) => w.toLowerCase()))].filter((w) => w.length > 2 && !used.has(plain(w)) && Math.abs(w.length - m[0].length) < 5);
       return {
         cue: stripRubrics(cue.la),
@@ -1804,18 +2170,26 @@ textarea {
         latinOptions: true
       };
     });
-    const [q, a] = mode === "la2en" ? ["la", "en"] : ["en", "la"];
-    const kind = (c) => c.deck === "phrases" ? "p" : /, [mfn]\./.test(c.gram) ? "n" : /^-|^omni|^omnipo/.test(c.gram) ? "a" : "v";
-    return shuffle(db.cards).slice(0, LENGTH).map((c) => ({
-      ask: c[q],
-      askLatin: q === "la",
-      right: c[a],
-      full: c.la,
-      en: c.en,
-      from: c.from,
-      options: choices(c[a], db.cards.filter((x) => kind(x) === kind(c) && x[q] !== c[q] && x.en !== c.en).map((x) => x[a])),
-      latinOptions: a === "la"
-    }));
+    const deck2 = mode === "mine" ? myCards().filter(learned) : quizCards();
+    return shuffle(deck2).slice(0, LENGTH).map((c) => {
+      const latinFirst = mode === "mine" ? Math.random() < 0.5 : mode === "la2en";
+      const [q, a] = latinFirst ? ["la", "en"] : ["en", "la"];
+      const right = c.own && c.deck === "phrases" ? bare(c[a]) : c[a];
+      return { ask: c[q], askLatin: latinFirst, right, full: c.la, en: c.en, from: c.from, options: choices(right, rivals(c, q, a)), latinOptions: a === "la" };
+    });
+  }
+  var kind = (c) => c.deck === "phrases" ? "p" : !c.gram ? "" : /, [mfn]\./.test(c.gram) ? "n" : /^-|^omni|^omnipo/.test(c.gram) ? "a" : "v";
+  var bare = (s) => s.replace(/[\s.,;:!?]+$/, "");
+  function rivals(c, q, a) {
+    const norm = (s) => wordsOf(s).join(" ");
+    const other = (x) => x[a] && x[q] !== c[q] && x.en !== c.en;
+    const pool = quizCards().filter((x) => other(x) && (kind(x) === kind(c) || kind(c) === "" && x.deck === "words"));
+    if (!c.own || kind(c) !== "p") return pool.map((x) => x[a]);
+    const me = norm(c.la), near = (x) => x[a].length > c[a].length * 0.5 && x[a].length < c[a].length * 1.8 && !norm(x.la).includes(me) && !me.includes(norm(x.la));
+    const lines = db.verses.map((v) => ({ la: stripRubrics(v.la), en: stripRubrics(v.en) })).filter(other);
+    const alike = [...pool, ...lines].filter(near);
+    const near3 = [...new Set(alike.map((x) => bare(x[a])))].filter((x) => x !== bare(c[a]));
+    return near3.length >= 3 ? near3 : pool.map((x) => bare(x[a]));
   }
   function quiz(redraw) {
     if (run && run.at < run.items.length) return question(redraw);
@@ -1823,18 +2197,22 @@ textarea {
       run = { mode, items: build(mode), at: 0, right: 0, picked: null, missed: [] };
       redraw();
     };
-    const last2 = run;
+    const last = run;
     return h(
       "article",
       {},
-      h("header", {}, la("Probátio", "h1"), h("p", { class: "sub" }, last2 ? `${last2.right} of ${last2.items.length} right` : "Ten questions at a time")),
-      last2 && last2.missed.length > 0 && h("section", {}, h("h2", {}, "To look at again"), h("ul", { class: "missed" }, last2.missed.map((m) => h("li", {}, la(m.full, "p"), h("p", { class: "en" }, m.en))))),
-      h("div", { class: "modes" }, Object.entries(MODES).map(([k, [t, d]]) => h("button", { type: "button", class: "mode", onclick: () => go(k) }, h("b", {}, t), h("span", {}, d))))
+      h("header", {}, la("Probátio", "h1"), h("p", { class: "sub" }, last ? `${last.right} of ${last.items.length} right` : "Ten questions at a time")),
+      last && last.missed.length > 0 && h("section", {}, h("h2", {}, "To look at again"), h("ul", { class: "missed" }, last.missed.map((m) => h("li", {}, la(m.full, "p"), h("p", { class: "en" }, m.en))))),
+      h("div", { class: "modes" }, Object.entries(MODES).map(([k, [t, d]]) => {
+        const made = k === "mine" && myCards(), ready = made && made.filter(learned).length;
+        const text = !made ? d : !made.length ? "Make cards in the Mass or the prayers; they join the quiz once learned" : !ready ? `None learned yet, of ${made.length}. A card is learned when you remember it on two separate days` : `${ready} learned, of ${made.length} you made`;
+        return h("button", { type: "button", class: "mode", disabled: made && !ready, onclick: () => go(k) }, h("b", {}, t), h("span", {}, text));
+      }))
     );
   }
   function question(redraw) {
     const q = run.items[run.at], done2 = run.picked != null;
-    const pick = (o) => {
+    const pick2 = (o) => {
       if (run.picked != null) return;
       run.picked = o;
       const t = state.quiz[run.mode] ||= { right: 0, total: 0 };
@@ -1862,7 +2240,7 @@ textarea {
         lang: q.latinOptions ? "la" : null,
         disabled: done2,
         class: `opt ${q.latinOptions ? "la" : ""} ${done2 && o === q.right ? "yes" : done2 && o === run.picked ? "no" : ""}`,
-        onclick: () => pick(o)
+        onclick: () => pick2(o)
       }, o, done2 && o === q.right && h("small", {}, "right"), done2 && o === run.picked && o !== q.right && h("small", {}, "your answer")))),
       h("div", { class: "result", "aria-live": "polite" }, done2 && [
         h("p", {}, run.picked === q.right ? "Right." : "Not this one.", q.cue && ` ${q.en}`),
@@ -1876,9 +2254,299 @@ textarea {
     );
   }
 
+  // src/merge.js
+  var KEYED = ["cards", "byHeart", "mine"];
+  var COUNTS = ["fresh", "days"];
+  var sorted = (x) => x && typeof x === "object" && !Array.isArray(x) ? Object.fromEntries(Object.keys(x).sort().map((k) => [k, sorted(x[k])])) : x;
+  var same = (a, b) => JSON.stringify(sorted(a)) === JSON.stringify(sorted(b));
+  var shared = (s) => JSON.parse(JSON.stringify(Object.fromEntries([...KEYED, ...COUNTS, "quiz"].map((k) => [k, s?.[k] || {}]))));
+  var reviewed = (c) => c.d - c.i;
+  function laterCard(a, b) {
+    if (!a || !b) return a || b;
+    return reviewed(a) !== reviewed(b) ? reviewed(a) > reviewed(b) ? a : b : a.n !== b.n ? a.n > b.n ? a : b : a.i <= b.i ? a : b;
+  }
+  var count = (local, base, remote) => base === null ? Math.max(local || 0, remote || 0) : Math.max(0, (remote || 0) + (local || 0) - (base || 0));
+  function merge2(local, base, remote) {
+    const out = {};
+    for (const part of KEYED) {
+      const l = local[part], r = remote[part], b = base?.[part] || {};
+      out[part] = {};
+      for (const k of /* @__PURE__ */ new Set([...Object.keys(r), ...Object.keys(l)])) {
+        const v = same(l[k], b[k]) ? r[k] : same(r[k], b[k]) ? l[k] : part === "cards" ? laterCard(l[k], r[k]) : l[k] ?? r[k];
+        if (v !== void 0) out[part][k] = v;
+      }
+    }
+    for (const part of COUNTS) {
+      out[part] = {};
+      for (const k of /* @__PURE__ */ new Set([...Object.keys(remote[part]), ...Object.keys(local[part])])) {
+        const n = count(local[part][k], base && (base[part][k] || 0), remote[part][k]);
+        if (n) out[part][k] = n;
+      }
+    }
+    out.quiz = {};
+    for (const k of /* @__PURE__ */ new Set([...Object.keys(remote.quiz), ...Object.keys(local.quiz)])) {
+      const f = (x) => count(local.quiz[k]?.[x], base && (base.quiz[k]?.[x] || 0), remote.quiz[k]?.[x]);
+      if (f("total")) out.quiz[k] = { right: f("right"), total: f("total") };
+    }
+    return out;
+  }
+
+  // src/sync.js
+  var PROJECT = "introibo-5f1e5";
+  var API_KEY = "AIzaSyAWMAgyMavmWLJ92s9Dg-Pxpo0lhtoYPD8";
+  var KEY2 = "introibo:sync";
+  var DB = `projects/${PROJECT}/databases/(default)/documents`;
+  var API = "https://firestore.googleapis.com/v1/";
+  var available = () => window.top === window.self && /^https?:$/.test(location.protocol) && !window.__INTROIBO_DATA__;
+  var read2 = () => {
+    try {
+      return JSON.parse(localStorage.getItem(KEY2)) || {};
+    } catch {
+      return {};
+    }
+  };
+  var write = (x) => localStorage.setItem(KEY2, JSON.stringify(x));
+  var patch = (x) => write({ ...read2(), ...x });
+  var token = null;
+  var busy = null;
+  var timer = null;
+  var changed = () => {
+  };
+  var status = "";
+  var account = () => {
+    const r = read2();
+    return r.refresh ? { email: r.email, last: r.last } : null;
+  };
+  var waiting = () => {
+    const r = read2();
+    return !!r.uid && !same(shared(state), r.base || shared({}));
+  };
+  var Problem = class extends Error {
+  };
+  var Offline = class extends Error {
+  };
+  async function call(url, options) {
+    let res;
+    try {
+      res = await fetch(url, { ...options, cache: "no-store", signal: AbortSignal.timeout?.(2e4) });
+    } catch {
+      throw new Offline();
+    }
+    const body = await res.json().catch(() => ({}));
+    if (res.status >= 500 || res.status === 429) throw new Offline();
+    return { ok: res.ok, code: res.status, body, error: body.error?.status || "", message: String(body.error?.message || "") };
+  }
+  async function signIn(email, password) {
+    const r = await call(
+      `https://identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key=${API_KEY}`,
+      { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email, password, returnSecureToken: true }) }
+    ).catch(() => {
+      throw new Problem("There is no connection. Try again when you are online.");
+    });
+    if (!r.ok) throw new Problem(/^(OPERATION_NOT_ALLOWED|PASSWORD_LOGIN_DISABLED|CONFIGURATION_NOT_FOUND)/.test(r.message) ? "Email and password sign-in is not turned on in Firebase yet." : /^TOO_MANY/.test(r.message) ? "Too many tries. Wait a few minutes, then try again." : /^USER_DISABLED/.test(r.message) ? "This account is turned off in Firebase." : /CREDENTIALS|EMAIL|PASSWORD/.test(r.message) ? "That email or password is not right." : `Firebase refused the sign-in (${r.message || r.code}).`);
+    const was = read2(), { localId: uid, refreshToken: refresh2 } = r.body;
+    let keep2 = {};
+    if (was.uid === uid) keep2 = { base: was.base, pending: was.pending, last: was.last };
+    else if (was.uid) {
+      if (waiting()) throw new Problem(`This device still holds progress of ${was.email} that is not online yet. Sign in as ${was.email} first.`);
+      replace(shared({}));
+    }
+    token = { id: r.body.idToken, uid, until: Date.now() + (r.body.expiresIn - 120) * 1e3 };
+    write({ uid, email: r.body.email || email, refresh: refresh2, ...keep2 });
+    return sync();
+  }
+  async function signOut() {
+    clearTimeout(timer);
+    if (busy) await busy;
+    if (waiting()) await sync();
+    forget();
+    status = "";
+  }
+  function forget() {
+    token = null;
+    const { uid, email, base, pending } = read2();
+    write({ uid, email, base, pending });
+  }
+  async function idToken() {
+    const { refresh: refresh2, uid } = read2();
+    if (token && token.uid === uid && token.until > Date.now()) return token.id;
+    const r = await call(`https://securetoken.googleapis.com/v1/token?key=${API_KEY}`, { method: "POST", body: new URLSearchParams({ grant_type: "refresh_token", refresh_token: refresh2 }) });
+    if (!r.ok) {
+      if (r.code === 400) forget();
+      throw new Problem(r.code === 400 ? "Your sign-in has ended. Sign in again to keep syncing." : `Firebase refused the sign-in (${r.message || r.code}).`);
+    }
+    if (read2().refresh === refresh2) patch({ refresh: r.body.refresh_token });
+    token = { id: r.body.id_token, uid, until: Date.now() + (r.body.expires_in - 120) * 1e3 };
+    return token.id;
+  }
+  var refused = (r) => new Problem(r.code === 403 ? "The database refused. Check that the rules were published in Firebase." : /database/i.test(r.message) && r.code === 404 ? "The Firestore database has not been created yet." : `The database answered with a problem (${r.error || r.code}).`);
+  var docName = (uid) => `${DB}/learners/${uid}/data/progress`;
+  var commit = (id, writes) => call(`${API}${DB}:commit`, { method: "POST", headers: { Authorization: `Bearer ${id}`, "Content-Type": "application/json" }, body: JSON.stringify({ writes }) });
+  async function round() {
+    const id = await idToken(), uid = read2().uid;
+    const got = await call(API + docName(uid), { headers: { Authorization: `Bearer ${id}` } });
+    const none = got.code === 404 && !/database/i.test(got.message.replace(/"[^"]*"/g, ""));
+    if (!got.ok && !none) throw refused(got);
+    reload();
+    const rec = read2();
+    if (rec.uid !== uid || !rec.refresh) return true;
+    if (none && rec.base) {
+      write({});
+      token = null;
+      throw new Problem("The online copy was deleted. Your progress is still on this device. Sign in to start a new online copy.");
+    }
+    const remote = none ? shared({}) : shared(JSON.parse(got.body.fields.json.stringValue));
+    const arrived = rec.pending && !none && got.body.fields.save?.stringValue === rec.pending.id;
+    const local = shared(state), next = merge2(local, arrived ? rec.pending.data : rec.base || null, remote);
+    if (!same(next, local)) {
+      replace(next);
+      changed();
+    }
+    const save2 = crypto.randomUUID?.() || String(Math.random());
+    const clean2 = !none && same(next, remote);
+    patch({ base: none ? null : remote, pending: clean2 ? null : { id: save2, data: next }, ...clean2 && { last: Date.now() } });
+    if (clean2) return true;
+    const put = await commit(id, [{
+      update: { name: docName(uid), fields: { json: { stringValue: JSON.stringify(next) }, save: { stringValue: save2 }, at: { timestampValue: (/* @__PURE__ */ new Date()).toISOString() } } },
+      currentDocument: none ? { exists: false } : { updateTime: got.body.updateTime }
+    }]);
+    if (put.ok) {
+      if (read2().uid === uid) patch({ base: next, pending: null, last: Date.now() });
+      return true;
+    }
+    if (put.error === "FAILED_PRECONDITION" || put.error === "ALREADY_EXISTS" || put.error === "ABORTED") return false;
+    throw refused(put);
+  }
+  function sync() {
+    if (!account()) return Promise.resolve();
+    return busy ||= (async () => {
+      status = "syncing";
+      changed(true);
+      try {
+        for (let i = 0; i < 4; i++) if (await round()) {
+          status = "";
+          return;
+        }
+        status = "offline";
+      } catch (e) {
+        if (!(e instanceof Problem || e instanceof Offline)) console.error(e);
+        status = e instanceof Problem ? e.message : e instanceof Offline ? "offline" : "Syncing did not work. Your progress is still on this device.";
+      } finally {
+        busy = null;
+        changed(true);
+      }
+    })();
+  }
+  async function deleteOnline() {
+    if (busy) await busy;
+    try {
+      const id = await idToken(), r = await commit(id, [{ delete: docName(read2().uid) }]);
+      if (!r.ok) throw refused(r);
+      token = null;
+      write({});
+      status = "";
+    } catch (e) {
+      throw e instanceof Problem ? e : new Problem("There is no connection. Try again when you are online.");
+    }
+  }
+  function start(onChange) {
+    if (!available()) return;
+    changed = onChange;
+    onSave(() => {
+      if (account()) {
+        clearTimeout(timer);
+        timer = setTimeout(sync, 4e3);
+      }
+    });
+    addEventListener("online", sync);
+    addEventListener("storage", (e) => {
+      if (e.key === KEY) {
+        reload();
+        changed();
+      }
+    });
+    document.addEventListener("visibilitychange", () => {
+      if (document.visibilityState === "visible") {
+        reload();
+        sync();
+      } else if (waiting()) {
+        clearTimeout(timer);
+        sync();
+      }
+    });
+    sync();
+  }
+
   // src/views/progress.js
   var asking = false;
   var message = "";
+  var note = "";
+  var deleting = false;
+  var working = false;
+  function syncing(redraw) {
+    if (!available()) return [h("h2", {}, "Use it on several devices"), h("p", {}, "This copy cannot sync. The copy at ", h("a", { href: "https://gmdefranceschi.github.io/Introibo/#progress", target: "_blank", rel: "noopener" }, "gmdefranceschi.github.io/Introibo"), " can. To move your progress there, copy a backup here and restore it there.")];
+    const me = account(), run2 = async (fn) => {
+      working = true;
+      note = "";
+      redraw();
+      try {
+        await fn();
+      } catch (e) {
+        note = e.message;
+      }
+      working = false;
+      redraw();
+    };
+    if (!me) {
+      const email = h("input", { type: "email", id: "sync-email", autocomplete: "username", required: true, autocapitalize: "off", spellcheck: "false" });
+      const pass = h("input", { type: "password", id: "sync-pass", autocomplete: "current-password", required: true });
+      return [
+        h("h2", {}, "Sync between devices"),
+        h("p", {}, "Sign in on each device to share your cards, reviews and quiz results. Without signing in, everything stays on this device."),
+        h(
+          "form",
+          { class: "signin", onsubmit: (e) => {
+            e.preventDefault();
+            const p = pass.value;
+            pass.blur();
+            run2(() => signIn(email.value.trim(), p));
+          } },
+          h("label", { for: "sync-email" }, "Email"),
+          email,
+          h("label", { for: "sync-pass" }, "Password"),
+          pass,
+          h("button", { type: "submit", class: "btn main", disabled: working }, working ? "Signing in…" : "Sign in")
+        ),
+        (note || status) && h("p", { class: "note", role: "status" }, note || status)
+      ];
+    }
+    const when = me.last ? new Date(me.last).toLocaleString(void 0, { dateStyle: "medium", timeStyle: "short" }) : "";
+    const text = status === "syncing" ? "Syncing…" : status === "offline" ? "No connection. Your progress is saved here and will sync when you are online." : status || (waiting() ? "Some progress is waiting to sync." : `Up to date${when && `, ${when}`}.`);
+    return [
+      h("h2", {}, "Sync between devices"),
+      h("p", {}, "Signed in as ", h("b", {}, me.email), "."),
+      h("p", { class: "note", role: "status" }, note || text),
+      h(
+        "div",
+        { class: "btns" },
+        button("Sync now", () => {
+          note = "";
+          sync();
+        }),
+        button("Sign out", () => run2(signOut)),
+        deleting ? [button("Yes, delete the online copy", () => {
+          deleting = false;
+          run2(deleteOnline);
+        }, "btn danger"), button("Keep it", () => {
+          deleting = false;
+          redraw();
+        })] : button("Delete online copy", () => {
+          deleting = true;
+          redraw();
+        })
+      )
+    ];
+  }
   function progress(redraw) {
     const s = state, today = dayNumber();
     const row = (name, known, learning, total, text = `${known} known, ${learning} learning, ${total} in all`) => h(
@@ -1891,6 +2559,8 @@ textarea {
       const c = db.cards.filter((x) => x.deck === d), seen = c.filter((x) => s.cards[x.key]), k = seen.filter((x) => isKnown(s.cards[x.key])).length;
       return row(t, k, seen.length - k, c.length);
     });
+    const made = myCards(), mineSeen = made.filter((x) => s.cards[x.key]), mineKnown = mineSeen.filter((x) => isKnown(s.cards[x.key])).length;
+    if (made.length) decks.push(row("Cards you made", mineKnown, mineSeen.length - mineKnown, made.length));
     const hearts = db.prayers.items.filter((p) => s.byHeart[p.id]);
     const week = [...Array(14)].map((_, i) => today - 13 + i), max = Math.max(1, ...week.map((d) => s.days[d] || 0));
     const box = h("textarea", { id: "backup", rows: 3, placeholder: "Paste a backup here to restore it", "aria-label": "Backup text" });
@@ -1911,8 +2581,9 @@ textarea {
         const q = s.quiz[k];
         return h("li", {}, t, h("span", {}, q ? `${q.right} of ${q.total} right` : "not tried yet"));
       })),
+      syncing(redraw),
       h("h2", {}, "Keep your progress"),
-      h("p", {}, canSave() ? "Progress is saved in this browser only. Copy a backup to move it to another device." : "This browser is not letting the app save. Your progress will be lost when you close it, so copy a backup first."),
+      h("p", {}, canSave() ? account() ? "Progress is saved on this device and synced to your others. A backup is still a good idea now and then." : "Progress is saved in this browser only. Copy a backup to move it to another device." : "This browser is not letting the app save. Your progress will be lost when you close it, so copy a backup first."),
       box,
       h(
         "div",
@@ -1935,7 +2606,7 @@ textarea {
             say("That text is not a complete backup. Paste all of it and try again.");
           }
         }),
-        asking ? [button("Yes, erase my progress", () => {
+        asking ? [button(`Yes, erase my progress${account() ? " on all my devices" : ""} (your own cards stay)`, () => {
           reset();
           asking = false;
           say("Progress erased.");
@@ -1960,11 +2631,11 @@ textarea {
       redraw();
       scrollTo(0, 0);
     };
-    const same = m.date ? massesOn(m.date) : [];
+    const same2 = m.date ? massesOn(m.date) : [];
     const groups = [...new Set(db.propers.forms.map((x) => x.group))];
-    const pick = h(
+    const pick2 = h(
       "select",
-      { id: "which-mass", onchange: (e) => go({ id: e.target.value, date: same.some((x) => x.id === e.target.value) ? m.date : null }) },
+      { id: "which-mass", onchange: (e) => go({ id: e.target.value, date: same2.some((x) => x.id === e.target.value) ? m.date : null }) },
       groups.map((g) => h("optgroup", { label: g }, db.propers.forms.filter((x) => x.group === g).map((x) => h("option", { value: x.id, selected: x === f }, x.en + (x.with ? `, with ${x.with.join(" and ")}` : "")))))
     );
     const slots = f.parts.map(([s]) => s);
@@ -1973,8 +2644,8 @@ textarea {
       {},
       h("div", { class: "days-nav" }, prev ? button("Earlier", () => go(prev), "quiet") : h("span"), h("span", {}, m.date ? longDate(m.date) : "Chosen from the list"), next ? button("Later", () => go(next), "quiet") : h("span")),
       h("header", {}, la(f.title, "h1"), h("p", { class: "sub" }, f.en, f.with && `, with ${f.with.join(" and ")}`)),
-      same.length > 1 && h("div", { class: "seg", role: "group", "aria-label": "Masses of this day" }, same.map((x) => button(x.en, () => go({ id: x.id, date: m.date }), "tog", { "aria-pressed": String(x === f) }))),
-      h("label", { class: "which" }, "Another Mass", pick),
+      same2.length > 1 && h("div", { class: "seg", role: "group", "aria-label": "Masses of this day" }, same2.map((x) => button(x.en, () => go({ id: x.id, date: m.date }), "tog", { "aria-pressed": String(x === f) }))),
+      h("label", { class: "which" }, "Another Mass", pick2),
       m.chosen && button("Back to the next Mass on the calendar", () => {
         follow();
         redraw();
@@ -2017,18 +2688,24 @@ textarea {
       h("p", { class: "gram" }, "In the respellings, capitals mark the stressed syllable, and “aw” stands for a pure open o. ", g.source, " Customs differ a little from place to place: follow your own schola.")
     );
   }
-  function accent(word) {
-    const key = word.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  function accent(word2) {
+    const key = word2.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
     for (const v of db.verses) if (v.set.has(key)) {
       for (const m of v.la.matchAll(new RegExp("\\p{L}+", "gu"))) if (m[0].normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase() === key) return m[0];
     }
-    return word;
+    return word2;
   }
 
   // src/app.js
   var ROUTES = [
     [/^mass(?:-(.+))?$/, "mass", (m, r) => mass2(m[1], r)],
     [/^propers$/, "mass", (m, r) => propers(r)],
+    [/^propers-(.+)$/, "mass", (m, r) => {
+      choose(m[1], null);
+      history.replaceState(null, "", "#propers");
+      return propers(r);
+    }],
+    // from a card
     [/^prayers$/, "prayers", () => prayers()],
     [/^prayer-(.+)$/, "prayers", (m, r) => prayer(m[1], r)],
     [/^cards$/, "cards", (m, r) => cards(r)],
@@ -2047,7 +2724,7 @@ textarea {
     for (const a of document.querySelectorAll(".ribbons a")) if (a.dataset.tab === hit.tab) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   }
-  async function start() {
+  async function start2() {
     try {
       await load();
     } catch (err) {
@@ -2061,10 +2738,14 @@ textarea {
       draw();
       scrollTo(0, 0);
     });
+    start((statusOnly) => {
+      const typing = /^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName), page = location.hash.slice(1);
+      if (!typing && (page === "progress" || !statusOnly && /^(cards|prayers)$/.test(page))) draw();
+    });
     if ("serviceWorker" in navigator && window.top === window.self && !window.__INTROIBO_DATA__ && (location.protocol === "https:" || location.hostname === "localhost"))
       navigator.serviceWorker.register("sw.js").catch(console.error);
   }
-  start();
+  start2();
 })();
 </script>
 </body>

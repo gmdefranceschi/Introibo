@@ -60,6 +60,25 @@ Stelten if you rely on it for study.
 
 Fonts: Gentium Book Plus and Alegreya Sans, SIL Open Font License (see `fonts/`).
 
+## Sync between devices
+
+`src/sync.js` shares progress between one learner's devices through Firebase, with plain HTTPS calls and no library. It is optional, and the app works offline without it. Each learner has one document, `learners/{uid}/data/progress`. `src/merge.js` merges three ways against the last copy both sides agreed on: a card takes its latest review, counts add up, and removals carry over. Settings stay on each device. Accounts are made in the Firebase console (Authentication, Users), not in the app. The web API key is not a secret; these Firestore rules protect the data:
+
+```
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /learners/{uid}/{document=**} {
+      allow read, write: if request.auth != null && request.auth.uid == uid;
+    }
+  }
+}
+```
+
+## Cards the learner makes
+
+`src/mycards.js` keeps them in the saved state under `mine`, so they are part of a backup and stay when progress is erased. "Make a card" (or tapping or highlighting words) opens the sheet in `src/reader.js`. A word in the glossary or a phrase already in the app uses the app's card; for anything else the learner gives the meaning. Their own cards join the quiz once `LEARNED` (remembered on two separate days, or once with "Easy").
+
 ## Propers of the Mass
 
 - `data/propers.json` holds the Masses (`forms`) and their texts (`texts`). Each form lists its parts as `[slot, text key]`, so a text shared by several Masses is stored once.

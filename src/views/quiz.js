@@ -2,10 +2,12 @@ import { h, button, la, shuffle } from "../dom.js";
 import { db, stripRubrics, wordsOf } from "../data.js";
 import { state, save, countAnswer } from "../store.js";
 import { plain } from "../phonetics.js";
+import { quizCards, myCards, learned } from "../mycards.js";
 
 export const MODES = {
   la2en: ["Latin to English", "See the Latin, choose the meaning"],
   en2la: ["English to Latin", "See the meaning, choose the Latin"],
+  mine: ["My cards", "The cards you made, once you have learned them"],
   blank: ["Complete the response", "Supply the missing word of a response at Mass"],
 };
 const LENGTH = 10;
@@ -26,11 +28,27 @@ export function build(mode) {
     return { cue: stripRubrics(cue.la), before: text.slice(0, m.index), after: text.slice(m.index + m[0].length), full: text, en: line.en, from,
       right: m[0].toLowerCase(), shown: m[0], options: choices(m[0].toLowerCase(), others), latinOptions: true };
   });
-  const [q, a] = mode === "la2en" ? ["la", "en"] : ["en", "la"];
-  // Compare like with like: phrases with phrases, and words with words of the same kind.
-  const kind = (c) => c.deck === "phrases" ? "p" : /, [mfn]\./.test(c.gram) ? "n" : /^-|^omni|^omnipo/.test(c.gram) ? "a" : "v";
-  return shuffle(db.cards).slice(0, LENGTH).map((c) => ({ ask: c[q], askLatin: q === "la", right: c[a], full: c.la, en: c.en, from: c.from,
-    options: choices(c[a], db.cards.filter((x) => kind(x) === kind(c) && x[q] !== c[q] && x.en !== c.en).map((x) => x[a])), latinOptions: a === "la" }));
+  const deck = mode === "mine" ? myCards().filter(learned) : quizCards();
+  return shuffle(deck).slice(0, LENGTH).map((c) => {
+    const latinFirst = mode === "mine" ? Math.random() < 0.5 : mode === "la2en";
+    const [q, a] = latinFirst ? ["la", "en"] : ["en", "la"];
+    const right = c.own && c.deck === "phrases" ? bare(c[a]) : c[a];
+    return { ask: c[q], askLatin: latinFirst, right, full: c.la, en: c.en, from: c.from, options: choices(right, rivals(c, q, a)), latinOptions: a === "la" };
+  });
+}
+// Compare like with like: phrases with phrases of about the same length, and words with words of the same kind.
+const kind = (c) => c.deck === "phrases" ? "p" : !c.gram ? "" : /, [mfn]\./.test(c.gram) ? "n" : /^-|^omni|^omnipo/.test(c.gram) ? "a" : "v";
+const bare = (s) => s.replace(/[\s.,;:!?]+$/, ""); // so that end punctuation does not give the answer away
+function rivals(c, q, a) {
+  const norm = (s) => wordsOf(s).join(" ");
+  const other = (x) => x[a] && x[q] !== c[q] && x.en !== c.en;
+  const pool = quizCards().filter((x) => other(x) && (kind(x) === kind(c) || (kind(c) === "" && x.deck === "words")));
+  if (!c.own || kind(c) !== "p") return pool.map((x) => x[a]);
+  const me = norm(c.la), near = (x) => x[a].length > c[a].length * 0.5 && x[a].length < c[a].length * 1.8 && !norm(x.la).includes(me) && !me.includes(norm(x.la));
+  const lines = db.verses.map((v) => ({ la: stripRubrics(v.la), en: stripRubrics(v.en) })).filter(other);
+  const alike = [...pool, ...lines].filter(near);
+  const near3 = [...new Set(alike.map((x) => bare(x[a])))].filter((x) => x !== bare(c[a]));
+  return near3.length >= 3 ? near3 : pool.map((x) => bare(x[a]));
 }
 
 export function quiz(redraw) {
@@ -39,7 +57,11 @@ export function quiz(redraw) {
   const last = run;
   return h("article", {}, h("header", {}, la("Probátio", "h1"), h("p", { class: "sub" }, last ? `${last.right} of ${last.items.length} right` : "Ten questions at a time")),
     last && last.missed.length > 0 && h("section", {}, h("h2", {}, "To look at again"), h("ul", { class: "missed" }, last.missed.map((m) => h("li", {}, la(m.full, "p"), h("p", { class: "en" }, m.en))))),
-    h("div", { class: "modes" }, Object.entries(MODES).map(([k, [t, d]]) => h("button", { type: "button", class: "mode", onclick: () => go(k) }, h("b", {}, t), h("span", {}, d)))));
+    h("div", { class: "modes" }, Object.entries(MODES).map(([k, [t, d]]) => {
+      const made = k === "mine" && myCards(), ready = made && made.filter(learned).length;
+      const text = !made ? d : !made.length ? "Make cards in the Mass or the prayers; they join the quiz once learned" : !ready ? `None learned yet, of ${made.length}. A card is learned when you remember it on two separate days` : `${ready} learned, of ${made.length} you made`;
+      return h("button", { type: "button", class: "mode", disabled: made && !ready, onclick: () => go(k) }, h("b", {}, t), h("span", {}, text));
+    })));
 }
 
 function question(redraw) {

@@ -3,17 +3,20 @@ import { load } from "./data.js";
 import { state } from "./store.js";
 import { initSheet, closeSheet } from "./reader.js";
 import { mass } from "./views/mass.js";
+import { choose } from "./propers.js";
 import { prayers, prayer } from "./views/prayers.js";
 import { cards } from "./views/cards.js";
 import { quiz } from "./views/quiz.js";
 import { progress } from "./views/progress.js";
 import { propers } from "./views/propers.js";
 import { sounds } from "./views/sounds.js";
+import * as sync from "./sync.js";
 
 // To add a page: write a view, add it here, and add a ribbon in index.html.
 const ROUTES = [
   [/^mass(?:-(.+))?$/, "mass", (m, r) => mass(m[1], r)],
   [/^propers$/, "mass", (m, r) => propers(r)],
+  [/^propers-(.+)$/, "mass", (m, r) => { choose(m[1], null); history.replaceState(null, "", "#propers"); return propers(r); }], // from a card
   [/^prayers$/, "prayers", () => prayers()],
   [/^prayer-(.+)$/, "prayers", (m, r) => prayer(m[1], r)],
   [/^cards$/, "cards", (m, r) => cards(r)],
@@ -40,6 +43,11 @@ async function start() {
   }
   initSheet(); draw();
   addEventListener("hashchange", () => { draw(); scrollTo(0, 0); });
+  // Show what another device did, but never under a finger: not while typing, nor while reading a text.
+  sync.start((statusOnly) => {
+    const typing = /^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName), page = location.hash.slice(1);
+    if (!typing && (page === "progress" || (!statusOnly && /^(cards|prayers)$/.test(page)))) draw();
+  });
   // Offline: the service worker keeps every file. It needs https (or localhost) and its own tab.
   if ("serviceWorker" in navigator && window.top === window.self && !window.__INTROIBO_DATA__ && (location.protocol === "https:" || location.hostname === "localhost"))
     navigator.serviceWorker.register("sw.js").catch(console.error);

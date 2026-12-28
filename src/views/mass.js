@@ -1,7 +1,7 @@
 import { h, button, la } from "../dom.js";
 import { db } from "../data.js";
 import { state, set } from "../store.js";
-import { verses, keyWords } from "../reader.js";
+import { verses, keyWords, startCard } from "../reader.js";
 import { mass as today, proper, longDate } from "../propers.js";
 
 export function toolbar(redraw, rubrics = true) {
@@ -10,6 +10,7 @@ export function toolbar(redraw, rubrics = true) {
   return h("div", { class: "tools", role: "group", "aria-label": "Reading options" },
     toggle("English", s.english, () => { set("english", !s.english); redraw(); }),
     rubrics && toggle("Rubrics", s.rubrics, () => { set("rubrics", !s.rubrics); redraw(); }),
+    button("Make a card", startCard, "tog make"),
     button("A−", () => { set("size", Math.max(0.85, +(s.size - 0.1).toFixed(2))); redraw(); }, "tog size", { "aria-label": "Smaller text" }),
     button("A+", () => { set("size", Math.min(1.6, +(s.size + 0.1).toFixed(2))); redraw(); }, "tog size", { "aria-label": "Larger text" }));
 }
