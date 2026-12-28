@@ -7,11 +7,13 @@ import { prayers, prayer } from "./views/prayers.js";
 import { cards } from "./views/cards.js";
 import { quiz } from "./views/quiz.js";
 import { progress } from "./views/progress.js";
+import { propers } from "./views/propers.js";
 import { sounds } from "./views/sounds.js";
 
 // To add a page: write a view, add it here, and add a ribbon in index.html.
 const ROUTES = [
   [/^mass(?:-(.+))?$/, "mass", (m, r) => mass(m[1], r)],
+  [/^propers$/, "mass", (m, r) => propers(r)],
   [/^prayers$/, "prayers", () => prayers()],
   [/^prayer-(.+)$/, "prayers", (m, r) => prayer(m[1], r)],
   [/^cards$/, "cards", (m, r) => cards(r)],

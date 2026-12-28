@@ -4,6 +4,7 @@ import { db, lookup, wordsOf } from "./data.js";
 import { respell, plain } from "./phonetics.js";
 import { state } from "./store.js";
 import { listen, hush } from "./speech.js";
+import { mass, proper as properOf, NAMES } from "./propers.js";
 
 /** Latin text with each word tappable and rubrics in red. */
 export function latin(text) {
@@ -25,15 +26,16 @@ function english(text) {
   return box;
 }
 
-const SIGN = { P: ["V.", "Priest"], R: ["R.", "Response"], A: ["All", "All"] };
+const SIGN = { P: ["V.", "Priest"], V: ["V.", "Verse"], R: ["R.", "Response"], A: ["All", "All"] };
 
 export function verses(lines, redraw) {
   const texts = lines.filter((l) => l.kind === "text");
   return h("div", { class: "verses" }, lines.map((l) => {
     if (l.kind === "rubric") return state.settings.rubrics && h("p", { class: "rub" }, l.en);
+    if (!l.la) return null;
     if (l.kind === "proper") return proper(l, redraw);
     const next = texts[texts.indexOf(l) + 1];
-    const show = !l.cont && (l.who === "R" || l.who === "A" || (l.who === "P" && next && next.who === "R"));
+    const show = !l.cont && (l.who === "R" || l.who === "A" || l.who === "V" || (l.who === "P" && next && next.who === "R"));
     const [sign, name] = SIGN[l.who] || [];
     const row = h("div", { "data-la": l.la, class: `verse ${l.who === "R" || l.who === "A" ? "resp" : ""} ${l.solemn ? "solemn" : ""}` },
       h("div", { class: "sign", title: show ? name : null }, show ? sign : ""), latin(l.la));
@@ -42,17 +44,21 @@ export function verses(lines, redraw) {
       const b = button("Show English", () => b.replaceWith(english(l.en)), "peek", { "aria-label": `Show the English of: ${l.la.slice(0, 40)}` });
       row.append(b);
     }
-    return row;
+    const note = l.note && state.settings.english !== false && h("p", { class: "rub ref" }, l.note);
+    return l.ref || note ? [l.ref && h("p", { class: "rub ref" }, l.ref), row, note] : row;
   }));
 }
 
+let chosenPreface = ""; // "" means the one appointed for the Mass
 function proper(l, redraw) {
-  const items = db.slots[l.slot];
-  if (!items) return h("div", { class: "proper" }, la(l.la, "b"), h("span", {}, l.en));
-  const chosen = items.find((x) => x.id === state.settings[l.slot]) || items[0];
-  const pick = h("select", { id: `slot-${l.slot}`, onchange: (e) => redraw({ [l.slot]: e.target.value }) },
-    items.map((x) => h("option", { value: x.id, selected: x === chosen }, x.en)));
-  return h("div", { class: "filled" }, h("div", { class: "proper" }, la(l.la, "b"), h("span", {}, l.en), h("label", {}, "Preface ", pick)), verses(chosen.lines));
+  const own = properOf(l.slot);
+  const others = db.slots[l.slot] || [];
+  const other = others.find((x) => x.id === chosenPreface);
+  const pick = others.length > 0 && h("label", {}, "Preface ", h("select", { id: `slot-${l.slot}`, onchange: (e) => { chosenPreface = e.target.value; redraw(); } },
+    h("option", { value: "" }, "As appointed for this Mass"), others.map((x) => h("option", { value: x.id, selected: x === other }, x.en))));
+  const rows = other ? other.lines : own;
+  if (!rows) return h("div", { class: "proper" }, la(l.la, "b"), h("span", {}, l.en));
+  return h("div", { class: "filled" }, h("div", { class: "proper" }, la((NAMES[l.slot] || [l.la])[0], "b"), h("span", {}, other ? other.en : mass().form.en), pick), verses(rows, redraw));
 }
 
 /** The glossary words used in these lines, longest first in order of appearance. */

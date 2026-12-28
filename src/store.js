@@ -20,6 +20,7 @@ function merge(x) {
   const b = blank();
   if (!x || x.v !== 1) return b;
   for (const k of ["cards", "fresh", "days", "quiz", "byHeart"]) if (x[k] && typeof x[k] === "object") b[k] = x[k];
+  if (x.mass) b.mass = x.mass;
   Object.assign(b.settings, x.settings);
   return b;
 }

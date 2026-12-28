@@ -41,16 +41,6 @@ overwrites that file, so keep to one way). Give each verse a new id. Then:
 
 `build-sw.mjs` must run after every change, or installed copies will keep the old files.
 
-## Add Propers
-
-The Ordinary already marks where they go, with `{ "kind": "proper", "slot": "introit" | "collect" | "epistle" |
-"gradual" | "gospel" | "offertory" | "secret" | "preface" | "communion" | "postcommunion" }`. The preface slot is filled
-from `data/prefaces.json` and shows the pattern:
-
-1. Create `data/<name>.json` as `{ "schema": 1, "slot": "collect", "items": [{ "id", "title", "en", "lines": [verses] }] }`.
-2. Add the name to `FILES` and the slot to `db.slots` in `src/data.js`.
-
-For whole Mass formularies, let one chosen day fill all the slots instead of a menu in each.
 
 ## Texts and their source
 
@@ -69,3 +59,15 @@ Dead (noted in rubrics). The glossary was written for this app; check it against
 Stelten if you rely on it for study.
 
 Fonts: Gentium Book Plus and Alegreya Sans, SIL Open Font License (see `fonts/`).
+
+## Propers of the Mass
+
+- `data/propers.json` holds the Masses (`forms`) and their texts (`texts`). Each form lists its parts as `[slot, text key]`, so a text shared by several Masses is stored once.
+- `data/calendar.json` maps each Sunday and major feast, 27 December 2026 to January 2037, to its Mass or Masses.
+- `src/propers.js` chooses the Mass of the day; `src/views/propers.js` shows it; `src/views/mass.js` fits the Ordinary to it.
+- Covered: Sundays, first-class days, and feasts that can replace a Sunday. Not covered: Good Friday, the Easter Vigil, the Chrism Mass, blessings and processions, ordinary weekdays, local calendars.
+- To add a Mass, add its texts and a form, then its dates in the calendar, and run `npm test`.
+
+The texts and calendar were generated with the scripts in `tools/propers/` from [Divinum Officium](https://github.com/DivinumOfficium/divinum-officium) (MIT), commit 16808d0, using its "Rubrics 1960" setting. The scripts expect that project's Mass pages, one per day, in an `out/` folder. The English of the readings and chants is the Douay-Rheims Bible, Challoner revision (Project Gutenberg no. 1581), stored in `tools/propers/douay_rheims.json` by text and row. A `note` on a row says where it was adapted to the Latin of the Mass, or translated for this app. Row breaks were matched by script and reviewed.
+
+**English of the prayers:** Collects, Secrets, Postcommunions, most Prefaces and most sequences come from *The Roman Missal adapted to the use of the laity* (Burns & Oates; W. E. Blake reprint), read from the Internet Archive scans `romanmissaladapt00unknuoft`. The printing is undated but cites a decree of April 1919, so its exact year is not settled. Prayers that are not in it were translated for this app and carry a note. Still open: that date, and the source of the English in the Ordinary. Settle both before any paid release. The text files used are in `tools/propers/old_missal/`; do not rerun `emit.py`, which would bring back the earlier English.
